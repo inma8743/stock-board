@@ -1,9 +1,110 @@
 {
-  "discoveredAt": "2026-12-08T10:52:23.464Z",
+  "discoveredAt": "2026-12-09T11:10:19.480Z",
   "source": "Google News RSS + allowlisted theme rules",
   "minimumScore": 2,
   "maxPromotedThemes": 6,
   "promoted": [
+    {
+      "slug": "bio-stocks",
+      "title": "바이오 관련주 체크",
+      "pageTitle": "바이오 관련주 뉴스 체크 | 임상·기술수출 테마 체크",
+      "description": "삼성바이오로직스, 셀트리온, 알테오젠 등 바이오 관련주의 임상, 기술수출, CMO 테마 체크포인트를 모아보는 정보 페이지입니다.",
+      "keywords": "바이오 관련주, 제약바이오 관련주, 삼성바이오로직스, 셀트리온, 알테오젠, 기술수출",
+      "intro": "바이오 테마는 임상 결과, 기술수출, FDA 승인, CMO 수주 뉴스에 민감합니다. 기대감과 실제 매출·마일스톤 반영을 구분하세요.",
+      "searchQueries": [
+        "바이오 관련주",
+        "제약바이오 관련주",
+        "기술수출 관련주"
+      ],
+      "stocks": [
+        {
+          "name": "삼성바이오로직스",
+          "code": "207940",
+          "tags": [
+            "CMO",
+            "바이오",
+            "대형주"
+          ],
+          "summary": "바이오 CMO 대표 종목입니다. 수주 잔고, 증설, 환율 영향을 같이 확인하세요."
+        },
+        {
+          "name": "셀트리온",
+          "code": "068270",
+          "tags": [
+            "바이오시밀러",
+            "제약",
+            "대형주"
+          ],
+          "summary": "바이오시밀러와 합병 시너지 이슈로 주목됩니다. 제품 허가와 판매 성장을 확인하세요."
+        },
+        {
+          "name": "알테오젠",
+          "code": "196170",
+          "tags": [
+            "플랫폼",
+            "기술수출",
+            "바이오"
+          ],
+          "summary": "플랫폼 기술과 기술수출 이슈로 자주 검색됩니다. 계약 조건과 마일스톤 인식 가능성을 확인하세요."
+        }
+      ],
+      "checklist": [
+        "임상 결과나 허가 뉴스가 공식 자료로 확인되는가?",
+        "기술수출 계약의 규모와 조건이 명확한가?",
+        "적자 기업이라면 현금흐름과 증자 가능성을 확인했는가?",
+        "단일 뉴스에 따른 급등락 리스크는 없는가?"
+      ],
+      "related": [
+        "kospi-kosdaq.html",
+        "robot-stocks.html"
+      ],
+      "score": 31,
+      "autoDiscovered": true,
+      "evidence": [
+        {
+          "title": "'먹는 치매약' 3상 성과에도...아리바이오 관련주 급락, 왜? - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80dkJSd2xLTGR6VVMwc2JPYjlqLWpfTVltRmpDV01WY2pDd1E5MWRuemh0WkhsUl9vY0RIcjU2ak1BYWVONnZqdjJfZ083VzktUXJPYi0zSWRyZjJvQmtsOENES0luQnZN0gFuQVVfeXFMT1hYdlAxWjFkZVp4d1dqVllBWXdXQnpUUTY3LTFLeVpKdHMybEFLbjlVLU5fOUx5NmE3TmtjWGxMajJjS1lsLURyU1JPLUN2b0ZZdlY4Y1ZCbE10U0dlOXdjZm9ObDR6dXBPOXJfWEE?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오"
+          ]
+        },
+        {
+          "title": "코스피 5200선 턱걸이…바이오 폭락·AI주 급등 - 센트럴경제",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VVGlJeGZydlRTUklieC1VRVhpYnBnYmtZRkNubXh1VDN6MGtIeUN6R3lZdkUwMUxmU1UwdENIUmEtMzFXSWZ1Q3U4eWdlaExNbzB1RzVRaU5XYlJ3TGMtLUVHa0xTOUltOEHSAWpBVV95cUxOVVRpSXhmcnZUU1JJYngtVUVYaWJwZ2JrWUZDbm14dVQzejBrSHlDekd5WXZFMDFMZlNVMHRDSFJhLTMxV0lmdUN1OHlnZWhMTW8wdUc1UWlOV2JSd0xjLS1FR2tMUzlJbThB?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오"
+          ]
+        },
+        {
+          "title": "[숏폼] 아리바이오 '먹는 치매약', 3상 엇갈린 결과에 관련주 하락 - 히트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ERW9ybEg0RklQMUFKdm1yb2FoaGhTN0pFODI3Ujh6Z0tXckNrcEFxRzZKdmhEOFdaT2MxRDRPRHc0YWZzM3k2THdQUEM0QUNoQzc0NzVfd25IbHcwQ0otS1NwUFRnWEgwQmdr?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오"
+          ]
+        },
+        {
+          "title": "'먹는 치매약' 임상 결과 실망…아리바이오 관련주 급락[핫종목] - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tTDdDcm9YRlRiS2xtbmdNd0pCdnpjNkJSWWFyT1B3dGZBQUVxN3pXZUpvQnFmTm1OcmtoR1U5bFBjV0FGTGVjWlMyS2ZHVnNKMVdzWDVtbkFFS25vX2N3?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오",
+            "임상"
+          ]
+        },
+        {
+          "title": "[특징주] ‘먹는 치매약’ 임상 3상 1차 목표 달성했지만…아리바이오 관련주 급락 - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmpNUnlVQ0hINlJ1SnRObmtzSG93SVpnb0R6dGZGWU52OTN2MGdwRmN5cFJIR05iUHNfLTFUQ2JxXzBqZ0ZiWWtnYlhKR0lSaWJuLWFneWticFpCVjZ6RTlkRjVZOGVObHdfLTdWQmNhMnVCVFJ4SW5fc3ZCRlhYYWpfeTN6Tnhq0gGcAUFVX3lxTE1zVjF0YlI5aGFCWUdpUGVscHRwT1hiUWZIQTdyaDlENVhMelEtVW9ZZ2JaZ1AyN2NnS091QTc1bVV3b01ZYkpLQ2hNUEJ3bkpwcWpHd3RSTFhHOXg1ZXo2bWtLTkRUemplbUp1cV9wNDI0X0NaZGNMcWtYOWNsVEdybnFPQk4wN0hGT3RLSThhTTRPajdaUk1fMW1uUg?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오",
+            "임상"
+          ]
+        }
+      ]
+    },
     {
       "slug": "finance-stocks",
       "title": "금융주 체크",
@@ -57,39 +158,41 @@
       "related": [
         "kospi-kosdaq.html"
       ],
-      "score": 31,
+      "score": 30,
       "autoDiscovered": true,
       "evidence": [
         {
-          "title": "[서울데이터랩]코스피 시총 상위주 혼조세…LG에너지솔루션 6%대 급등, 금융주 강세 - 서울신문",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WbU1MbnRtVTNuZGt2ZUZHS1gwbHhjU2ZZcGVBcXF0M3ljN2RIV0xfVWZGTDJmLU1aSlYteEp4STZBb0lFRkZ4bEpJVFBoTzlET25DNnZ2ZDFqcnVpeWMxUmNKZmc?oc=5",
+          "title": "증안펀드 재무부담 우려 딛고 금융주 '훨훨' - 아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QUFJNd0ZmVGFLa0NINldhUGRRTEdYRHF1UFRXVEJJX3RZYjZ3N1F2Z1hYSVc3bS1kWjBuTDkwTjd4azh0OUtRYVBBcWpFdndVU2l6MlJkR1VMN2FJbFplVQ?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
           ]
         },
         {
-          "title": "코스피 5200선 밑으로 밀렸지만… 지주사·금융주는 ‘빨간불’ - 세계일보",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iODdxRzVMd01NTVhGbjhkb1R6Wk1KTlV6ZUpYNnU5TUl5N3ZPMzAtbHpBYmJYZzRnQWtJZ015ZU5MVEZ6TzNGMFNnM1BfWkJLTVNaStIBVEFVX3lxTE1iODdxRzVMd01NTVhGbjhkb1R6Wk1KTlV6ZUpYNnU5TUl5N3ZPMzAtbHpBYmJYZzRnQWtJZ015ZU5MVEZ6TzNGMFNnM1BfWkJLTVNaSg?oc=5",
+          "title": "KT&G 3600억 자사주 소각…SK·삼성물산·금융주도 주주환원 경쟁 '후끈' - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HeWdPRUhFT3ZjbGM4eUY5UDVGb09aVlJxMmdXcHFtWFNnVlpZd09OcjZGWGV6VmY1bDZ6dk1Hb0FIMW9odXpJYTRaTlA4SXpERVFHY1JMZkFQQjhhcTBSZjQ3VlNVZkUtVm1LZDQwSlVReVBfb25J0gF3QVVfeXFMT0d5Z09FSEVPdmNsYzh5RjlQNUZvT1pWUnEyZ1dwcW1YU2dWWll3T05yNkZYZXpWZjVsNnp2TUdvQUgxb2h1eklhNFpOUDhJekRFUUdjUkxmQVBCOGFxMFJmNDdWU1VmRS1WbUtkNDBKVVF5UF9vbkk?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주",
+            "주주환원"
+          ]
+        },
+        {
+          "title": "금융주가 급등하면서 VN-Index는 29포인트 이상 상승했습니다. - Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdlkxNC1ER0ZXVUtCRndLS1ROWTJBdjNtdDJJSGtDeFp2VThIbDl0dGkwYzBpQm5uTTFMMGo5WkhILU5sdFZVekFzOHhTUGRIalFpYkVkNDh3UjBiOFhkaDZrRVNEQXFqNzBVcmU1LXlIZ3FCM2NmSDltazdPaW1xM1JXSHc5cmc?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
           ]
         },
         {
-          "title": "반도체 약세·금융주 강세 이후 다시 엇갈리는 지수 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnUFJJWjZlSEZjeDRTNEVXMHhZYjFac3F1U1BHcjJqUHppZUtlemVlN2Fpam1GS2pFVzRPN0pjMXU5SEdqMkZaNmlvLVlUQUEwTktoU1VuRmxQRmhOUEoxMFVnVGt4Smc4X3dpTjNidy12R0hLamhxedIBeEFVX3lxTE9GZUtRT2xkY3VKck5QbkRqQmhIcTRiNkdBeE1hQXlTVG1SRENFdDlJdlMxZG5pVk10ekR6alVvNTh1MDRQbzE2Q1duT0NsNndrWUVrX0wwMmxBTVpWaWt5c1BTcENKWTExcWhOYVRNWVB2TG5acHZ4ag?oc=5",
+          "title": "반도체가 흔들릴 때, 금융주와 고배당주가 보이는 이유 - 네이버페이 머니스토리",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBweGhSMTJCMEE5OER1WUVNWkZNNzJJMG5tWkRKQWxWZXkxT2dhQTJoLUtWMUtYcXVoWVFvalpjMnpYRWoyOVNLeFN5TUNTX0FpeXhXWFpXS1U?oc=5",
           "query": "금융주",
           "matchedSignals": [
-            "금융주"
-          ]
-        },
-        {
-          "title": "2027년 금융주 키워드 '안정성'…은행>보험>증권 순 유망 - 데일리메이커",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZU8xZVFVMTJCZDBrdzJVaGJ0MWNJUE9FVE1nNUhSR3FQZWtmSy00WDZhcExlbVVQTmV6R0pCdFVtcjRhNFJSWkp3TTBveV9oa1Q2UTYteFgxTkI0YVA1MlRLZmQzUQ?oc=5",
-          "query": "금융주",
-          "matchedSignals": [
-            "금융주"
+            "금융주",
+            "배당"
           ]
         },
         {
@@ -169,11 +272,20 @@
           ]
         },
         {
-          "title": "AI 관련주 저가매수 유입에 증시 상승⋯\"1320원 저점 테스트\" [환율전망] - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BSVJsMU9WZ1B2cE43OUtKb1ZsYkh4Smc5N3ZfOUUxT29uOXZJTkFNUzBvNVV6dkQzT3o5ajd5MHptVVZWendwZmFrcVpSYjFSV29aUA?oc=5",
-          "query": "오늘 국내증시 관련주",
+          "title": "[테마시황] 증안펀드 가동 기대·美 반도체 급등에 코스피 3%대 상승…증권·AI 인프라 강세 - 인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3ZG1FU3drLWhSanVzV0VWaUluNW5RN21LY0VGNWo2eFVJX0VkWER6b2RtNG9ZdkJjcy10ZWRQSFNrRjlXSUxoQk5sYTVPakRiSmZOeU90UTBxeVdmMVV2cUhxbVNJNjhCeHZZbG8yYzgzSWc3Wnc?oc=5",
+          "query": "국내 주식 급등 테마",
           "matchedSignals": [
             "AI"
+          ]
+        },
+        {
+          "title": "AI 투자의 결실 입증된 미 증시…국내 AI·클라우드·보안 관련주 동반 급등 - 인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzb1FvR0VFWEdWS0xERnhKcDlYTHZISFoyQXZPQkJaMmV5MTI1c1RQbWNZX1RrVV8zM3FzUGpNSEQ1djdiQVo3b1NPRHYxVS13TWcxNl9jNU00UFczMFd2U281X2R1R2dpd2JkM19YQ1NTOGZDUFE?oc=5",
+          "query": "국내 주식 급등 테마",
+          "matchedSignals": [
+            "AI",
+            "클라우드"
           ]
         },
         {
@@ -190,215 +302,6 @@
           "query": "국내 주식 급등 테마",
           "matchedSignals": [
             "AI"
-          ]
-        },
-        {
-          "title": "AI 투자의 결실 입증된 미 증시…국내 AI·클라우드·보안 관련주 동반 급등 - 인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzb1FvR0VFWEdWS0xERnhKcDlYTHZISFoyQXZPQkJaMmV5MTI1c1RQbWNZX1RrVV8zM3FzUGpNSEQ1djdiQVo3b1NPRHYxVS13TWcxNl9jNU00UFczMFd2U281X2R1R2dpd2JkM19YQ1NTOGZDUFE?oc=5",
-          "query": "국내 주식 급등 테마",
-          "matchedSignals": [
-            "AI",
-            "클라우드"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "bio-stocks",
-      "title": "바이오 관련주 체크",
-      "pageTitle": "바이오 관련주 뉴스 체크 | 임상·기술수출 테마 체크",
-      "description": "삼성바이오로직스, 셀트리온, 알테오젠 등 바이오 관련주의 임상, 기술수출, CMO 테마 체크포인트를 모아보는 정보 페이지입니다.",
-      "keywords": "바이오 관련주, 제약바이오 관련주, 삼성바이오로직스, 셀트리온, 알테오젠, 기술수출",
-      "intro": "바이오 테마는 임상 결과, 기술수출, FDA 승인, CMO 수주 뉴스에 민감합니다. 기대감과 실제 매출·마일스톤 반영을 구분하세요.",
-      "searchQueries": [
-        "바이오 관련주",
-        "제약바이오 관련주",
-        "기술수출 관련주"
-      ],
-      "stocks": [
-        {
-          "name": "삼성바이오로직스",
-          "code": "207940",
-          "tags": [
-            "CMO",
-            "바이오",
-            "대형주"
-          ],
-          "summary": "바이오 CMO 대표 종목입니다. 수주 잔고, 증설, 환율 영향을 같이 확인하세요."
-        },
-        {
-          "name": "셀트리온",
-          "code": "068270",
-          "tags": [
-            "바이오시밀러",
-            "제약",
-            "대형주"
-          ],
-          "summary": "바이오시밀러와 합병 시너지 이슈로 주목됩니다. 제품 허가와 판매 성장을 확인하세요."
-        },
-        {
-          "name": "알테오젠",
-          "code": "196170",
-          "tags": [
-            "플랫폼",
-            "기술수출",
-            "바이오"
-          ],
-          "summary": "플랫폼 기술과 기술수출 이슈로 자주 검색됩니다. 계약 조건과 마일스톤 인식 가능성을 확인하세요."
-        }
-      ],
-      "checklist": [
-        "임상 결과나 허가 뉴스가 공식 자료로 확인되는가?",
-        "기술수출 계약의 규모와 조건이 명확한가?",
-        "적자 기업이라면 현금흐름과 증자 가능성을 확인했는가?",
-        "단일 뉴스에 따른 급등락 리스크는 없는가?"
-      ],
-      "related": [
-        "kospi-kosdaq.html",
-        "robot-stocks.html"
-      ],
-      "score": 28,
-      "autoDiscovered": true,
-      "evidence": [
-        {
-          "title": "코스피 5200선 턱걸이…바이오 폭락·AI주 급등 - 센트럴경제",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VVGlJeGZydlRTUklieC1VRVhpYnBnYmtZRkNubXh1VDN6MGtIeUN6R3lZdkUwMUxmU1UwdENIUmEtMzFXSWZ1Q3U4eWdlaExNbzB1RzVRaU5XYlJ3TGMtLUVHa0xTOUltOEHSAWpBVV95cUxOVVRpSXhmcnZUU1JJYngtVUVYaWJwZ2JrWUZDbm14dVQzejBrSHlDekd5WXZFMDFMZlNVMHRDSFJhLTMxV0lmdUN1OHlnZWhMTW8wdUc1UWlOV2JSd0xjLS1FR2tMUzlJbThB?oc=5",
-          "query": "바이오 관련주",
-          "matchedSignals": [
-            "바이오"
-          ]
-        },
-        {
-          "title": "'먹는 치매약' 3상 성과에도...아리바이오 관련주 급락, 왜? - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80dkJSd2xLTGR6VVMwc2JPYjlqLWpfTVltRmpDV01WY2pDd1E5MWRuemh0WkhsUl9vY0RIcjU2ak1BYWVONnZqdjJfZ083VzktUXJPYi0zSWRyZjJvQmtsOENES0luQnZN0gFuQVVfeXFMT1hYdlAxWjFkZVp4d1dqVllBWXdXQnpUUTY3LTFLeVpKdHMybEFLbjlVLU5fOUx5NmE3TmtjWGxMajJjS1lsLURyU1JPLUN2b0ZZdlY4Y1ZCbE10U0dlOXdjZm9ObDR6dXBPOXJfWEE?oc=5",
-          "query": "바이오 관련주",
-          "matchedSignals": [
-            "바이오"
-          ]
-        },
-        {
-          "title": "[숏폼] 아리바이오 '먹는 치매약', 3상 엇갈린 결과에 관련주 하락 - 히트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ERW9ybEg0RklQMUFKdm1yb2FoaGhTN0pFODI3Ujh6Z0tXckNrcEFxRzZKdmhEOFdaT2MxRDRPRHc0YWZzM3k2THdQUEM0QUNoQzc0NzVfd25IbHcwQ0otS1NwUFRnWEgwQmdr?oc=5",
-          "query": "바이오 관련주",
-          "matchedSignals": [
-            "바이오"
-          ]
-        },
-        {
-          "title": "[특징주] ‘먹는 치매약’ 임상 3상 1차 목표 달성했지만…아리바이오 관련주 급락 - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmpNUnlVQ0hINlJ1SnRObmtzSG93SVpnb0R6dGZGWU52OTN2MGdwRmN5cFJIR05iUHNfLTFUQ2JxXzBqZ0ZiWWtnYlhKR0lSaWJuLWFneWticFpCVjZ6RTlkRjVZOGVObHdfLTdWQmNhMnVCVFJ4SW5fc3ZCRlhYYWpfeTN6Tnhq0gGcAUFVX3lxTE1zVjF0YlI5aGFCWUdpUGVscHRwT1hiUWZIQTdyaDlENVhMelEtVW9ZZ2JaZ1AyN2NnS091QTc1bVV3b01ZYkpLQ2hNUEJ3bkpwcWpHd3RSTFhHOXg1ZXo2bWtLTkRUemplbUp1cV9wNDI0X0NaZGNMcWtYOWNsVEdybnFPQk4wN0hGT3RLSThhTTRPajdaUk1fMW1uUg?oc=5",
-          "query": "바이오 관련주",
-          "matchedSignals": [
-            "바이오",
-            "임상"
-          ]
-        },
-        {
-          "title": "'먹는 치매약' 임상 결과 실망…아리바이오 관련주 급락[핫종목] - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tTDdDcm9YRlRiS2xtbmdNd0pCdnpjNkJSWWFyT1B3dGZBQUVxN3pXZUpvQnFmTm1OcmtoR1U5bFBjV0FGTGVjWlMyS2ZHVnNKMVdzWDVtbkFFS25vX2N3?oc=5",
-          "query": "바이오 관련주",
-          "matchedSignals": [
-            "바이오",
-            "임상"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "cosmetics-stocks",
-      "title": "화장품 관련주 체크",
-      "pageTitle": "화장품 관련주 뉴스 체크 | K뷰티·수출 테마 체크",
-      "description": "아모레퍼시픽, 코스맥스, 한국콜마 등 화장품 관련주의 K뷰티, 수출, 중국·미국 소비 테마 체크포인트를 모아보는 정보 페이지입니다.",
-      "keywords": "화장품 관련주, K뷰티 관련주, 아모레퍼시픽, 코스맥스, 한국콜마, 화장품 수출",
-      "intro": "화장품 테마는 수출 데이터, 중국 소비, 미국·일본 K뷰티 수요에 따라 움직입니다. 브랜드와 ODM 기업의 실적 구조를 나눠 보세요.",
-      "searchQueries": [
-        "화장품 관련주",
-        "K뷰티 관련주",
-        "화장품 수출 관련주"
-      ],
-      "stocks": [
-        {
-          "name": "아모레퍼시픽",
-          "code": "090430",
-          "tags": [
-            "화장품",
-            "브랜드",
-            "중국"
-          ],
-          "summary": "대표 화장품 브랜드 종목입니다. 중국 소비 회복, 북미 성장, 비용 구조를 함께 확인하세요."
-        },
-        {
-          "name": "코스맥스",
-          "code": "192820",
-          "tags": [
-            "ODM",
-            "화장품",
-            "수출"
-          ],
-          "summary": "화장품 ODM 대표 종목입니다. 고객사 주문, 해외 법인 실적, 마진 흐름을 체크하세요."
-        },
-        {
-          "name": "한국콜마",
-          "code": "161890",
-          "tags": [
-            "ODM",
-            "화장품",
-            "헬스케어"
-          ],
-          "summary": "ODM과 헬스케어 사업을 함께 보는 종목입니다. 수주와 원가 부담을 함께 확인하세요."
-        }
-      ],
-      "checklist": [
-        "수출 데이터가 실제 실적 개선으로 이어지는가?",
-        "중국 의존도가 낮아지고 지역 다변화가 진행되는가?",
-        "브랜드 기업과 ODM 기업의 투자 포인트를 구분했는가?",
-        "단기 소비 테마 과열은 아닌가?"
-      ],
-      "related": [
-        "kospi-kosdaq.html"
-      ],
-      "score": 28,
-      "autoDiscovered": true,
-      "evidence": [
-        {
-          "title": "[속보] 삐아·마녀공장·한국화장품 주가 급등…화장품 관련주 장초반 강세 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UMWR0azJCdmw0bU9pdHJDVGJZV3ZqWUlLb2dsLTc5RFg2LVBaNUtHcnJfd3JPcFRWYTBMMjEzZTlhYkJKNHlxdGc0cEJuQXVHRlByV3drS3RRaWdOY2lsRGJKTUtXNzBp?oc=5",
-          "query": "화장품 관련주",
-          "matchedSignals": [
-            "화장품"
-          ]
-        },
-        {
-          "title": "화장품주, 중국 큰손 유입 기대감에 강세…뷰티스킨, 21%대 급등 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SbnRqOE1TWXh4NHl5YzVfcG5qSFR1S3Z5a0pFcVBudFFLczVWa2MwdnQ0dWhDRjdoQV95WFl2bGhYTVhFMzl5cmVHdkdaR0c0Y3c?oc=5",
-          "query": "화장품 관련주",
-          "matchedSignals": [
-            "화장품",
-            "뷰티"
-          ]
-        },
-        {
-          "title": "화장품 관련주 '구다이글로벌', 코스피 상장 출사표 - 뉴스웰",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTHlQamYwYXd1YWs2eGxTUW9TWl8tTEhiYzVXUThKcUNlQmFDQU9jWlVoaTdDamF4ZTZaOWpGYVVyTVVRY0hiQkZweGhwZUFjeEV0aEFNdnFLTnNfZDV6X0F2a20wd0FEaVdSMA?oc=5",
-          "query": "화장품 관련주",
-          "matchedSignals": [
-            "화장품"
-          ]
-        },
-        {
-          "title": "[특징주] 중국 큰손 귀환 기대…화장품株 '불기둥' - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMUURuNHBYSHR4WUxaZTJ1blZwWjE1WEJiU0NxWWljaEpsNl9aX3dBb0F6UHRZbWtVbi1SSTdFcXNSalJ0VWh1RHhFNjhFWXRQMVI4UHFlOHU3ODA3?oc=5",
-          "query": "화장품 관련주",
-          "matchedSignals": [
-            "화장품"
-          ]
-        },
-        {
-          "title": "한·중 FTA 협상 타결에 화장품 관련주, 19일 장중 동반 상승 - SR타임스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3ZkZvVGhraWprWWxlN0N3RjRyQ3FXZFdkM01ZMzhTVElFYTdRWnJNSEdJZ0F6Z0JjRTA1Ri1WVVpSdHVJQnJJOHdibGRtMV9iaUpmaHNLX3JxSS1NV2dIbUREM3RaUU3SAWtBVV95cUxNX0lFUlk1dF9BTEVrbGw2S0NUdWhmTzF1TU5XUE1fbFl1SExxMkFvd1Z4V01xakFYYy1GV1Y4dFBFZFNMTUFRVldzUnBaZUFaalFXeWMyTnptZ21ibDVJZlNsYkVCSUJNVW1mbw?oc=5",
-          "query": "화장품 관련주",
-          "matchedSignals": [
-            "화장품"
           ]
         }
       ]
@@ -461,14 +364,6 @@
       "autoDiscovered": true,
       "evidence": [
         {
-          "title": "특징주, 코스모신소재-2차전지(소재/부품) 테마 상승세에 5.66% ↑ - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTlllLU5BWV9fY2xqbHlwLVYyYjNXNUxHaXMybThJTm43TGJBbEl3RlhST05wVHRiVzRvNWF1QmplNVpoOHNSS0R6a2hCcTFpTWc?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
           "title": "AI 데이터센터가 키운 LFP 수요…2차전지 관련주 '신바람' - 핀포인트뉴스",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uMWV0VFhfTDJ5Z1NLY3Y0SE9uOXBEc0ZYaDFPYWR0aVVsVi12c0pTVTJzVUhEWlU0RGRXVXIzV29kbDlsRHIwbkpidTJ5LU8weXlNdEVuVnlpZmM4SFc1WWJOVjVrM2FwWFR2Qy12YTE2SlRrTWtF0gF3QVVfeXFMT24xZXRUWF9MMnlnU0tjdjRIT245cERzRlhoMU9hZHRpVWxWLXZzSlNVMnNVSERaVTREZFdVcjNXb2RsOWxEcjBuSmJ1MnktTzB5eU10RW5WeWlmYzhIVzVZYk5WNWszYXBYVHZDLXZhMTZKVGtNa0U?oc=5",
           "query": "2차전지 관련주",
@@ -477,21 +372,11 @@
           ]
         },
         {
-          "title": "2차전지 전고체 관련주 일제히 강세…이수스페셜티케미컬·레이크머티리얼즈 20% 안팎 급등 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54dFJTMTE1Qk5HeWFIeS16REIzTFZDdEZVUVFTWkNoM054RmJVNmEyMldyUVQ2UjVLOHRsUXVUN2JLZlg2UnoybGE0elB5eFdOY05kTlVwTW5fTHRpOGpyR2szb2NjWEVG?oc=5",
+          "title": "특징주, 코스모신소재-2차전지(소재/부품) 테마 상승세에 5.66% ↑ - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTlllLU5BWV9fY2xqbHlwLVYyYjNXNUxHaXMybThJTm43TGJBbEl3RlhST05wVHRiVzRvNWF1QmplNVpoOHNSS0R6a2hCcTFpTWc?oc=5",
           "query": "2차전지 관련주",
           "matchedSignals": [
             "2차전지"
-          ]
-        },
-        {
-          "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW] - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBINk1Cd1pfM0E5LTVLVWdGNlB4X2Zxam5xdXloaW8zMUFLQjJLLUNFY3ZNLXpzZUdIV2k4OHFFaWU0c2ZkNWRfcVZzSER4ekd0NTItMldMUmlRdw?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지",
-            "배터리",
-            "전기차"
           ]
         },
         {
@@ -502,6 +387,122 @@
             "2차전지",
             "배터리",
             "전기차"
+          ]
+        },
+        {
+          "title": "리튬값 급등에…2차전지주 활짝 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxVm56eUxnckk3dUJlNnZkMmNtNlZ3aUY3NXZ0eGIzSnpOcHlDa0NoVlBOMnc4c3pWY0wwOXdDMzlBOG96ZUlGNVQ2UV93Vkp6bjZoOXp1ZjNUZnRfX21qOGNQWlBvNWdn?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지",
+            "리튬"
+          ]
+        },
+        {
+          "title": "2차전지 전고체 관련주 일제히 강세…이수스페셜티케미컬·레이크머티리얼즈 20% 안팎 급등 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54dFJTMTE1Qk5HeWFIeS16REIzTFZDdEZVUVFTWkNoM054RmJVNmEyMldyUVQ2UjVLOHRsUXVUN2JLZlg2UnoybGE0elB5eFdOY05kTlVwTW5fTHRpOGpyR2szb2NjWEVG?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cosmetics-stocks",
+      "title": "화장품 관련주 체크",
+      "pageTitle": "화장품 관련주 뉴스 체크 | K뷰티·수출 테마 체크",
+      "description": "아모레퍼시픽, 코스맥스, 한국콜마 등 화장품 관련주의 K뷰티, 수출, 중국·미국 소비 테마 체크포인트를 모아보는 정보 페이지입니다.",
+      "keywords": "화장품 관련주, K뷰티 관련주, 아모레퍼시픽, 코스맥스, 한국콜마, 화장품 수출",
+      "intro": "화장품 테마는 수출 데이터, 중국 소비, 미국·일본 K뷰티 수요에 따라 움직입니다. 브랜드와 ODM 기업의 실적 구조를 나눠 보세요.",
+      "searchQueries": [
+        "화장품 관련주",
+        "K뷰티 관련주",
+        "화장품 수출 관련주"
+      ],
+      "stocks": [
+        {
+          "name": "아모레퍼시픽",
+          "code": "090430",
+          "tags": [
+            "화장품",
+            "브랜드",
+            "중국"
+          ],
+          "summary": "대표 화장품 브랜드 종목입니다. 중국 소비 회복, 북미 성장, 비용 구조를 함께 확인하세요."
+        },
+        {
+          "name": "코스맥스",
+          "code": "192820",
+          "tags": [
+            "ODM",
+            "화장품",
+            "수출"
+          ],
+          "summary": "화장품 ODM 대표 종목입니다. 고객사 주문, 해외 법인 실적, 마진 흐름을 체크하세요."
+        },
+        {
+          "name": "한국콜마",
+          "code": "161890",
+          "tags": [
+            "ODM",
+            "화장품",
+            "헬스케어"
+          ],
+          "summary": "ODM과 헬스케어 사업을 함께 보는 종목입니다. 수주와 원가 부담을 함께 확인하세요."
+        }
+      ],
+      "checklist": [
+        "수출 데이터가 실제 실적 개선으로 이어지는가?",
+        "중국 의존도가 낮아지고 지역 다변화가 진행되는가?",
+        "브랜드 기업과 ODM 기업의 투자 포인트를 구분했는가?",
+        "단기 소비 테마 과열은 아닌가?"
+      ],
+      "related": [
+        "kospi-kosdaq.html"
+      ],
+      "score": 26,
+      "autoDiscovered": true,
+      "evidence": [
+        {
+          "title": "[속보] 삐아·마녀공장·한국화장품 주가 급등…화장품 관련주 장초반 강세 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UMWR0azJCdmw0bU9pdHJDVGJZV3ZqWUlLb2dsLTc5RFg2LVBaNUtHcnJfd3JPcFRWYTBMMjEzZTlhYkJKNHlxdGc0cEJuQXVHRlByV3drS3RRaWdOY2lsRGJKTUtXNzBp?oc=5",
+          "query": "화장품 관련주",
+          "matchedSignals": [
+            "화장품"
+          ]
+        },
+        {
+          "title": "화장품주, 중국 큰손 유입 기대감에 강세…뷰티스킨, 21%대 급등 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SbnRqOE1TWXh4NHl5YzVfcG5qSFR1S3Z5a0pFcVBudFFLczVWa2MwdnQ0dWhDRjdoQV95WFl2bGhYTVhFMzl5cmVHdkdaR0c0Y3c?oc=5",
+          "query": "화장품 관련주",
+          "matchedSignals": [
+            "화장품",
+            "뷰티"
+          ]
+        },
+        {
+          "title": "화장품 관련주 '구다이글로벌', 코스피 상장 출사표 - 뉴스웰",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTHlQamYwYXd1YWs2eGxTUW9TWl8tTEhiYzVXUThKcUNlQmFDQU9jWlVoaTdDamF4ZTZaOWpGYVVyTVVRY0hiQkZweGhwZUFjeEV0aEFNdnFLTnNfZDV6X0F2a20wd0FEaVdSMA?oc=5",
+          "query": "화장품 관련주",
+          "matchedSignals": [
+            "화장품"
+          ]
+        },
+        {
+          "title": "[특징주] 중국 큰손 귀환 기대…화장품株 '불기둥' - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMUURuNHBYSHR4WUxaZTJ1blZwWjE1WEJiU0NxWWljaEpsNl9aX3dBb0F6UHRZbWtVbi1SSTdFcXNSalJ0VWh1RHhFNjhFWXRQMVI4UHFlOHU3ODA3?oc=5",
+          "query": "화장품 관련주",
+          "matchedSignals": [
+            "화장품"
+          ]
+        },
+        {
+          "title": "한·중 FTA 협상 타결에 화장품 관련주, 19일 장중 동반 상승 - SR타임스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3ZkZvVGhraWprWWxlN0N3RjRyQ3FXZFdkM01ZMzhTVElFYTdRWnJNSEdJZ0F6Z0JjRTA1Ri1WVVpSdHVJQnJJOHdibGRtMV9iaUpmaHNLX3JxSS1NV2dIbUREM3RaUU3SAWtBVV95cUxNX0lFUlk1dF9BTEVrbGw2S0NUdWhmTzF1TU5XUE1fbFl1SExxMkFvd1Z4V01xakFYYy1GV1Y4dFBFZFNMTUFRVldzUnBaZUFaalFXeWMyTnptZ21ibDVJZlNsYkVCSUJNVW1mbw?oc=5",
+          "query": "화장품 관련주",
+          "matchedSignals": [
+            "화장품"
           ]
         }
       ]
@@ -560,15 +561,15 @@
         "hbm-stocks.html",
         "nuclear-stocks.html"
       ],
-      "score": 15,
+      "score": 16,
       "autoDiscovered": true,
       "evidence": [
         {
-          "title": "뉴욕증시 기술주 투매 확산…국내 반도체·전력기기 수혜주도 시험대 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JcC1MV0QwR2RYYlBDSlk1M0lpT3lsMXVwTTN3X0hrSWpzVjZpUVdLT3ktNy0tMTN5YWJabURzVlhERWJCQkZ0YTBTZmp6cEphRGJaQ2VqbUt4Ql9XcWxaOTJmcG1uMV9oanc2d2JZSnpGcjDSAXdBVV95cUxQV19IWTNDQ1NWS3otY0xaQ1pyYVZscW5iYk9Pem1hajdyMW1JcVZjMDd3Yk9jUTFrRU01UkRLNWdyT0NvcVhfS1ZrNXBRX2xpd3Q5Qk5sWHBpOUJIb241Si1zMWVSVmVHa1k2WDg1bnJzNWs4MTFVdw?oc=5",
-          "query": "전력기기 관련주",
+          "title": "AI 데이터센터 인터커넥트 수요 급증: 어느 광통신 관련주가 가장 큰 수혜를 볼까? 주목할 미국 주식 5선 - TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQc09UNUhKbnJWajZObGJkNFhTc1QtWTFna0hMYnpXanJoTURpNDI3eGZVSGpxYVQyODZaUXVCLW1NSWQ5REY4Y0dwQ2ZqMENaNzRUTmFCTUw3dUFsOGNSb3dEX3AzV0ctV2pnUm5mUnFiZnRsZ2ZYX043QlJXRE10VVl3RkFvREFybXgwOVRDWVNTX0o1RHlieFk4VFhuTzgxM1lZSnVwbGlLSWlYcjlpMnRSb3FwUVFfWXZ5UEYzcmxXVko0RzZmSlV1NA?oc=5",
+          "query": "증시 수혜주 관련주",
           "matchedSignals": [
-            "전력기기"
+            "데이터센터"
           ]
         },
         {
@@ -597,8 +598,8 @@
           ]
         },
         {
-          "title": "전력기기 관련주 최근 급반등, 피크아웃 우려 씻어내나 - https://www.2news.co.kr/",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80YVFtSzVFSFozenRkTjRYQk4xR3pNNG9uUlJGSFB2MHJKNFNSSVN0UlJsdk1XZDJVMG9qaXpPUF92dTE1R3JydWUtZzhJaFFKTXI1N3lTa2IyWEV6Ym5KSHBHSFJWVWVO?oc=5",
+          "title": "뉴욕증시 기술주 투매 확산…국내 반도체·전력기기 수혜주도 시험대 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JcC1MV0QwR2RYYlBDSlk1M0lpT3lsMXVwTTN3X0hrSWpzVjZpUVdLT3ktNy0tMTN5YWJabURzVlhERWJCQkZ0YTBTZmp6cEphRGJaQ2VqbUt4Ql9XcWxaOTJmcG1uMV9oanc2d2JZSnpGcjDSAXdBVV95cUxQV19IWTNDQ1NWS3otY0xaQ1pyYVZscW5iYk9Pem1hajdyMW1JcVZjMDd3Yk9jUTFrRU01UkRLNWdyT0NvcVhfS1ZrNXBRX2xpd3Q5Qk5sWHBpOUJIb241Si1zMWVSVmVHa1k2WDg1bnJzNWs4MTFVdw?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기"
@@ -609,40 +610,91 @@
   ],
   "candidates": [
     {
-      "slug": "finance-stocks",
-      "title": "금융주 체크",
+      "slug": "bio-stocks",
+      "title": "바이오 관련주 체크",
       "score": 31,
       "evidence": [
         {
-          "title": "[서울데이터랩]코스피 시총 상위주 혼조세…LG에너지솔루션 6%대 급등, 금융주 강세 - 서울신문",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WbU1MbnRtVTNuZGt2ZUZHS1gwbHhjU2ZZcGVBcXF0M3ljN2RIV0xfVWZGTDJmLU1aSlYteEp4STZBb0lFRkZ4bEpJVFBoTzlET25DNnZ2ZDFqcnVpeWMxUmNKZmc?oc=5",
+          "title": "'먹는 치매약' 3상 성과에도...아리바이오 관련주 급락, 왜? - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80dkJSd2xLTGR6VVMwc2JPYjlqLWpfTVltRmpDV01WY2pDd1E5MWRuemh0WkhsUl9vY0RIcjU2ak1BYWVONnZqdjJfZ083VzktUXJPYi0zSWRyZjJvQmtsOENES0luQnZN0gFuQVVfeXFMT1hYdlAxWjFkZVp4d1dqVllBWXdXQnpUUTY3LTFLeVpKdHMybEFLbjlVLU5fOUx5NmE3TmtjWGxMajJjS1lsLURyU1JPLUN2b0ZZdlY4Y1ZCbE10U0dlOXdjZm9ObDR6dXBPOXJfWEE?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오"
+          ]
+        },
+        {
+          "title": "코스피 5200선 턱걸이…바이오 폭락·AI주 급등 - 센트럴경제",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VVGlJeGZydlRTUklieC1VRVhpYnBnYmtZRkNubXh1VDN6MGtIeUN6R3lZdkUwMUxmU1UwdENIUmEtMzFXSWZ1Q3U4eWdlaExNbzB1RzVRaU5XYlJ3TGMtLUVHa0xTOUltOEHSAWpBVV95cUxOVVRpSXhmcnZUU1JJYngtVUVYaWJwZ2JrWUZDbm14dVQzejBrSHlDekd5WXZFMDFMZlNVMHRDSFJhLTMxV0lmdUN1OHlnZWhMTW8wdUc1UWlOV2JSd0xjLS1FR2tMUzlJbThB?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오"
+          ]
+        },
+        {
+          "title": "[숏폼] 아리바이오 '먹는 치매약', 3상 엇갈린 결과에 관련주 하락 - 히트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ERW9ybEg0RklQMUFKdm1yb2FoaGhTN0pFODI3Ujh6Z0tXckNrcEFxRzZKdmhEOFdaT2MxRDRPRHc0YWZzM3k2THdQUEM0QUNoQzc0NzVfd25IbHcwQ0otS1NwUFRnWEgwQmdr?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오"
+          ]
+        },
+        {
+          "title": "'먹는 치매약' 임상 결과 실망…아리바이오 관련주 급락[핫종목] - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tTDdDcm9YRlRiS2xtbmdNd0pCdnpjNkJSWWFyT1B3dGZBQUVxN3pXZUpvQnFmTm1OcmtoR1U5bFBjV0FGTGVjWlMyS2ZHVnNKMVdzWDVtbkFFS25vX2N3?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오",
+            "임상"
+          ]
+        },
+        {
+          "title": "[특징주] ‘먹는 치매약’ 임상 3상 1차 목표 달성했지만…아리바이오 관련주 급락 - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmpNUnlVQ0hINlJ1SnRObmtzSG93SVpnb0R6dGZGWU52OTN2MGdwRmN5cFJIR05iUHNfLTFUQ2JxXzBqZ0ZiWWtnYlhKR0lSaWJuLWFneWticFpCVjZ6RTlkRjVZOGVObHdfLTdWQmNhMnVCVFJ4SW5fc3ZCRlhYYWpfeTN6Tnhq0gGcAUFVX3lxTE1zVjF0YlI5aGFCWUdpUGVscHRwT1hiUWZIQTdyaDlENVhMelEtVW9ZZ2JaZ1AyN2NnS091QTc1bVV3b01ZYkpLQ2hNUEJ3bkpwcWpHd3RSTFhHOXg1ZXo2bWtLTkRUemplbUp1cV9wNDI0X0NaZGNMcWtYOWNsVEdybnFPQk4wN0hGT3RLSThhTTRPajdaUk1fMW1uUg?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오",
+            "임상"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance-stocks",
+      "title": "금융주 체크",
+      "score": 30,
+      "evidence": [
+        {
+          "title": "증안펀드 재무부담 우려 딛고 금융주 '훨훨' - 아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QUFJNd0ZmVGFLa0NINldhUGRRTEdYRHF1UFRXVEJJX3RZYjZ3N1F2Z1hYSVc3bS1kWjBuTDkwTjd4azh0OUtRYVBBcWpFdndVU2l6MlJkR1VMN2FJbFplVQ?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
           ]
         },
         {
-          "title": "코스피 5200선 밑으로 밀렸지만… 지주사·금융주는 ‘빨간불’ - 세계일보",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iODdxRzVMd01NTVhGbjhkb1R6Wk1KTlV6ZUpYNnU5TUl5N3ZPMzAtbHpBYmJYZzRnQWtJZ015ZU5MVEZ6TzNGMFNnM1BfWkJLTVNaStIBVEFVX3lxTE1iODdxRzVMd01NTVhGbjhkb1R6Wk1KTlV6ZUpYNnU5TUl5N3ZPMzAtbHpBYmJYZzRnQWtJZ015ZU5MVEZ6TzNGMFNnM1BfWkJLTVNaSg?oc=5",
+          "title": "KT&G 3600억 자사주 소각…SK·삼성물산·금융주도 주주환원 경쟁 '후끈' - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HeWdPRUhFT3ZjbGM4eUY5UDVGb09aVlJxMmdXcHFtWFNnVlpZd09OcjZGWGV6VmY1bDZ6dk1Hb0FIMW9odXpJYTRaTlA4SXpERVFHY1JMZkFQQjhhcTBSZjQ3VlNVZkUtVm1LZDQwSlVReVBfb25J0gF3QVVfeXFMT0d5Z09FSEVPdmNsYzh5RjlQNUZvT1pWUnEyZ1dwcW1YU2dWWll3T05yNkZYZXpWZjVsNnp2TUdvQUgxb2h1eklhNFpOUDhJekRFUUdjUkxmQVBCOGFxMFJmNDdWU1VmRS1WbUtkNDBKVVF5UF9vbkk?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주",
+            "주주환원"
+          ]
+        },
+        {
+          "title": "금융주가 급등하면서 VN-Index는 29포인트 이상 상승했습니다. - Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdlkxNC1ER0ZXVUtCRndLS1ROWTJBdjNtdDJJSGtDeFp2VThIbDl0dGkwYzBpQm5uTTFMMGo5WkhILU5sdFZVekFzOHhTUGRIalFpYkVkNDh3UjBiOFhkaDZrRVNEQXFqNzBVcmU1LXlIZ3FCM2NmSDltazdPaW1xM1JXSHc5cmc?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
           ]
         },
         {
-          "title": "반도체 약세·금융주 강세 이후 다시 엇갈리는 지수 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnUFJJWjZlSEZjeDRTNEVXMHhZYjFac3F1U1BHcjJqUHppZUtlemVlN2Fpam1GS2pFVzRPN0pjMXU5SEdqMkZaNmlvLVlUQUEwTktoU1VuRmxQRmhOUEoxMFVnVGt4Smc4X3dpTjNidy12R0hLamhxedIBeEFVX3lxTE9GZUtRT2xkY3VKck5QbkRqQmhIcTRiNkdBeE1hQXlTVG1SRENFdDlJdlMxZG5pVk10ekR6alVvNTh1MDRQbzE2Q1duT0NsNndrWUVrX0wwMmxBTVpWaWt5c1BTcENKWTExcWhOYVRNWVB2TG5acHZ4ag?oc=5",
+          "title": "반도체가 흔들릴 때, 금융주와 고배당주가 보이는 이유 - 네이버페이 머니스토리",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBweGhSMTJCMEE5OER1WUVNWkZNNzJJMG5tWkRKQWxWZXkxT2dhQTJoLUtWMUtYcXVoWVFvalpjMnpYRWoyOVNLeFN5TUNTX0FpeXhXWFpXS1U?oc=5",
           "query": "금융주",
           "matchedSignals": [
-            "금융주"
-          ]
-        },
-        {
-          "title": "2027년 금융주 키워드 '안정성'…은행>보험>증권 순 유망 - 데일리메이커",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZU8xZVFVMTJCZDBrdzJVaGJ0MWNJUE9FVE1nNUhSR3FQZWtmSy00WDZhcExlbVVQTmV6R0pCdFVtcjRhNFJSWkp3TTBveV9oa1Q2UTYteFgxTkI0YVA1MlRLZmQzUQ?oc=5",
-          "query": "금융주",
-          "matchedSignals": [
-            "금융주"
+            "금융주",
+            "배당"
           ]
         },
         {
@@ -670,11 +722,20 @@
           ]
         },
         {
-          "title": "AI 관련주 저가매수 유입에 증시 상승⋯\"1320원 저점 테스트\" [환율전망] - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BSVJsMU9WZ1B2cE43OUtKb1ZsYkh4Smc5N3ZfOUUxT29uOXZJTkFNUzBvNVV6dkQzT3o5ajd5MHptVVZWendwZmFrcVpSYjFSV29aUA?oc=5",
-          "query": "오늘 국내증시 관련주",
+          "title": "[테마시황] 증안펀드 가동 기대·美 반도체 급등에 코스피 3%대 상승…증권·AI 인프라 강세 - 인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3ZG1FU3drLWhSanVzV0VWaUluNW5RN21LY0VGNWo2eFVJX0VkWER6b2RtNG9ZdkJjcy10ZWRQSFNrRjlXSUxoQk5sYTVPakRiSmZOeU90UTBxeVdmMVV2cUhxbVNJNjhCeHZZbG8yYzgzSWc3Wnc?oc=5",
+          "query": "국내 주식 급등 테마",
           "matchedSignals": [
             "AI"
+          ]
+        },
+        {
+          "title": "AI 투자의 결실 입증된 미 증시…국내 AI·클라우드·보안 관련주 동반 급등 - 인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzb1FvR0VFWEdWS0xERnhKcDlYTHZISFoyQXZPQkJaMmV5MTI1c1RQbWNZX1RrVV8zM3FzUGpNSEQ1djdiQVo3b1NPRHYxVS13TWcxNl9jNU00UFczMFd2U281X2R1R2dpd2JkM19YQ1NTOGZDUFE?oc=5",
+          "query": "국내 주식 급등 테마",
+          "matchedSignals": [
+            "AI",
+            "클라우드"
           ]
         },
         {
@@ -692,63 +753,55 @@
           "matchedSignals": [
             "AI"
           ]
-        },
-        {
-          "title": "AI 투자의 결실 입증된 미 증시…국내 AI·클라우드·보안 관련주 동반 급등 - 인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzb1FvR0VFWEdWS0xERnhKcDlYTHZISFoyQXZPQkJaMmV5MTI1c1RQbWNZX1RrVV8zM3FzUGpNSEQ1djdiQVo3b1NPRHYxVS13TWcxNl9jNU00UFczMFd2U281X2R1R2dpd2JkM19YQ1NTOGZDUFE?oc=5",
-          "query": "국내 주식 급등 테마",
-          "matchedSignals": [
-            "AI",
-            "클라우드"
-          ]
         }
       ]
     },
     {
-      "slug": "bio-stocks",
-      "title": "바이오 관련주 체크",
-      "score": 28,
+      "slug": "battery-stocks",
+      "title": "2차전지 관련주 체크",
+      "score": 26,
       "evidence": [
         {
-          "title": "코스피 5200선 턱걸이…바이오 폭락·AI주 급등 - 센트럴경제",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VVGlJeGZydlRTUklieC1VRVhpYnBnYmtZRkNubXh1VDN6MGtIeUN6R3lZdkUwMUxmU1UwdENIUmEtMzFXSWZ1Q3U4eWdlaExNbzB1RzVRaU5XYlJ3TGMtLUVHa0xTOUltOEHSAWpBVV95cUxOVVRpSXhmcnZUU1JJYngtVUVYaWJwZ2JrWUZDbm14dVQzejBrSHlDekd5WXZFMDFMZlNVMHRDSFJhLTMxV0lmdUN1OHlnZWhMTW8wdUc1UWlOV2JSd0xjLS1FR2tMUzlJbThB?oc=5",
-          "query": "바이오 관련주",
+          "title": "AI 데이터센터가 키운 LFP 수요…2차전지 관련주 '신바람' - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uMWV0VFhfTDJ5Z1NLY3Y0SE9uOXBEc0ZYaDFPYWR0aVVsVi12c0pTVTJzVUhEWlU0RGRXVXIzV29kbDlsRHIwbkpidTJ5LU8weXlNdEVuVnlpZmM4SFc1WWJOVjVrM2FwWFR2Qy12YTE2SlRrTWtF0gF3QVVfeXFMT24xZXRUWF9MMnlnU0tjdjRIT245cERzRlhoMU9hZHRpVWxWLXZzSlNVMnNVSERaVTREZFdVcjNXb2RsOWxEcjBuSmJ1MnktTzB5eU10RW5WeWlmYzhIVzVZYk5WNWszYXBYVHZDLXZhMTZKVGtNa0U?oc=5",
+          "query": "2차전지 관련주",
           "matchedSignals": [
-            "바이오"
+            "2차전지"
           ]
         },
         {
-          "title": "'먹는 치매약' 3상 성과에도...아리바이오 관련주 급락, 왜? - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80dkJSd2xLTGR6VVMwc2JPYjlqLWpfTVltRmpDV01WY2pDd1E5MWRuemh0WkhsUl9vY0RIcjU2ak1BYWVONnZqdjJfZ083VzktUXJPYi0zSWRyZjJvQmtsOENES0luQnZN0gFuQVVfeXFMT1hYdlAxWjFkZVp4d1dqVllBWXdXQnpUUTY3LTFLeVpKdHMybEFLbjlVLU5fOUx5NmE3TmtjWGxMajJjS1lsLURyU1JPLUN2b0ZZdlY4Y1ZCbE10U0dlOXdjZm9ObDR6dXBPOXJfWEE?oc=5",
-          "query": "바이오 관련주",
+          "title": "특징주, 코스모신소재-2차전지(소재/부품) 테마 상승세에 5.66% ↑ - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTlllLU5BWV9fY2xqbHlwLVYyYjNXNUxHaXMybThJTm43TGJBbEl3RlhST05wVHRiVzRvNWF1QmplNVpoOHNSS0R6a2hCcTFpTWc?oc=5",
+          "query": "2차전지 관련주",
           "matchedSignals": [
-            "바이오"
+            "2차전지"
           ]
         },
         {
-          "title": "[숏폼] 아리바이오 '먹는 치매약', 3상 엇갈린 결과에 관련주 하락 - 히트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ERW9ybEg0RklQMUFKdm1yb2FoaGhTN0pFODI3Ujh6Z0tXckNrcEFxRzZKdmhEOFdaT2MxRDRPRHc0YWZzM3k2THdQUEM0QUNoQzc0NzVfd25IbHcwQ0otS1NwUFRnWEgwQmdr?oc=5",
-          "query": "바이오 관련주",
+          "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW] - 증권플러스",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81T0lPTkViNXBMYnY5MDE3THBMbnhPa3hfMFlsNDA3UDV4RWE4dnlLS2xsQ3lUM293VDh6WG5STF9Lcnpfa0xvWmZyWjRkcGdteFJfMlpybw?oc=5",
+          "query": "2차전지 관련주",
           "matchedSignals": [
-            "바이오"
+            "2차전지",
+            "배터리",
+            "전기차"
           ]
         },
         {
-          "title": "[특징주] ‘먹는 치매약’ 임상 3상 1차 목표 달성했지만…아리바이오 관련주 급락 - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmpNUnlVQ0hINlJ1SnRObmtzSG93SVpnb0R6dGZGWU52OTN2MGdwRmN5cFJIR05iUHNfLTFUQ2JxXzBqZ0ZiWWtnYlhKR0lSaWJuLWFneWticFpCVjZ6RTlkRjVZOGVObHdfLTdWQmNhMnVCVFJ4SW5fc3ZCRlhYYWpfeTN6Tnhq0gGcAUFVX3lxTE1zVjF0YlI5aGFCWUdpUGVscHRwT1hiUWZIQTdyaDlENVhMelEtVW9ZZ2JaZ1AyN2NnS091QTc1bVV3b01ZYkpLQ2hNUEJ3bkpwcWpHd3RSTFhHOXg1ZXo2bWtLTkRUemplbUp1cV9wNDI0X0NaZGNMcWtYOWNsVEdybnFPQk4wN0hGT3RLSThhTTRPajdaUk1fMW1uUg?oc=5",
-          "query": "바이오 관련주",
+          "title": "리튬값 급등에…2차전지주 활짝 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxVm56eUxnckk3dUJlNnZkMmNtNlZ3aUY3NXZ0eGIzSnpOcHlDa0NoVlBOMnc4c3pWY0wwOXdDMzlBOG96ZUlGNVQ2UV93Vkp6bjZoOXp1ZjNUZnRfX21qOGNQWlBvNWdn?oc=5",
+          "query": "2차전지 관련주",
           "matchedSignals": [
-            "바이오",
-            "임상"
+            "2차전지",
+            "리튬"
           ]
         },
         {
-          "title": "'먹는 치매약' 임상 결과 실망…아리바이오 관련주 급락[핫종목] - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tTDdDcm9YRlRiS2xtbmdNd0pCdnpjNkJSWWFyT1B3dGZBQUVxN3pXZUpvQnFmTm1OcmtoR1U5bFBjV0FGTGVjWlMyS2ZHVnNKMVdzWDVtbkFFS25vX2N3?oc=5",
-          "query": "바이오 관련주",
+          "title": "2차전지 전고체 관련주 일제히 강세…이수스페셜티케미컬·레이크머티리얼즈 20% 안팎 급등 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54dFJTMTE1Qk5HeWFIeS16REIzTFZDdEZVUVFTWkNoM054RmJVNmEyMldyUVQ2UjVLOHRsUXVUN2JLZlg2UnoybGE0elB5eFdOY05kTlVwTW5fTHRpOGpyR2szb2NjWEVG?oc=5",
+          "query": "2차전지 관련주",
           "matchedSignals": [
-            "바이오",
-            "임상"
+            "2차전지"
           ]
         }
       ]
@@ -756,7 +809,7 @@
     {
       "slug": "cosmetics-stocks",
       "title": "화장품 관련주 체크",
-      "score": 28,
+      "score": 26,
       "evidence": [
         {
           "title": "[속보] 삐아·마녀공장·한국화장품 주가 급등…화장품 관련주 장초반 강세 - CBC뉴스",
@@ -802,67 +855,16 @@
       ]
     },
     {
-      "slug": "battery-stocks",
-      "title": "2차전지 관련주 체크",
-      "score": 26,
-      "evidence": [
-        {
-          "title": "특징주, 코스모신소재-2차전지(소재/부품) 테마 상승세에 5.66% ↑ - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTlllLU5BWV9fY2xqbHlwLVYyYjNXNUxHaXMybThJTm43TGJBbEl3RlhST05wVHRiVzRvNWF1QmplNVpoOHNSS0R6a2hCcTFpTWc?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "AI 데이터센터가 키운 LFP 수요…2차전지 관련주 '신바람' - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uMWV0VFhfTDJ5Z1NLY3Y0SE9uOXBEc0ZYaDFPYWR0aVVsVi12c0pTVTJzVUhEWlU0RGRXVXIzV29kbDlsRHIwbkpidTJ5LU8weXlNdEVuVnlpZmM4SFc1WWJOVjVrM2FwWFR2Qy12YTE2SlRrTWtF0gF3QVVfeXFMT24xZXRUWF9MMnlnU0tjdjRIT245cERzRlhoMU9hZHRpVWxWLXZzSlNVMnNVSERaVTREZFdVcjNXb2RsOWxEcjBuSmJ1MnktTzB5eU10RW5WeWlmYzhIVzVZYk5WNWszYXBYVHZDLXZhMTZKVGtNa0U?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "2차전지 전고체 관련주 일제히 강세…이수스페셜티케미컬·레이크머티리얼즈 20% 안팎 급등 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54dFJTMTE1Qk5HeWFIeS16REIzTFZDdEZVUVFTWkNoM054RmJVNmEyMldyUVQ2UjVLOHRsUXVUN2JLZlg2UnoybGE0elB5eFdOY05kTlVwTW5fTHRpOGpyR2szb2NjWEVG?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW] - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBINk1Cd1pfM0E5LTVLVWdGNlB4X2Zxam5xdXloaW8zMUFLQjJLLUNFY3ZNLXpzZUdIV2k4OHFFaWU0c2ZkNWRfcVZzSER4ekd0NTItMldMUmlRdw?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지",
-            "배터리",
-            "전기차"
-          ]
-        },
-        {
-          "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW] - 증권플러스",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81T0lPTkViNXBMYnY5MDE3THBMbnhPa3hfMFlsNDA3UDV4RWE4dnlLS2xsQ3lUM293VDh6WG5STF9Lcnpfa0xvWmZyWjRkcGdteFJfMlpybw?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지",
-            "배터리",
-            "전기차"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "power-equipment-stocks",
       "title": "전력기기 관련주 체크",
-      "score": 15,
+      "score": 16,
       "evidence": [
         {
-          "title": "뉴욕증시 기술주 투매 확산…국내 반도체·전력기기 수혜주도 시험대 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JcC1MV0QwR2RYYlBDSlk1M0lpT3lsMXVwTTN3X0hrSWpzVjZpUVdLT3ktNy0tMTN5YWJabURzVlhERWJCQkZ0YTBTZmp6cEphRGJaQ2VqbUt4Ql9XcWxaOTJmcG1uMV9oanc2d2JZSnpGcjDSAXdBVV95cUxQV19IWTNDQ1NWS3otY0xaQ1pyYVZscW5iYk9Pem1hajdyMW1JcVZjMDd3Yk9jUTFrRU01UkRLNWdyT0NvcVhfS1ZrNXBRX2xpd3Q5Qk5sWHBpOUJIb241Si1zMWVSVmVHa1k2WDg1bnJzNWs4MTFVdw?oc=5",
-          "query": "전력기기 관련주",
+          "title": "AI 데이터센터 인터커넥트 수요 급증: 어느 광통신 관련주가 가장 큰 수혜를 볼까? 주목할 미국 주식 5선 - TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQc09UNUhKbnJWajZObGJkNFhTc1QtWTFna0hMYnpXanJoTURpNDI3eGZVSGpxYVQyODZaUXVCLW1NSWQ5REY4Y0dwQ2ZqMENaNzRUTmFCTUw3dUFsOGNSb3dEX3AzV0ctV2pnUm5mUnFiZnRsZ2ZYX043QlJXRE10VVl3RkFvREFybXgwOVRDWVNTX0o1RHlieFk4VFhuTzgxM1lZSnVwbGlLSWlYcjlpMnRSb3FwUVFfWXZ5UEYzcmxXVko0RzZmSlV1NA?oc=5",
+          "query": "증시 수혜주 관련주",
           "matchedSignals": [
-            "전력기기"
+            "데이터센터"
           ]
         },
         {
@@ -891,8 +893,8 @@
           ]
         },
         {
-          "title": "전력기기 관련주 최근 급반등, 피크아웃 우려 씻어내나 - https://www.2news.co.kr/",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80YVFtSzVFSFozenRkTjRYQk4xR3pNNG9uUlJGSFB2MHJKNFNSSVN0UlJsdk1XZDJVMG9qaXpPUF92dTE1R3JydWUtZzhJaFFKTXI1N3lTa2IyWEV6Ym5KSHBHSFJWVWVO?oc=5",
+          "title": "뉴욕증시 기술주 투매 확산…국내 반도체·전력기기 수혜주도 시험대 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JcC1MV0QwR2RYYlBDSlk1M0lpT3lsMXVwTTN3X0hrSWpzVjZpUVdLT3ktNy0tMTN5YWJabURzVlhERWJCQkZ0YTBTZmp6cEphRGJaQ2VqbUt4Ql9XcWxaOTJmcG1uMV9oanc2d2JZSnpGcjDSAXdBVV95cUxQV19IWTNDQ1NWS3otY0xaQ1pyYVZscW5iYk9Pem1hajdyMW1JcVZjMDd3Yk9jUTFrRU01UkRLNWdyT0NvcVhfS1ZrNXBRX2xpd3Q5Qk5sWHBpOUJIb241Si1zMWVSVmVHa1k2WDg1bnJzNWs4MTFVdw?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기"
