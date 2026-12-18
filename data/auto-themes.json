@@ -1,5 +1,5 @@
 {
-  "discoveredAt": "2026-12-17T15:46:11.216Z",
+  "discoveredAt": "2026-12-18T05:11:20.000Z",
   "source": "Google News RSS + allowlisted theme rules",
   "minimumScore": 2,
   "maxPromotedThemes": 6,
@@ -58,7 +58,7 @@
         "hbm-stocks.html",
         "robot-stocks.html"
       ],
-      "score": 32,
+      "score": 31,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -70,9 +70,9 @@
           ]
         },
         {
-          "title": "[이 시각 시황] 코스피 6천선 위 강세·코스닥 하락…의료AI·JYP엔터·반도체·광통신 관련주 주목 - SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UV09vSmpocUoxYnRZRlRfa1p0alAxbTJkNm1TU1FtVnVydXBIQUFDNTl0dlh5ZUhMNlVuRHpPV2tqZExVUFFDd3FEemVpY0s5a1dZ0gFYQVVfeXFMT1FzUHVMOHoyQjlfU1VadkZScl9vUHJhbW9WbFFiSUlCbWdETlFJVVlQZS1DRlJMQWt3N1YwV0JMS1lKRFQ0Wkt1X0FxbThSQ2g4TzFEb3R4ZA?oc=5",
-          "query": "코스피 코스닥 테마 관련주",
+          "title": "AI 관련주 저가매수 유입에 증시 상승⋯\"1320원 저점 테스트\" [환율전망] - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BSVJsMU9WZ1B2cE43OUtKb1ZsYkh4Smc5N3ZfOUUxT29uOXZJTkFNUzBvNVV6dkQzT3o5ajd5MHptVVZWendwZmFrcVpSYjFSV29aUA?oc=5",
+          "query": "오늘 국내증시 관련주",
           "matchedSignals": [
             "AI"
           ]
@@ -161,12 +161,19 @@
       "autoDiscovered": true,
       "evidence": [
         {
-          "title": "이제부터 ‘금융주’의 시간…배당수익률 7% 기업 10곳 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xcXJ1QV92WkppR1g2aGxyUElpSjU1a0h5OGpLY21qMFFtQUlTMEk2ME0zNDl2UjhYcnZ5Q05uOEZRSzZoUzlzek1HMjFleTZyLWs3RA?oc=5",
+          "title": "미국증시 다우지수 '급등'...캐터필러 · 빅테크주 · 금융주 '활짝' - 초이스경제",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82SGYyMDhGVmJUZXFMZEtLaDZobTVnMUNRWHBCQkpZR2Q3MnNUZ0hRYXZhOTZ3a3p4Vmw3YVlQV2gtQmpkblZ6bVdRYk9MQWhTZ2h1czBGc2lISEpybjRheHdJeXg4LWhQaXBtOHpNTdIBc0FVX3lxTFBzdTlRbjJHMGRuRENfYTZGdzRPMWhfS0M4dGtSc01xOVdXTlhINFA3Z1V0OXhVQWJYY0dWdTh2Znhkb3Z2RDAxZ1hpNDZvT1VKY1hKTEY4MFlLeG0zT2xIY2pLSFZ2dFNPMmRNOHgyZ1dRRmM?oc=5",
           "query": "금융주",
           "matchedSignals": [
-            "금융주",
-            "배당"
+            "금융주"
+          ]
+        },
+        {
+          "title": "미국 금융주, 고금리와 사이버 위협으로 약세 지속 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHV3YzWHpRTlBhSnl5QVZnU3drNzBJclFaWm9oRWVUMnFoc3FfYjAzS3h2MWd0bGktSUkyc01UTWUtSU5NMExybmdUOGhPUU54MWc?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주"
           ]
         },
         {
@@ -178,25 +185,17 @@
           ]
         },
         {
-          "title": "[증시 레이더] 코스피 2.36% 급락⋯금융주 추락에 5천선 턱걸이 - 포커스온경제",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EUG5JVzY0ck5vYi1sZGozYkM0cDBmWFhhOGJyLUdia0gybmhENVN4Q3FBQlBuUVI5MWluRzVLVkhuYlFhSUFVZ1RMeEs2X0FhR2JhWEsxU094Z2NwRm5r?oc=5",
-          "query": "금융주",
-          "matchedSignals": [
-            "금융주"
-          ]
-        },
-        {
-          "title": "조달비용 상승·당국 제재 등 악재에 4대 금융주 부침…주주환원 통해 내년 반등하나 - 아시아투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83OHRLQ1otaWJxdEJpS3U3S0VfVlFmeFF5cnlwdkFNOWxGNjlIaHFqRlJJOFpjMGFFLUgtMm16QzdzV3JZcWttREcwNUNya2xhZ09qUmx0UDE4VzViNU5lSkM4V1MyazhsMW00V1Nn?oc=5",
+          "title": "미래에셋자산운용, 배당 ETF 2종 정기변경…증권·금융주 편입 확대 - 직썰",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmWjFNYzdGblB3Q3dzdTRXNDhFdjM5OGowZWpiZnZjN3hOcnRfNXpyak5TMlJLd1VhOV9SdEhGVXNkWW5QLWdtazdWVXlMZzJPYkUyWUZEVUdOTm8wRDFhR2JhZnViZjZF0gFsQVVfeXFMT0hxajBka0lmVE13VjJoQld5SE8tLUo5ZllzYmhBcU02Q0Y5VW1yTDlPU1l5dkExeUJlZ3FEbmlOejFPRF9Ic2RsSkNuM1FpYnlIb0MxOEdNQXRTRFItTmNnY0JKOFlxbjV0MW82?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주",
-            "주주환원"
+            "배당"
           ]
         },
         {
-          "title": "반도체보다 더 빠진 금융주…AI 불안 넘어 경기 둔화 신호? - 뉴스버스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03enVuMXBFU0lERnFBc2pfc2VZWlNmR3IwdGg2a01TOHk2V2dQVDNVdnZEZnluV1h0UDdIUGRZNEpqZkJLYXJRY2x0eXloR3BmZU1aR0NGUlEybDhCT0JYOVU5dFNnakpfdHfSAW5BVV95cUxOb0RuSlBSY3ZrWU1WelJtSDItQ0ZpdEVETE1OdVdBZ25yU1VYazdpZ05ZNmZUNzY2X1gxcnF0Z3FBYjBOMVNhYm41VzY5R2gzbHZGXzlaVV8yd205ZGV3Mm9FSWM2aGU5V09tUjgyUQ?oc=5",
+          "title": "[증시 레이더] 코스피 2.36% 급락⋯금융주 추락에 5천선 턱걸이 - 포커스온경제",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EUG5JVzY0ck5vYi1sZGozYkM0cDBmWFhhOGJyLUdia0gybmhENVN4Q3FBQlBuUVI5MWluRzVLVkhuYlFhSUFVZ1RMeEs2X0FhR2JhWEsxU094Z2NwRm5r?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
@@ -457,7 +456,7 @@
         "kospi-kosdaq.html",
         "hbm-stocks.html"
       ],
-      "score": 19,
+      "score": 23,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -558,7 +557,7 @@
         "hbm-stocks.html",
         "nuclear-stocks.html"
       ],
-      "score": 14,
+      "score": 16,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -587,16 +586,17 @@
           ]
         },
         {
-          "title": "미국 BAAJA법과 전력기기 관련주 4종목 - 브런치",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Mc3dVN28wZ1RseGZkVEN1aFZBeWRtbmFQV0hvcDdfR3RnTGFCVXZaZm12V1EyN3hVS3hpOHgzbC1TNE40eTNF?oc=5",
+          "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
-            "전력기기"
+            "전력기기",
+            "데이터센터"
           ]
         },
         {
-          "title": "美 전력 인프라 개혁 기대감에…전력기기·전선주 '들썩'[종목NOW] - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ObzBMZEZYNldVRG96Z0dJUWtYOWtmVzdYWXdLMWI2S2dXVGcwZ0dmNGVTcGI3aXJtMzhyMXR6ZHBrUEY2dFFaaEVTQU5ieElNUFdmWF85Wjl4Zw?oc=5",
+          "title": "[특징주] 전선·전력기기주, 美 인프라 투자 확대 기대에 강세…대한전선 8%↑ - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hQVJhdXFQUUcyUnFpSGRhWEVnS2R1N1ZJWUZTOHFFNTBXM05ZcnlHdFMwdm5rTmQzS25Zajg1cHkyVWw3MnFnVTJBYjRwRnVBeE9od01GMTB0Zw?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기",
@@ -610,7 +610,7 @@
     {
       "slug": "ai-software-stocks",
       "title": "AI 소프트웨어 관련주 체크",
-      "score": 32,
+      "score": 31,
       "evidence": [
         {
           "title": "[오늘의 증시]美 AI주 폭락에 코스피 또 '검은 금요일' 공포…반도체 충격 불가피 - 뉴시스",
@@ -621,9 +621,9 @@
           ]
         },
         {
-          "title": "[이 시각 시황] 코스피 6천선 위 강세·코스닥 하락…의료AI·JYP엔터·반도체·광통신 관련주 주목 - SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UV09vSmpocUoxYnRZRlRfa1p0alAxbTJkNm1TU1FtVnVydXBIQUFDNTl0dlh5ZUhMNlVuRHpPV2tqZExVUFFDd3FEemVpY0s5a1dZ0gFYQVVfeXFMT1FzUHVMOHoyQjlfU1VadkZScl9vUHJhbW9WbFFiSUlCbWdETlFJVVlQZS1DRlJMQWt3N1YwV0JMS1lKRFQ0Wkt1X0FxbThSQ2g4TzFEb3R4ZA?oc=5",
-          "query": "코스피 코스닥 테마 관련주",
+          "title": "AI 관련주 저가매수 유입에 증시 상승⋯\"1320원 저점 테스트\" [환율전망] - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BSVJsMU9WZ1B2cE43OUtKb1ZsYkh4Smc5N3ZfOUUxT29uOXZJTkFNUzBvNVV6dkQzT3o5ajd5MHptVVZWendwZmFrcVpSYjFSV29aUA?oc=5",
+          "query": "오늘 국내증시 관련주",
           "matchedSignals": [
             "AI"
           ]
@@ -661,12 +661,19 @@
       "score": 31,
       "evidence": [
         {
-          "title": "이제부터 ‘금융주’의 시간…배당수익률 7% 기업 10곳 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xcXJ1QV92WkppR1g2aGxyUElpSjU1a0h5OGpLY21qMFFtQUlTMEk2ME0zNDl2UjhYcnZ5Q05uOEZRSzZoUzlzek1HMjFleTZyLWs3RA?oc=5",
+          "title": "미국증시 다우지수 '급등'...캐터필러 · 빅테크주 · 금융주 '활짝' - 초이스경제",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82SGYyMDhGVmJUZXFMZEtLaDZobTVnMUNRWHBCQkpZR2Q3MnNUZ0hRYXZhOTZ3a3p4Vmw3YVlQV2gtQmpkblZ6bVdRYk9MQWhTZ2h1czBGc2lISEpybjRheHdJeXg4LWhQaXBtOHpNTdIBc0FVX3lxTFBzdTlRbjJHMGRuRENfYTZGdzRPMWhfS0M4dGtSc01xOVdXTlhINFA3Z1V0OXhVQWJYY0dWdTh2Znhkb3Z2RDAxZ1hpNDZvT1VKY1hKTEY4MFlLeG0zT2xIY2pLSFZ2dFNPMmRNOHgyZ1dRRmM?oc=5",
           "query": "금융주",
           "matchedSignals": [
-            "금융주",
-            "배당"
+            "금융주"
+          ]
+        },
+        {
+          "title": "미국 금융주, 고금리와 사이버 위협으로 약세 지속 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHV3YzWHpRTlBhSnl5QVZnU3drNzBJclFaWm9oRWVUMnFoc3FfYjAzS3h2MWd0bGktSUkyc01UTWUtSU5NMExybmdUOGhPUU54MWc?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주"
           ]
         },
         {
@@ -678,25 +685,17 @@
           ]
         },
         {
-          "title": "[증시 레이더] 코스피 2.36% 급락⋯금융주 추락에 5천선 턱걸이 - 포커스온경제",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EUG5JVzY0ck5vYi1sZGozYkM0cDBmWFhhOGJyLUdia0gybmhENVN4Q3FBQlBuUVI5MWluRzVLVkhuYlFhSUFVZ1RMeEs2X0FhR2JhWEsxU094Z2NwRm5r?oc=5",
-          "query": "금융주",
-          "matchedSignals": [
-            "금융주"
-          ]
-        },
-        {
-          "title": "조달비용 상승·당국 제재 등 악재에 4대 금융주 부침…주주환원 통해 내년 반등하나 - 아시아투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83OHRLQ1otaWJxdEJpS3U3S0VfVlFmeFF5cnlwdkFNOWxGNjlIaHFqRlJJOFpjMGFFLUgtMm16QzdzV3JZcWttREcwNUNya2xhZ09qUmx0UDE4VzViNU5lSkM4V1MyazhsMW00V1Nn?oc=5",
+          "title": "미래에셋자산운용, 배당 ETF 2종 정기변경…증권·금융주 편입 확대 - 직썰",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmWjFNYzdGblB3Q3dzdTRXNDhFdjM5OGowZWpiZnZjN3hOcnRfNXpyak5TMlJLd1VhOV9SdEhGVXNkWW5QLWdtazdWVXlMZzJPYkUyWUZEVUdOTm8wRDFhR2JhZnViZjZF0gFsQVVfeXFMT0hxajBka0lmVE13VjJoQld5SE8tLUo5ZllzYmhBcU02Q0Y5VW1yTDlPU1l5dkExeUJlZ3FEbmlOejFPRF9Ic2RsSkNuM1FpYnlIb0MxOEdNQXRTRFItTmNnY0JKOFlxbjV0MW82?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주",
-            "주주환원"
+            "배당"
           ]
         },
         {
-          "title": "반도체보다 더 빠진 금융주…AI 불안 넘어 경기 둔화 신호? - 뉴스버스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03enVuMXBFU0lERnFBc2pfc2VZWlNmR3IwdGg2a01TOHk2V2dQVDNVdnZEZnluV1h0UDdIUGRZNEpqZkJLYXJRY2x0eXloR3BmZU1aR0NGUlEybDhCT0JYOVU5dFNnakpfdHfSAW5BVV95cUxOb0RuSlBSY3ZrWU1WelJtSDItQ0ZpdEVETE1OdVdBZ25yU1VYazdpZ05ZNmZUNzY2X1gxcnF0Z3FBYjBOMVNhYm41VzY5R2gzbHZGXzlaVV8yd205ZGV3Mm9FSWM2aGU5V09tUjgyUQ?oc=5",
+          "title": "[증시 레이더] 코스피 2.36% 급락⋯금융주 추락에 5천선 턱걸이 - 포커스온경제",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EUG5JVzY0ck5vYi1sZGozYkM0cDBmWFhhOGJyLUdia0gybmhENVN4Q3FBQlBuUVI5MWluRzVLVkhuYlFhSUFVZ1RMeEs2X0FhR2JhWEsxU094Z2NwRm5r?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
@@ -803,7 +802,7 @@
     {
       "slug": "battery-stocks",
       "title": "2차전지 관련주 체크",
-      "score": 19,
+      "score": 23,
       "evidence": [
         {
           "title": "2차전지 관련주 희비 교차…이수스페셜티케미컬 6%대 도약, 에코프로·포스코퓨처엠 향방은? - CBC뉴스",
@@ -852,7 +851,7 @@
     {
       "slug": "power-equipment-stocks",
       "title": "전력기기 관련주 체크",
-      "score": 14,
+      "score": 16,
       "evidence": [
         {
           "title": "AI 데이터센터 인터커넥트 수요 급증: 어느 광통신 관련주가 가장 큰 수혜를 볼까? 주목할 미국 주식 5선 - TradingKey",
@@ -880,16 +879,17 @@
           ]
         },
         {
-          "title": "미국 BAAJA법과 전력기기 관련주 4종목 - 브런치",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Mc3dVN28wZ1RseGZkVEN1aFZBeWRtbmFQV0hvcDdfR3RnTGFCVXZaZm12V1EyN3hVS3hpOHgzbC1TNE40eTNF?oc=5",
+          "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
-            "전력기기"
+            "전력기기",
+            "데이터센터"
           ]
         },
         {
-          "title": "美 전력 인프라 개혁 기대감에…전력기기·전선주 '들썩'[종목NOW] - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ObzBMZEZYNldVRG96Z0dJUWtYOWtmVzdYWXdLMWI2S2dXVGcwZ0dmNGVTcGI3aXJtMzhyMXR6ZHBrUEY2dFFaaEVTQU5ieElNUFdmWF85Wjl4Zw?oc=5",
+          "title": "[특징주] 전선·전력기기주, 美 인프라 투자 확대 기대에 강세…대한전선 8%↑ - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hQVJhdXFQUUcyUnFpSGRhWEVnS2R1N1ZJWUZTOHFFNTBXM05ZcnlHdFMwdm5rTmQzS25Zajg1cHkyVWw3MnFnVTJBYjRwRnVBeE9od01GMTB0Zw?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기",
