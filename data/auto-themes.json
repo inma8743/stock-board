@@ -1,5 +1,5 @@
 {
-  "discoveredAt": "2026-12-20T04:51:53.029Z",
+  "discoveredAt": "2026-12-20T15:13:04.801Z",
   "source": "Google News RSS + allowlisted theme rules",
   "minimumScore": 2,
   "maxPromotedThemes": 6,
@@ -57,20 +57,20 @@
       "related": [
         "kospi-kosdaq.html"
       ],
-      "score": 36,
+      "score": 34,
       "autoDiscovered": true,
       "evidence": [
         {
-          "title": "반도체보다 더 빠진 금융주…AI 불안 넘어 경기 둔화 신호? - 뉴스버스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03enVuMXBFU0lERnFBc2pfc2VZWlNmR3IwdGg2a01TOHk2V2dQVDNVdnZEZnluV1h0UDdIUGRZNEpqZkJLYXJRY2x0eXloR3BmZU1aR0NGUlEybDhCT0JYOVU5dFNnakpfdHfSAW5BVV95cUxOb0RuSlBSY3ZrWU1WelJtSDItQ0ZpdEVETE1OdVdBZ25yU1VYazdpZ05ZNmZUNzY2X1gxcnF0Z3FBYjBOMVNhYm41VzY5R2gzbHZGXzlaVV8yd205ZGV3Mm9FSWM2aGU5V09tUjgyUQ?oc=5",
+          "title": "미국 금융주, 고금리와 사이버 위협으로 약세 지속 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHV3YzWHpRTlBhSnl5QVZnU3drNzBJclFaWm9oRWVUMnFoc3FfYjAzS3h2MWd0bGktSUkyc01UTWUtSU5NMExybmdUOGhPUU54MWc?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
           ]
         },
         {
-          "title": "미국 금융주, 고금리와 사이버 위협으로 약세 지속 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHV3YzWHpRTlBhSnl5QVZnU3drNzBJclFaWm9oRWVUMnFoc3FfYjAzS3h2MWd0bGktSUkyc01UTWUtSU5NMExybmdUOGhPUU54MWc?oc=5",
+          "title": "반도체보다 더 빠진 금융주…AI 불안 넘어 경기 둔화 신호? - 뉴스버스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03enVuMXBFU0lERnFBc2pfc2VZWlNmR3IwdGg2a01TOHk2V2dQVDNVdnZEZnluV1h0UDdIUGRZNEpqZkJLYXJRY2x0eXloR3BmZU1aR0NGUlEybDhCT0JYOVU5dFNnakpfdHfSAW5BVV95cUxOb0RuSlBSY3ZrWU1WelJtSDItQ0ZpdEVETE1OdVdBZ25yU1VYazdpZ05ZNmZUNzY2X1gxcnF0Z3FBYjBOMVNhYm41VzY5R2gzbHZGXzlaVV8yd205ZGV3Mm9FSWM2aGU5V09tUjgyUQ?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
@@ -93,11 +93,12 @@
           ]
         },
         {
-          "title": "“AI만 빠지는 것이 아니다”…유안타證, 금융주 동반 급락에 경기 둔화 우려 - 디지털데일리",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tVklfN1A4VGdxY1FSQVlXbUdERVd3MVk4a0lLOGlxNXE3RXFaZXllb3VvTUJESUFTNzN3bmgzQ2dLNWZCdEtaa0RKdzZ4bGJTcElTR0VEeTc2ZC1NaUZzMUdB?oc=5",
+          "title": "조달비용 상승·당국 제재 등 악재에 4대 금융주 부침…주주환원 통해 내년 반등하나 - 아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83OHRLQ1otaWJxdEJpS3U3S0VfVlFmeFF5cnlwdkFNOWxGNjlIaHFqRlJJOFpjMGFFLUgtMm16QzdzV3JZcWttREcwNUNya2xhZ09qUmx0UDE4VzViNU5lSkM4V1MyazhsMW00V1Nn?oc=5",
           "query": "금융주",
           "matchedSignals": [
-            "금융주"
+            "금융주",
+            "주주환원"
           ]
         }
       ]
@@ -156,7 +157,7 @@
         "hbm-stocks.html",
         "robot-stocks.html"
       ],
-      "score": 33,
+      "score": 31,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -197,6 +198,108 @@
           "query": "국내 주식 급등 테마",
           "matchedSignals": [
             "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "battery-stocks",
+      "title": "2차전지 관련주 체크",
+      "pageTitle": "2차전지 관련주 뉴스 체크 | 배터리 테마 체크",
+      "description": "LG에너지솔루션, 삼성SDI, 에코프로비엠 등 2차전지 관련주의 뉴스, 수급, 실적 체크포인트를 모아보는 정보 페이지입니다.",
+      "keywords": "2차전지 관련주, 배터리 관련주, LG에너지솔루션, 삼성SDI, 에코프로비엠",
+      "intro": "2차전지 테마는 전기차 수요, 소재 가격, 미국 정책, 고객사 투자 뉴스에 민감합니다. 기대감과 실적 반영 속도를 나눠 보는 것이 중요합니다.",
+      "searchQueries": [
+        "2차전지 관련주",
+        "배터리 관련주",
+        "전기차 배터리 수혜주"
+      ],
+      "stocks": [
+        {
+          "name": "LG에너지솔루션",
+          "code": "373220",
+          "tags": [
+            "배터리",
+            "전기차",
+            "대형주"
+          ],
+          "summary": "전기차 배터리 대표 종목입니다. 고객사 수요, 증설 계획, 수익성 개선 여부를 확인하세요."
+        },
+        {
+          "name": "삼성SDI",
+          "code": "006400",
+          "tags": [
+            "배터리",
+            "전고체",
+            "전기차"
+          ],
+          "summary": "배터리와 전자재료 이슈가 함께 반영됩니다. 전고체 배터리 기대감과 실적 흐름을 구분해서 보세요."
+        },
+        {
+          "name": "에코프로비엠",
+          "code": "247540",
+          "tags": [
+            "양극재",
+            "소재",
+            "성장주"
+          ],
+          "summary": "양극재 대표 종목으로 자주 검색됩니다. 소재 가격, 고객사 발주, 재고 부담을 함께 확인하세요."
+        }
+      ],
+      "checklist": [
+        "전기차 수요 둔화 또는 회복 신호가 있는가?",
+        "소재 가격과 재고 부담이 완화되고 있는가?",
+        "증설 투자가 실제 수주와 연결되는가?",
+        "정책 뉴스에 따른 단기 테마 과열은 아닌가?"
+      ],
+      "related": [
+        "kospi-kosdaq.html",
+        "hbm-stocks.html"
+      ],
+      "score": 27,
+      "autoDiscovered": true,
+      "evidence": [
+        {
+          "title": "2차전지 관련주 희비 교차…이수스페셜티케미컬 6%대 도약, 에코프로·포스코퓨처엠 향방은? - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhbVRjYnJUNlNLOF9VQVBwbmFGMjdWZnJuR1dTUllXVnM1enNHLV9QSEFTNmthUURURzJDQ2dMSXpta0lGeGhJY1ozSnh4VjBtcjRxN3ZXWlJfWFFER2NBZ0g5WW9TR1R0?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지"
+          ]
+        },
+        {
+          "title": "양극재부터 분리막까지… 2차전지 소재·부품주 펄펄 끓어 오를까 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CZ2FrYnVpelVlQUxuQVF5SDJRd1RYM2tVTzVxbnRXUm4yVDlMS1V4b1RCUk40V01hamxvUW1lZ1pWamh1Tzc4aFh5R2Z4ejBuNFNhS2J1c3pESXl5MWVobWZfMUhMMmIyVm42VTYtYzdYdmfSAXdBVV95cUxPRzRDMjZEY2xFMGNlYlNBamVPTTJpYWpfbzNqUXpKWThDUGpyNHV5dUZ1Si00OWpzT1FLbERfazRXbElWNzdTLTE0QzdYdVJsQ3BkZURPVEt4VDJvbktfVEFZaEJFbTNzWWg4QjZPZ0oxR1pWZUoyQQ?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지",
+            "양극재"
+          ]
+        },
+        {
+          "title": "반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까 - 매일신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2WUgzN05BLUt2NFFDRWNXcVMtZVlQWnR5Vi1nekp0WEJhM19zbllXYlNDdWUwV3doeVIzY1VYUFdtT0NwRjUyNkVITWdZY0hEaEl3cHlOTjhrVHFITkkzdkJB?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지"
+          ]
+        },
+        {
+          "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW] - 증권플러스",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81T0lPTkViNXBMYnY5MDE3THBMbnhPa3hfMFlsNDA3UDV4RWE4dnlLS2xsQ3lUM293VDh6WG5STF9Lcnpfa0xvWmZyWjRkcGdteFJfMlpybw?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지",
+            "배터리",
+            "전기차"
+          ]
+        },
+        {
+          "title": "특징주, 삼성SDI-2차전지(전고체) 테마 상승세에 5.21% ↑ - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HYW9kZUZQNmR0TW8ya2Nfal9aQWlkaUNBSmRyVmtiaHdTVEx5a0ZvQnVoZ0FnVjNBdlM2ZkVzbk1SVXN0cmxsWEVKUDRfTUtEaUE?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지"
           ]
         }
       ]
@@ -258,16 +361,16 @@
       "autoDiscovered": true,
       "evidence": [
         {
-          "title": "증시 파랗게 질렸지만 '한한령' 관련주 질주…한국화장품 10%↑ - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaVBRNWpELVRLSTM5aFhUTVUwbmphTW9YT3M1TGRUTTVFV3dTRDY0NGxFWlNvNXN2TVBQMHpCZ0dUaUdaU0R5blpmbkFRNXdQNWItdWxNOWd4SWNHMG81S9IBeEFVX3lxTE5vLUJRY044R09KTlMxZ0gzRFNHX0FPZzNnazV1R0VmZEM3RXlaUXBMNkZaZUhScDBOdFJIdkp6dVY1cEFmTDNiTUtmczFWRmdERnpqSFNnNUVYWWt3SUJoLU43dTl2R2RXS19qRFp4cmNQMFRfUEdaMA?oc=5",
+          "title": "화장품 관련주, 증시 급락에도 '껑충'…한국화장품·마녀공장 등 도약 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4NkJZdlRZVjhneHVQMm1DRTNwY2EzcDAzTnlpVU5XLVZzZm1yWHVGN2lpZUZjR3Y4Mm5tTFI0S1dXbnB4a3VhS1hKRmw4YzhHbmtGZWxBaC1tSjI1dzBrNFBYWUlEOHEx?oc=5",
           "query": "화장품 관련주",
           "matchedSignals": [
             "화장품"
           ]
         },
         {
-          "title": "화장품 관련주, 증시 급락에도 '껑충'…한국화장품·마녀공장 등 도약 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4NkJZdlRZVjhneHVQMm1DRTNwY2EzcDAzTnlpVU5XLVZzZm1yWHVGN2lpZUZjR3Y4Mm5tTFI0S1dXbnB4a3VhS1hKRmw4YzhHbmtGZWxBaC1tSjI1dzBrNFBYWUlEOHEx?oc=5",
+          "title": "증시 파랗게 질렸지만 '한한령' 관련주 질주…한국화장품 10%↑ - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaVBRNWpELVRLSTM5aFhUTVUwbmphTW9YT3M1TGRUTTVFV3dTRDY0NGxFWlNvNXN2TVBQMHpCZ0dUaUdaU0R5blpmbkFRNXdQNWItdWxNOWd4SWNHMG81S9IBeEFVX3lxTE5vLUJRY044R09KTlMxZ0gzRFNHX0FPZzNnazV1R0VmZEM3RXlaUXBMNkZaZUhScDBOdFJIdkp6dVY1cEFmTDNiTUtmczFWRmdERnpqSFNnNUVYWWt3SUJoLU43dTl2R2RXS19qRFp4cmNQMFRfUEdaMA?oc=5",
           "query": "화장품 관련주",
           "matchedSignals": [
             "화장품"
@@ -296,107 +399,6 @@
           "query": "화장품 관련주",
           "matchedSignals": [
             "화장품"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "battery-stocks",
-      "title": "2차전지 관련주 체크",
-      "pageTitle": "2차전지 관련주 뉴스 체크 | 배터리 테마 체크",
-      "description": "LG에너지솔루션, 삼성SDI, 에코프로비엠 등 2차전지 관련주의 뉴스, 수급, 실적 체크포인트를 모아보는 정보 페이지입니다.",
-      "keywords": "2차전지 관련주, 배터리 관련주, LG에너지솔루션, 삼성SDI, 에코프로비엠",
-      "intro": "2차전지 테마는 전기차 수요, 소재 가격, 미국 정책, 고객사 투자 뉴스에 민감합니다. 기대감과 실적 반영 속도를 나눠 보는 것이 중요합니다.",
-      "searchQueries": [
-        "2차전지 관련주",
-        "배터리 관련주",
-        "전기차 배터리 수혜주"
-      ],
-      "stocks": [
-        {
-          "name": "LG에너지솔루션",
-          "code": "373220",
-          "tags": [
-            "배터리",
-            "전기차",
-            "대형주"
-          ],
-          "summary": "전기차 배터리 대표 종목입니다. 고객사 수요, 증설 계획, 수익성 개선 여부를 확인하세요."
-        },
-        {
-          "name": "삼성SDI",
-          "code": "006400",
-          "tags": [
-            "배터리",
-            "전고체",
-            "전기차"
-          ],
-          "summary": "배터리와 전자재료 이슈가 함께 반영됩니다. 전고체 배터리 기대감과 실적 흐름을 구분해서 보세요."
-        },
-        {
-          "name": "에코프로비엠",
-          "code": "247540",
-          "tags": [
-            "양극재",
-            "소재",
-            "성장주"
-          ],
-          "summary": "양극재 대표 종목으로 자주 검색됩니다. 소재 가격, 고객사 발주, 재고 부담을 함께 확인하세요."
-        }
-      ],
-      "checklist": [
-        "전기차 수요 둔화 또는 회복 신호가 있는가?",
-        "소재 가격과 재고 부담이 완화되고 있는가?",
-        "증설 투자가 실제 수주와 연결되는가?",
-        "정책 뉴스에 따른 단기 테마 과열은 아닌가?"
-      ],
-      "related": [
-        "kospi-kosdaq.html",
-        "hbm-stocks.html"
-      ],
-      "score": 26,
-      "autoDiscovered": true,
-      "evidence": [
-        {
-          "title": "2차전지 관련주 희비 교차…이수스페셜티케미컬 6%대 도약, 에코프로·포스코퓨처엠 향방은? - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhbVRjYnJUNlNLOF9VQVBwbmFGMjdWZnJuR1dTUllXVnM1enNHLV9QSEFTNmthUURURzJDQ2dMSXpta0lGeGhJY1ozSnh4VjBtcjRxN3ZXWlJfWFFER2NBZ0g5WW9TR1R0?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "2차전지 소재주 다시 움직이…POSCO홀딩스·LG화학 거래 집중 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DMUR0SHFQaG5ib1RLaEFlY3RzSlJqaUczNmRkdm52Q2RoRkF4X09URGRCa0JEaTJjWGxXaV9qODItelY5Tk9DQW16MFFpYVR5dXB2ak1yLWFsYlQwdVRlTXhtdTFwSEtKM3FRNkNGTVZWck3SAXdBVV95cUxQTUtOb3hvT3I3eTM5aVpaaF9CNXNQX0NEWlVxMTFGRml1bVRKVjgtcUNPVzlCM0RXbk1XUnQ4NUU1WXJCTzdjN0FUV3loMC1oWGRMRzl3d09uRjlDdFBzLWVVNzhfVUFJQ0ZvcUVMR1BoX1VFVi1DRQ?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까 - 매일신문",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2WUgzN05BLUt2NFFDRWNXcVMtZVlQWnR5Vi1nekp0WEJhM19zbllXYlNDdWUwV3doeVIzY1VYUFdtT0NwRjUyNkVITWdZY0hEaEl3cHlOTjhrVHFITkkzdkJB?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "[애널픽] 테슬라 양극극판 외부조달...국내 2차전지주 수혜 - 뷰어스",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHUE1CVHlzWVc2Y01VLVAxeDBMQXA4czYtNWxxeC02Nk5MLUkyazFxOFlUZ09mUnYzTGh1c2VCUjNJVU1faWJKMmJKTmt6VHpycWV3N3dLM0o?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW] - 증권플러스",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81T0lPTkViNXBMYnY5MDE3THBMbnhPa3hfMFlsNDA3UDV4RWE4dnlLS2xsQ3lUM293VDh6WG5STF9Lcnpfa0xvWmZyWjRkcGdteFJfMlpybw?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지",
-            "배터리",
-            "전기차"
           ]
         }
       ]
@@ -455,7 +457,7 @@
         "kospi-kosdaq.html",
         "robot-stocks.html"
       ],
-      "score": 24,
+      "score": 25,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -475,14 +477,6 @@
           ]
         },
         {
-          "title": "일부 면역항암제 관련주 동반 급등…넥스아이·에이비엘바이오 27%↑ 리가켐바이오도 껑충 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tdlpyR0d6R1JTcGY4c0Yta25YQzFlR0J5Q1VEOS1UNWhyTXVEeTV5eGtGUzFIVjN3ZkpXZktfaHhfeHFHNWp3U29FcUtITEZGUnMySWh1NjhLZ2lDdFA4emxzMXNoOWRn?oc=5",
-          "query": "바이오 관련주",
-          "matchedSignals": [
-            "바이오"
-          ]
-        },
-        {
           "title": "'먹는 치매약' 임상 결과 실망…아리바이오 관련주 급락[핫종목] - 뉴스1",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tTDdDcm9YRlRiS2xtbmdNd0pCdnpjNkJSWWFyT1B3dGZBQUVxN3pXZUpvQnFmTm1OcmtoR1U5bFBjV0FGTGVjWlMyS2ZHVnNKMVdzWDVtbkFFS25vX2N3?oc=5",
           "query": "바이오 관련주",
@@ -494,6 +488,14 @@
         {
           "title": "[특징주] 리가켐바이오, 면역항암제 관련주 강세 속 17%대 급등 - 브릿지경제",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tV2hkTDhLUEJhempHeWktQjU0RG5zSjYzMkZSMTZNSkV6U1Atck81MGhWakFsZkJVemFpb3RGM3NrOWc3S2c1MVcwcUN3YVQ4MDNYZ0d0WQ?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오"
+          ]
+        },
+        {
+          "title": "일부 면역항암제 관련주 동반 급등…넥스아이·에이비엘바이오 27%↑ 리가켐바이오도 껑충 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tdlpyR0d6R1JTcGY4c0Yta25YQzFlR0J5Q1VEOS1UNWhyTXVEeTV5eGtGUzFIVjN3ZkpXZktfaHhfeHFHNWp3U29FcUtITEZGUnMySWh1NjhLZ2lDdFA4emxzMXNoOWRn?oc=5",
           "query": "바이오 관련주",
           "matchedSignals": [
             "바이오"
@@ -567,11 +569,12 @@
           ]
         },
         {
-          "title": "지투파워 6%대 상승…전력기기주 혼조, 일진전기는 3%대 하락 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fMEdTQTB0SzN2SElkcmtza0hNYXNiVldhU21OR2dYSWgwQ2ZxS3ZMU0FLOTFvcGtpQVZsbE9OcEpKbUZJcXY0VldJbzNQNjF0SGVRM3hRcFozaDRJNUJWcHp3TzJsdm04?oc=5",
+          "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
-            "전력기기"
+            "전력기기",
+            "전선"
           ]
         },
         {
@@ -583,8 +586,8 @@
           ]
         },
         {
-          "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
+          "title": "美 전력 인프라 개혁 기대감에…전력기기·전선주 '들썩'[종목NOW] - 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ObzBMZEZYNldVRG96Z0dJUWtYOWtmVzdYWXdLMWI2S2dXVGcwZ0dmNGVTcGI3aXJtMzhyMXR6ZHBrUEY2dFFaaEVTQU5ieElNUFdmWF85Wjl4Zw?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기",
@@ -592,12 +595,12 @@
           ]
         },
         {
-          "title": "美 전력 인프라 개혁 기대감에…전력기기·전선주 '들썩'[종목NOW] - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ObzBMZEZYNldVRG96Z0dJUWtYOWtmVzdYWXdLMWI2S2dXVGcwZ0dmNGVTcGI3aXJtMzhyMXR6ZHBrUEY2dFFaaEVTQU5ieElNUFdmWF85Wjl4Zw?oc=5",
+          "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기",
-            "전선"
+            "데이터센터"
           ]
         }
       ]
@@ -607,19 +610,19 @@
     {
       "slug": "finance-stocks",
       "title": "금융주 체크",
-      "score": 36,
+      "score": 34,
       "evidence": [
         {
-          "title": "반도체보다 더 빠진 금융주…AI 불안 넘어 경기 둔화 신호? - 뉴스버스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03enVuMXBFU0lERnFBc2pfc2VZWlNmR3IwdGg2a01TOHk2V2dQVDNVdnZEZnluV1h0UDdIUGRZNEpqZkJLYXJRY2x0eXloR3BmZU1aR0NGUlEybDhCT0JYOVU5dFNnakpfdHfSAW5BVV95cUxOb0RuSlBSY3ZrWU1WelJtSDItQ0ZpdEVETE1OdVdBZ25yU1VYazdpZ05ZNmZUNzY2X1gxcnF0Z3FBYjBOMVNhYm41VzY5R2gzbHZGXzlaVV8yd205ZGV3Mm9FSWM2aGU5V09tUjgyUQ?oc=5",
+          "title": "미국 금융주, 고금리와 사이버 위협으로 약세 지속 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHV3YzWHpRTlBhSnl5QVZnU3drNzBJclFaWm9oRWVUMnFoc3FfYjAzS3h2MWd0bGktSUkyc01UTWUtSU5NMExybmdUOGhPUU54MWc?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
           ]
         },
         {
-          "title": "미국 금융주, 고금리와 사이버 위협으로 약세 지속 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHV3YzWHpRTlBhSnl5QVZnU3drNzBJclFaWm9oRWVUMnFoc3FfYjAzS3h2MWd0bGktSUkyc01UTWUtSU5NMExybmdUOGhPUU54MWc?oc=5",
+          "title": "반도체보다 더 빠진 금융주…AI 불안 넘어 경기 둔화 신호? - 뉴스버스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03enVuMXBFU0lERnFBc2pfc2VZWlNmR3IwdGg2a01TOHk2V2dQVDNVdnZEZnluV1h0UDdIUGRZNEpqZkJLYXJRY2x0eXloR3BmZU1aR0NGUlEybDhCT0JYOVU5dFNnakpfdHfSAW5BVV95cUxOb0RuSlBSY3ZrWU1WelJtSDItQ0ZpdEVETE1OdVdBZ25yU1VYazdpZ05ZNmZUNzY2X1gxcnF0Z3FBYjBOMVNhYm41VzY5R2gzbHZGXzlaVV8yd205ZGV3Mm9FSWM2aGU5V09tUjgyUQ?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
@@ -642,11 +645,12 @@
           ]
         },
         {
-          "title": "“AI만 빠지는 것이 아니다”…유안타證, 금융주 동반 급락에 경기 둔화 우려 - 디지털데일리",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tVklfN1A4VGdxY1FSQVlXbUdERVd3MVk4a0lLOGlxNXE3RXFaZXllb3VvTUJESUFTNzN3bmgzQ2dLNWZCdEtaa0RKdzZ4bGJTcElTR0VEeTc2ZC1NaUZzMUdB?oc=5",
+          "title": "조달비용 상승·당국 제재 등 악재에 4대 금융주 부침…주주환원 통해 내년 반등하나 - 아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83OHRLQ1otaWJxdEJpS3U3S0VfVlFmeFF5cnlwdkFNOWxGNjlIaHFqRlJJOFpjMGFFLUgtMm16QzdzV3JZcWttREcwNUNya2xhZ09qUmx0UDE4VzViNU5lSkM4V1MyazhsMW00V1Nn?oc=5",
           "query": "금융주",
           "matchedSignals": [
-            "금융주"
+            "금융주",
+            "주주환원"
           ]
         }
       ]
@@ -654,7 +658,7 @@
     {
       "slug": "ai-software-stocks",
       "title": "AI 소프트웨어 관련주 체크",
-      "score": 33,
+      "score": 31,
       "evidence": [
         {
           "title": "[증시 오늘(17일) 주요 특징주] ‘삼전닉스’ 동반 3~4%대 강세…온디바이스 AI·반도체 기판 관련주 매수세 집중 - 더페어",
@@ -699,21 +703,71 @@
       ]
     },
     {
+      "slug": "battery-stocks",
+      "title": "2차전지 관련주 체크",
+      "score": 27,
+      "evidence": [
+        {
+          "title": "2차전지 관련주 희비 교차…이수스페셜티케미컬 6%대 도약, 에코프로·포스코퓨처엠 향방은? - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhbVRjYnJUNlNLOF9VQVBwbmFGMjdWZnJuR1dTUllXVnM1enNHLV9QSEFTNmthUURURzJDQ2dMSXpta0lGeGhJY1ozSnh4VjBtcjRxN3ZXWlJfWFFER2NBZ0g5WW9TR1R0?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지"
+          ]
+        },
+        {
+          "title": "양극재부터 분리막까지… 2차전지 소재·부품주 펄펄 끓어 오를까 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CZ2FrYnVpelVlQUxuQVF5SDJRd1RYM2tVTzVxbnRXUm4yVDlMS1V4b1RCUk40V01hamxvUW1lZ1pWamh1Tzc4aFh5R2Z4ejBuNFNhS2J1c3pESXl5MWVobWZfMUhMMmIyVm42VTYtYzdYdmfSAXdBVV95cUxPRzRDMjZEY2xFMGNlYlNBamVPTTJpYWpfbzNqUXpKWThDUGpyNHV5dUZ1Si00OWpzT1FLbERfazRXbElWNzdTLTE0QzdYdVJsQ3BkZURPVEt4VDJvbktfVEFZaEJFbTNzWWg4QjZPZ0oxR1pWZUoyQQ?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지",
+            "양극재"
+          ]
+        },
+        {
+          "title": "반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까 - 매일신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2WUgzN05BLUt2NFFDRWNXcVMtZVlQWnR5Vi1nekp0WEJhM19zbllXYlNDdWUwV3doeVIzY1VYUFdtT0NwRjUyNkVITWdZY0hEaEl3cHlOTjhrVHFITkkzdkJB?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지"
+          ]
+        },
+        {
+          "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW] - 증권플러스",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81T0lPTkViNXBMYnY5MDE3THBMbnhPa3hfMFlsNDA3UDV4RWE4dnlLS2xsQ3lUM293VDh6WG5STF9Lcnpfa0xvWmZyWjRkcGdteFJfMlpybw?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지",
+            "배터리",
+            "전기차"
+          ]
+        },
+        {
+          "title": "특징주, 삼성SDI-2차전지(전고체) 테마 상승세에 5.21% ↑ - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HYW9kZUZQNmR0TW8ya2Nfal9aQWlkaUNBSmRyVmtiaHdTVEx5a0ZvQnVoZ0FnVjNBdlM2ZkVzbk1SVXN0cmxsWEVKUDRfTUtEaUE?oc=5",
+          "query": "2차전지 관련주",
+          "matchedSignals": [
+            "2차전지"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "cosmetics-stocks",
       "title": "화장품 관련주 체크",
       "score": 27,
       "evidence": [
         {
-          "title": "증시 파랗게 질렸지만 '한한령' 관련주 질주…한국화장품 10%↑ - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaVBRNWpELVRLSTM5aFhUTVUwbmphTW9YT3M1TGRUTTVFV3dTRDY0NGxFWlNvNXN2TVBQMHpCZ0dUaUdaU0R5blpmbkFRNXdQNWItdWxNOWd4SWNHMG81S9IBeEFVX3lxTE5vLUJRY044R09KTlMxZ0gzRFNHX0FPZzNnazV1R0VmZEM3RXlaUXBMNkZaZUhScDBOdFJIdkp6dVY1cEFmTDNiTUtmczFWRmdERnpqSFNnNUVYWWt3SUJoLU43dTl2R2RXS19qRFp4cmNQMFRfUEdaMA?oc=5",
+          "title": "화장품 관련주, 증시 급락에도 '껑충'…한국화장품·마녀공장 등 도약 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4NkJZdlRZVjhneHVQMm1DRTNwY2EzcDAzTnlpVU5XLVZzZm1yWHVGN2lpZUZjR3Y4Mm5tTFI0S1dXbnB4a3VhS1hKRmw4YzhHbmtGZWxBaC1tSjI1dzBrNFBYWUlEOHEx?oc=5",
           "query": "화장품 관련주",
           "matchedSignals": [
             "화장품"
           ]
         },
         {
-          "title": "화장품 관련주, 증시 급락에도 '껑충'…한국화장품·마녀공장 등 도약 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4NkJZdlRZVjhneHVQMm1DRTNwY2EzcDAzTnlpVU5XLVZzZm1yWHVGN2lpZUZjR3Y4Mm5tTFI0S1dXbnB4a3VhS1hKRmw4YzhHbmtGZWxBaC1tSjI1dzBrNFBYWUlEOHEx?oc=5",
+          "title": "증시 파랗게 질렸지만 '한한령' 관련주 질주…한국화장품 10%↑ - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaVBRNWpELVRLSTM5aFhUTVUwbmphTW9YT3M1TGRUTTVFV3dTRDY0NGxFWlNvNXN2TVBQMHpCZ0dUaUdaU0R5blpmbkFRNXdQNWItdWxNOWd4SWNHMG81S9IBeEFVX3lxTE5vLUJRY044R09KTlMxZ0gzRFNHX0FPZzNnazV1R0VmZEM3RXlaUXBMNkZaZUhScDBOdFJIdkp6dVY1cEFmTDNiTUtmczFWRmdERnpqSFNnNUVYWWt3SUJoLU43dTl2R2RXS19qRFp4cmNQMFRfUEdaMA?oc=5",
           "query": "화장품 관련주",
           "matchedSignals": [
             "화장품"
@@ -747,58 +801,9 @@
       ]
     },
     {
-      "slug": "battery-stocks",
-      "title": "2차전지 관련주 체크",
-      "score": 26,
-      "evidence": [
-        {
-          "title": "2차전지 관련주 희비 교차…이수스페셜티케미컬 6%대 도약, 에코프로·포스코퓨처엠 향방은? - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhbVRjYnJUNlNLOF9VQVBwbmFGMjdWZnJuR1dTUllXVnM1enNHLV9QSEFTNmthUURURzJDQ2dMSXpta0lGeGhJY1ozSnh4VjBtcjRxN3ZXWlJfWFFER2NBZ0g5WW9TR1R0?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "2차전지 소재주 다시 움직이…POSCO홀딩스·LG화학 거래 집중 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DMUR0SHFQaG5ib1RLaEFlY3RzSlJqaUczNmRkdm52Q2RoRkF4X09URGRCa0JEaTJjWGxXaV9qODItelY5Tk9DQW16MFFpYVR5dXB2ak1yLWFsYlQwdVRlTXhtdTFwSEtKM3FRNkNGTVZWck3SAXdBVV95cUxQTUtOb3hvT3I3eTM5aVpaaF9CNXNQX0NEWlVxMTFGRml1bVRKVjgtcUNPVzlCM0RXbk1XUnQ4NUU1WXJCTzdjN0FUV3loMC1oWGRMRzl3d09uRjlDdFBzLWVVNzhfVUFJQ0ZvcUVMR1BoX1VFVi1DRQ?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까 - 매일신문",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2WUgzN05BLUt2NFFDRWNXcVMtZVlQWnR5Vi1nekp0WEJhM19zbllXYlNDdWUwV3doeVIzY1VYUFdtT0NwRjUyNkVITWdZY0hEaEl3cHlOTjhrVHFITkkzdkJB?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "[애널픽] 테슬라 양극극판 외부조달...국내 2차전지주 수혜 - 뷰어스",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHUE1CVHlzWVc2Y01VLVAxeDBMQXA4czYtNWxxeC02Nk5MLUkyazFxOFlUZ09mUnYzTGh1c2VCUjNJVU1faWJKMmJKTmt6VHpycWV3N3dLM0o?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        },
-        {
-          "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW] - 증권플러스",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81T0lPTkViNXBMYnY5MDE3THBMbnhPa3hfMFlsNDA3UDV4RWE4dnlLS2xsQ3lUM293VDh6WG5STF9Lcnpfa0xvWmZyWjRkcGdteFJfMlpybw?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지",
-            "배터리",
-            "전기차"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "bio-stocks",
       "title": "바이오 관련주 체크",
-      "score": 24,
+      "score": 25,
       "evidence": [
         {
           "title": "[숏폼] 아리바이오, 3상 성과 이어 코스피 직상장 추진…관련주 강세 - 히트뉴스",
@@ -811,14 +816,6 @@
         {
           "title": "아리바이오 먹는 치매약 ‘3상 성공’에도 관련주 하한가 - 더메디컬",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iVFlaSXh5dEpFVEszUVA5NGVXNkZzYWhHU1ZwSkk0S09XLVlKLWpSeWhHcFJHelhqXzQtX2t6aGF4aHMzcWw3YVBRUjF0dVVqUmloTFpvVG05bUoxRE9QTVRvZGo5VDBQbkHSAW5BVV95cUxNcEI2NGdkdFRBSnI4YUVINExhQURqaS1hVkNIamZqLV9wcEkxT05ManpZUnRCME9hZ1ZBZmFuUG5oMldINzNjOGNrMEkxN1JhQzRFck9GTld2UDNvUU1USGpCczZ2Qkdpa3QyRWRDdw?oc=5",
-          "query": "바이오 관련주",
-          "matchedSignals": [
-            "바이오"
-          ]
-        },
-        {
-          "title": "일부 면역항암제 관련주 동반 급등…넥스아이·에이비엘바이오 27%↑ 리가켐바이오도 껑충 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tdlpyR0d6R1JTcGY4c0Yta25YQzFlR0J5Q1VEOS1UNWhyTXVEeTV5eGtGUzFIVjN3ZkpXZktfaHhfeHFHNWp3U29FcUtITEZGUnMySWh1NjhLZ2lDdFA4emxzMXNoOWRn?oc=5",
           "query": "바이오 관련주",
           "matchedSignals": [
             "바이오"
@@ -840,6 +837,14 @@
           "matchedSignals": [
             "바이오"
           ]
+        },
+        {
+          "title": "일부 면역항암제 관련주 동반 급등…넥스아이·에이비엘바이오 27%↑ 리가켐바이오도 껑충 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tdlpyR0d6R1JTcGY4c0Yta25YQzFlR0J5Q1VEOS1UNWhyTXVEeTV5eGtGUzFIVjN3ZkpXZktfaHhfeHFHNWp3U29FcUtITEZGUnMySWh1NjhLZ2lDdFA4emxzMXNoOWRn?oc=5",
+          "query": "바이오 관련주",
+          "matchedSignals": [
+            "바이오"
+          ]
         }
       ]
     },
@@ -857,11 +862,12 @@
           ]
         },
         {
-          "title": "지투파워 6%대 상승…전력기기주 혼조, 일진전기는 3%대 하락 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fMEdTQTB0SzN2SElkcmtza0hNYXNiVldhU21OR2dYSWgwQ2ZxS3ZMU0FLOTFvcGtpQVZsbE9OcEpKbUZJcXY0VldJbzNQNjF0SGVRM3hRcFozaDRJNUJWcHp3TzJsdm04?oc=5",
+          "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
-            "전력기기"
+            "전력기기",
+            "전선"
           ]
         },
         {
@@ -873,8 +879,8 @@
           ]
         },
         {
-          "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
+          "title": "美 전력 인프라 개혁 기대감에…전력기기·전선주 '들썩'[종목NOW] - 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ObzBMZEZYNldVRG96Z0dJUWtYOWtmVzdYWXdLMWI2S2dXVGcwZ0dmNGVTcGI3aXJtMzhyMXR6ZHBrUEY2dFFaaEVTQU5ieElNUFdmWF85Wjl4Zw?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기",
@@ -882,12 +888,12 @@
           ]
         },
         {
-          "title": "美 전력 인프라 개혁 기대감에…전력기기·전선주 '들썩'[종목NOW] - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ObzBMZEZYNldVRG96Z0dJUWtYOWtmVzdYWXdLMWI2S2dXVGcwZ0dmNGVTcGI3aXJtMzhyMXR6ZHBrUEY2dFFaaEVTQU5ieElNUFdmWF85Wjl4Zw?oc=5",
+          "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기",
-            "전선"
+            "데이터센터"
           ]
         }
       ]
