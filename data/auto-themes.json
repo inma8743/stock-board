@@ -1,5 +1,5 @@
 {
-  "discoveredAt": "2026-12-21T05:26:52.824Z",
+  "discoveredAt": "2026-12-21T18:53:13.247Z",
   "source": "Google News RSS + allowlisted theme rules",
   "minimumScore": 2,
   "maxPromotedThemes": 6,
@@ -61,8 +61,25 @@
       "autoDiscovered": true,
       "evidence": [
         {
+          "title": "증시 조정에도 배당형 ETF에 뭉칫돈···금융주 배당 확대 기대 - 서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6WDJwMWh6OWh5Nm9MOUVHZnp1YTlyUzR5X0hnd18yTFBvQXI1NDBxRV9xRGhoNnFHOVFkWlBEczY0MlpBbmtNdDRxZmhvN3ViSDZFWk5lNFVkaTQ4N0hIYzk2V3h6d0Fxbnc?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주",
+            "배당"
+          ]
+        },
+        {
           "title": "미국 금융주, 고금리와 사이버 위협으로 약세 지속 - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4ZlBId3NINnRBeENBLUVCbFA5azdCckUzeXExejNfcEZRcGpxbXU2U0JNWUVfREtmczB0U0RxTi0zNnE1aFpYRmQ1NmJlNUpmcmJVaHVKRDBheFHSAWBBVV95cUxOVGhsLW1ZdDJoZG8yWkx0aGY4N0dTenYwSU1mc0tTOU1JZGZVamZLbmQ0TkswZ2FUTFFubHpySjJTTVZhT2Z0b0RPVEJmOTA3N1BMR3Z3d1UwOVpVUXdPcGU?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주"
+          ]
+        },
+        {
+          "title": "JP모건, 2027년 유럽 금융주 최선호 종목 7선 선정 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85UDZFLWVZTXJtd3FxWmM2VERSZDB1U0dldF9KZlY0N0pTaDh3c2NUVGE4RHA1NHFudkpHV3V0LW5vMURyWHdfVzB2anlQWlZsbEhTUjd4M3hNRFJfc1M4eHM2TGxUcXZIUmNuemNpQlQ?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
@@ -82,23 +99,6 @@
           "query": "금융주",
           "matchedSignals": [
             "금융주"
-          ]
-        },
-        {
-          "title": "금융주 이틀째 급락…고금리·신용위험에 투자심리 위축 - 산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVVWwxMGRYak9jNS1OLVh1bHVsWXZLQlMxRFVDSE1nSmV0U3BDM19aT21wRlNyZ2xEQ01UQlJ4bUY5UXJodkllTEhVeGJMOWJOcmxvRTc2cTlWRDNpSFZIalBWcU1vZ01zeDM5YU10bV_SAXRBVV95cUxNYnY1bExUSDRtYUx1ZXpjRmY3N0tPVllGVDRjT0JadmdtUWtlTi12VDBHSzZTdE5QWVJBUHlVd3pvczJrcFozX2FUMktvNGdoTXNyZHFrZG1hcEZQRk5RMzVEa3pSdFNPMWcxM1FsRU0zeFBkZw?oc=5",
-          "query": "금융주",
-          "matchedSignals": [
-            "금융주"
-          ]
-        },
-        {
-          "title": "조달비용 상승·당국 제재 등 악재에 4대 금융주 부침…주주환원 통해 내년 반등하나 - 아시아투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83OHRLQ1otaWJxdEJpS3U3S0VfVlFmeFF5cnlwdkFNOWxGNjlIaHFqRlJJOFpjMGFFLUgtMm16QzdzV3JZcWttREcwNUNya2xhZ09qUmx0UDE4VzViNU5lSkM4V1MyazhsMW00V1Nn?oc=5",
-          "query": "금융주",
-          "matchedSignals": [
-            "금융주",
-            "주주환원"
           ]
         }
       ]
@@ -157,7 +157,7 @@
         "hbm-stocks.html",
         "robot-stocks.html"
       ],
-      "score": 33,
+      "score": 31,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -185,8 +185,8 @@
           ]
         },
         {
-          "title": "AI 관련주 저가매수 유입에 증시 상승⋯\"1320원 저점 테스트\" [환율전망] - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BSVJsMU9WZ1B2cE43OUtKb1ZsYkh4Smc5N3ZfOUUxT29uOXZJTkFNUzBvNVV6dkQzT3o5ajd5MHptVVZWendwZmFrcVpSYjFSV29aUA?oc=5",
+          "title": "[오늘의 증시]엔비디아 4%대 급락에 美 AI주 '와르르'…코스피 하락 출발 전망 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVOUpqTkVjNkJZYk5SR0Q0dmd2NjUwcVFheGFoaWo0eVNqOEJCaUk2ZDhnU2g5U3FCRjYzOWp4dDM3enk4YXhUQzhhN2pTOVBTekl5R0J5TTJDN1ByNi04QtIBeEFVX3lxTE9EMThSekdvN1pCM3BWN2lhWUhvcEp1VnlFZmxCeS1jb25UbXpmM09jRnhSemFhd1RCZzlNeElHRkZsaDdQN1o4eEJJaHBtS1FZRHM4dUJ0QzEyMWN1Zm0yYzZUNG9BeTdTUDdVUGVvTThsU3lpSnpVaA?oc=5",
           "query": "오늘 국내증시 관련주",
           "matchedSignals": [
             "AI"
@@ -491,8 +491,8 @@
           ]
         },
         {
-          "title": "아리바이오 ‘먹는 치매약’ 3상 성공…관련주는 반전 [바이오 맥짚기] - 팜이데일리",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oMVQtTS1wNnJHTF9xZ2hRbGJsZmhjVG14eWYzNVBFU0pudDVGS3F2WmFmaGhFQzlQb3dlMVpQSzdjN3pRQXpfZ1J6RVc3aTB3SWtXaUJldS1rWlZHSnVHU2V0aWRwc3dDUUtiLVZn?oc=5",
+          "title": "일부 면역항암제 관련주 동반 급등…넥스아이·에이비엘바이오 27%↑ 리가켐바이오도 껑충 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tdlpyR0d6R1JTcGY4c0Yta25YQzFlR0J5Q1VEOS1UNWhyTXVEeTV5eGtGUzFIVjN3ZkpXZktfaHhfeHFHNWp3U29FcUtITEZGUnMySWh1NjhLZ2lDdFA4emxzMXNoOWRn?oc=5",
           "query": "바이오 관련주",
           "matchedSignals": [
             "바이오"
@@ -554,7 +554,7 @@
         "hbm-stocks.html",
         "nuclear-stocks.html"
       ],
-      "score": 15,
+      "score": 14,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -566,20 +566,20 @@
           ]
         },
         {
+          "title": "지투파워 6%대 상승…전력기기주 혼조, 일진전기는 3%대 하락 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fMEdTQTB0SzN2SElkcmtza0hNYXNiVldhU21OR2dYSWgwQ2ZxS3ZMU0FLOTFvcGtpQVZsbE9OcEpKbUZJcXY0VldJbzNQNjF0SGVRM3hRcFozaDRJNUJWcHp3TzJsdm04?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기"
+          ]
+        },
+        {
           "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기",
             "전선"
-          ]
-        },
-        {
-          "title": "전력기기부터 원격검침까지…스마트그리드 관련주 움직였다 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oZTN6cVJhSC1kc2VtMU9NR1BpNDVMX1JuUmRKRWowcXJoQTFSTFc3U0lrRU9iLVg4VW1uQ3d6RXJKVGttdWlkeFRSVzBVMlNMNndaelJOVE81YlhuRFF5S0pWMFprdGNBSXE1UERrSWs1ZUnSAXdBVV95cUxOZHlzck91YzBZcVU5bmtJMG9wTXU4SERtTC12NTRJdWxncXZmY3VLcElya3A4eFJRLWx1dzk5M2J5QnpFcDBnNkgyTHhQLTRHNjVNaUd3aDRvNVJJSUtVVUFnNUxNV01oRlExa0Z1NWNTTWtqWGt1Zw?oc=5",
-          "query": "전력기기 관련주",
-          "matchedSignals": [
-            "전력기기"
           ]
         },
         {
@@ -610,8 +610,25 @@
       "score": 34,
       "evidence": [
         {
+          "title": "증시 조정에도 배당형 ETF에 뭉칫돈···금융주 배당 확대 기대 - 서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6WDJwMWh6OWh5Nm9MOUVHZnp1YTlyUzR5X0hnd18yTFBvQXI1NDBxRV9xRGhoNnFHOVFkWlBEczY0MlpBbmtNdDRxZmhvN3ViSDZFWk5lNFVkaTQ4N0hIYzk2V3h6d0Fxbnc?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주",
+            "배당"
+          ]
+        },
+        {
           "title": "미국 금융주, 고금리와 사이버 위협으로 약세 지속 - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4ZlBId3NINnRBeENBLUVCbFA5azdCckUzeXExejNfcEZRcGpxbXU2U0JNWUVfREtmczB0U0RxTi0zNnE1aFpYRmQ1NmJlNUpmcmJVaHVKRDBheFHSAWBBVV95cUxOVGhsLW1ZdDJoZG8yWkx0aGY4N0dTenYwSU1mc0tTOU1JZGZVamZLbmQ0TkswZ2FUTFFubHpySjJTTVZhT2Z0b0RPVEJmOTA3N1BMR3Z3d1UwOVpVUXdPcGU?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주"
+          ]
+        },
+        {
+          "title": "JP모건, 2027년 유럽 금융주 최선호 종목 7선 선정 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85UDZFLWVZTXJtd3FxWmM2VERSZDB1U0dldF9KZlY0N0pTaDh3c2NUVGE4RHA1NHFudkpHV3V0LW5vMURyWHdfVzB2anlQWlZsbEhTUjd4M3hNRFJfc1M4eHM2TGxUcXZIUmNuemNpQlQ?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
@@ -632,30 +649,13 @@
           "matchedSignals": [
             "금융주"
           ]
-        },
-        {
-          "title": "금융주 이틀째 급락…고금리·신용위험에 투자심리 위축 - 산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVVWwxMGRYak9jNS1OLVh1bHVsWXZLQlMxRFVDSE1nSmV0U3BDM19aT21wRlNyZ2xEQ01UQlJ4bUY5UXJodkllTEhVeGJMOWJOcmxvRTc2cTlWRDNpSFZIalBWcU1vZ01zeDM5YU10bV_SAXRBVV95cUxNYnY1bExUSDRtYUx1ZXpjRmY3N0tPVllGVDRjT0JadmdtUWtlTi12VDBHSzZTdE5QWVJBUHlVd3pvczJrcFozX2FUMktvNGdoTXNyZHFrZG1hcEZQRk5RMzVEa3pSdFNPMWcxM1FsRU0zeFBkZw?oc=5",
-          "query": "금융주",
-          "matchedSignals": [
-            "금융주"
-          ]
-        },
-        {
-          "title": "조달비용 상승·당국 제재 등 악재에 4대 금융주 부침…주주환원 통해 내년 반등하나 - 아시아투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83OHRLQ1otaWJxdEJpS3U3S0VfVlFmeFF5cnlwdkFNOWxGNjlIaHFqRlJJOFpjMGFFLUgtMm16QzdzV3JZcWttREcwNUNya2xhZ09qUmx0UDE4VzViNU5lSkM4V1MyazhsMW00V1Nn?oc=5",
-          "query": "금융주",
-          "matchedSignals": [
-            "금융주",
-            "주주환원"
-          ]
         }
       ]
     },
     {
       "slug": "ai-software-stocks",
       "title": "AI 소프트웨어 관련주 체크",
-      "score": 33,
+      "score": 31,
       "evidence": [
         {
           "title": "[증시 오늘(17일) 주요 특징주] ‘삼전닉스’ 동반 3~4%대 강세…온디바이스 AI·반도체 기판 관련주 매수세 집중 - 더페어",
@@ -682,8 +682,8 @@
           ]
         },
         {
-          "title": "AI 관련주 저가매수 유입에 증시 상승⋯\"1320원 저점 테스트\" [환율전망] - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BSVJsMU9WZ1B2cE43OUtKb1ZsYkh4Smc5N3ZfOUUxT29uOXZJTkFNUzBvNVV6dkQzT3o5ajd5MHptVVZWendwZmFrcVpSYjFSV29aUA?oc=5",
+          "title": "[오늘의 증시]엔비디아 4%대 급락에 美 AI주 '와르르'…코스피 하락 출발 전망 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVOUpqTkVjNkJZYk5SR0Q0dmd2NjUwcVFheGFoaWo0eVNqOEJCaUk2ZDhnU2g5U3FCRjYzOWp4dDM3enk4YXhUQzhhN2pTOVBTekl5R0J5TTJDN1ByNi04QtIBeEFVX3lxTE9EMThSekdvN1pCM3BWN2lhWUhvcEp1VnlFZmxCeS1jb25UbXpmM09jRnhSemFhd1RCZzlNeElHRkZsaDdQN1o4eEJJaHBtS1FZRHM4dUJ0QzEyMWN1Zm0yYzZUNG9BeTdTUDdVUGVvTThsU3lpSnpVaA?oc=5",
           "query": "오늘 국내증시 관련주",
           "matchedSignals": [
             "AI"
@@ -833,8 +833,8 @@
           ]
         },
         {
-          "title": "아리바이오 ‘먹는 치매약’ 3상 성공…관련주는 반전 [바이오 맥짚기] - 팜이데일리",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oMVQtTS1wNnJHTF9xZ2hRbGJsZmhjVG14eWYzNVBFU0pudDVGS3F2WmFmaGhFQzlQb3dlMVpQSzdjN3pRQXpfZ1J6RVc3aTB3SWtXaUJldS1rWlZHSnVHU2V0aWRwc3dDUUtiLVZn?oc=5",
+          "title": "일부 면역항암제 관련주 동반 급등…넥스아이·에이비엘바이오 27%↑ 리가켐바이오도 껑충 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tdlpyR0d6R1JTcGY4c0Yta25YQzFlR0J5Q1VEOS1UNWhyTXVEeTV5eGtGUzFIVjN3ZkpXZktfaHhfeHFHNWp3U29FcUtITEZGUnMySWh1NjhLZ2lDdFA4emxzMXNoOWRn?oc=5",
           "query": "바이오 관련주",
           "matchedSignals": [
             "바이오"
@@ -845,7 +845,7 @@
     {
       "slug": "power-equipment-stocks",
       "title": "전력기기 관련주 체크",
-      "score": 15,
+      "score": 14,
       "evidence": [
         {
           "title": "AI 데이터센터 인터커넥트 수요 급증: 어느 광통신 관련주가 가장 큰 수혜를 볼까? 주목할 미국 주식 5선 - TradingKey",
@@ -856,20 +856,20 @@
           ]
         },
         {
+          "title": "지투파워 6%대 상승…전력기기주 혼조, 일진전기는 3%대 하락 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fMEdTQTB0SzN2SElkcmtza0hNYXNiVldhU21OR2dYSWgwQ2ZxS3ZMU0FLOTFvcGtpQVZsbE9OcEpKbUZJcXY0VldJbzNQNjF0SGVRM3hRcFozaDRJNUJWcHp3TzJsdm04?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기"
+          ]
+        },
+        {
           "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기",
             "전선"
-          ]
-        },
-        {
-          "title": "전력기기부터 원격검침까지…스마트그리드 관련주 움직였다 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oZTN6cVJhSC1kc2VtMU9NR1BpNDVMX1JuUmRKRWowcXJoQTFSTFc3U0lrRU9iLVg4VW1uQ3d6RXJKVGttdWlkeFRSVzBVMlNMNndaelJOVE81YlhuRFF5S0pWMFprdGNBSXE1UERrSWs1ZUnSAXdBVV95cUxOZHlzck91YzBZcVU5bmtJMG9wTXU4SERtTC12NTRJdWxncXZmY3VLcElya3A4eFJRLWx1dzk5M2J5QnpFcDBnNkgyTHhQLTRHNjVNaUd3aDRvNVJJSUtVVUFnNUxNV01oRlExa0Z1NWNTTWtqWGt1Zw?oc=5",
-          "query": "전력기기 관련주",
-          "matchedSignals": [
-            "전력기기"
           ]
         },
         {
