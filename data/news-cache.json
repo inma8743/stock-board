@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T05:51:58.949Z",
+  "fetchedAt": "2026-12-25T16:30:48.355Z",
   "source": "Google News RSS",
   "themes": {
     "hbm-stocks": {
@@ -227,17 +227,17 @@
           "query": "AI 소프트웨어 관련주"
         },
         {
-          "title": "메타 AI 유럽 출시에…코난테크놀로지 등 생성형 AI주 ‘들썩’[특징주] - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYndYTzIwM2FEcDJrWUxhZWVRWlkyamxNbG9FRUNJQjBjdTNIWVFaaERkdTRyeWd1UzBuZG5qTlRyVVA2WmQ1VXMwVjdKanUycUFiVWcyLWJEVWZCcVEwU0pJcUNLdG1BalBOY3NtZUtVajRfU0lvQlFUU0NoT0RfeQ?oc=5",
-          "source": "이데일리",
-          "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
-          "query": "AI 소프트웨어 관련주"
-        },
-        {
           "title": "정부 AI 예산 3배 확대…국내 AI 소프트웨어 관련주 총정리 - 경제시그널",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vQm9rRTN2cl80NFZYUXJrQTNIWU9zR05Hc25acjhhaEtiSkw5NXd6R3RPekdWQkZDNHA1Vkh4UG9kYTRqdHU1dlhhRTVzeTZuLTE2MkxBejNfR3phS3hqNEtYRDVxbFlrTEhJUlN5aDFrUQ?oc=5",
           "source": "경제시그널",
           "publishedAt": "Mon, 08 Jun 2026 07:00:00 GMT",
+          "query": "AI 소프트웨어 관련주"
+        },
+        {
+          "title": "메타 AI 유럽 출시에…코난테크놀로지 등 생성형 AI주 ‘들썩’[특징주] - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYndYTzIwM2FEcDJrWUxhZWVRWlkyamxNbG9FRUNJQjBjdTNIWVFaaERkdTRyeWd1UzBuZG5qTlRyVVA2WmQ1VXMwVjdKanUycUFiVWcyLWJEVWZCcVEwU0pJcUNLdG1BalBOY3NtZUtVajRfU0lvQlFUU0NoT0RfeQ?oc=5",
+          "source": "이데일리",
+          "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
           "query": "AI 소프트웨어 관련주"
         }
       ]
@@ -246,17 +246,10 @@
       "title": "금융주 체크",
       "items": [
         {
-          "title": "월가, 금융주 하락으로 하락세 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SSVFsNUF5Uy01aHo4TUpTVW9UR3E4Y1VpWlBVTWk5RWpMaklVNVlSWG4yTGNkMVpTclcwT0pJWHhFLWtfOWR1MXRMbFliUnRqWjBsOHZsWGplVU9KTHF2RGVWcFFZcGZJXzRVdFR5OHVnTnQ4ajlJ?oc=5",
-          "source": "TradingView",
-          "publishedAt": "Thu, 24 Dec 2026 21:06:32 GMT",
-          "query": "금융주"
-        },
-        {
-          "title": "연말 금융주 일제히 '들썩'…왜 오르는지 알아보니 - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10SWV5V0dOSEEzMEZITGJKNDFqdlV6akMzOG05UUhDVTFETnBzbXZucnN6Z2E5eFpORjFVR3dYZW5ZUWViZHZfZlRwbFlvRkpSU3ZLNG45TUVoQQ?oc=5",
-          "source": "파이낸셜뉴스",
-          "publishedAt": "Thu, 24 Dec 2026 08:24:54 GMT",
+          "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CbV9KeUx1NWs4dWZZMGhUR3RQUnlYcmkyajk3RW5HcDl6U3pWZ1lITFlRdnpmR0docE1IQ1Rqek9TYXBwS0N0NndTUWllaGktYjk3QTgxeEYwdw?oc=5",
+          "source": "한국경제",
+          "publishedAt": "Fri, 25 Dec 2026 07:58:10 GMT",
           "query": "금융주"
         },
         {
@@ -267,6 +260,13 @@
           "query": "금융주"
         },
         {
+          "title": "연말 금융주 일제히 '들썩'…왜 오르는지 알아보니 - 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10SWV5V0dOSEEzMEZITGJKNDFqdlV6akMzOG05UUhDVTFETnBzbXZucnN6Z2E5eFpORjFVR3dYZW5ZUWViZHZfZlRwbFlvRkpSU3ZLNG45TUVoQQ?oc=5",
+          "source": "파이낸셜뉴스",
+          "publishedAt": "Thu, 24 Dec 2026 08:24:54 GMT",
+          "query": "금융주"
+        },
+        {
           "title": "증시 조정에도 배당형 ETF에 뭉칫돈···금융주 배당 확대 기대 - 서울파이낸스",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6WDJwMWh6OWh5Nm9MOUVHZnp1YTlyUzR5X0hnd18yTFBvQXI1NDBxRV9xRGhoNnFHOVFkWlBEczY0MlpBbmtNdDRxZmhvN3ViSDZFWk5lNFVkaTQ4N0hIYzk2V3h6d0Fxbnc?oc=5",
           "source": "서울파이낸스",
@@ -274,51 +274,11 @@
           "query": "금융주"
         },
         {
-          "title": "미국 금융주 ETF, 변동성 축소 기대에 7거래일 연속 상승 - 데일리바이트",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWhJaFc1YWNRUWxzWlFwcmRNRElEVWJkcm84QWF4OHE1T2JFYm5iZnR4aWQtb3NlUW9UcXpGMXpQQWNTNG9YZEZMVVp4d1hUeWpfeGQ3d2dtYzZQaTM4RkVEUDNUMXVsclhTYjNVYmZhbmRESUV5NFpWUWtJNFBTR1Y3VXRYdHFrenVLcEFGLUpWZko0RmR3Zg?oc=5",
-          "source": "데일리바이트",
-          "publishedAt": "Thu, 24 Dec 2026 18:54:00 GMT",
+          "title": "반도체가 흔들릴 때, 금융주와 고배당주가 보이는 이유 - 네이버페이 머니스토리",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBweGhSMTJCMEE5OER1WUVNWkZNNzJJMG5tWkRKQWxWZXkxT2dhQTJoLUtWMUtYcXVoWVFvalpjMnpYRWoyOVNLeFN5TUNTX0FpeXhXWFpXS1U?oc=5",
+          "source": "네이버페이 머니스토리",
+          "publishedAt": "Wed, 05 Aug 2026 07:00:00 GMT",
           "query": "금융주"
-        }
-      ]
-    },
-    "cosmetics-stocks": {
-      "title": "화장품 관련주 체크",
-      "items": [
-        {
-          "title": "[속보] 삐아·마녀공장·한국화장품 주가 급등…화장품 관련주 장초반 강세 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UMWR0azJCdmw0bU9pdHJDVGJZV3ZqWUlLb2dsLTc5RFg2LVBaNUtHcnJfd3JPcFRWYTBMMjEzZTlhYkJKNHlxdGc0cEJuQXVHRlByV3drS3RRaWdOY2lsRGJKTUtXNzBp?oc=5",
-          "source": "CBC뉴스",
-          "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
-          "query": "화장품 관련주"
-        },
-        {
-          "title": "한한령 드디어 풀리나‥'최혜국대우'에 콘텐츠 관련주 급등 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmRWdKeXN1cXRhQTdJdlZVRU5rekRWckNFQldibVdYeElaZGlFVnFfbTV3UWFFb2h4V0dBekRKelNiNmNzd0tWT2ZyWEF3aW14QW9XbnZ4S0NHbU5zY3BGTC1QanVJS25oU1lnVWxsSmhlMmVRM1ZYVNIBeEFVX3lxTFBYcjFOZDVCV3VRUlNnbFFRbGR4emVtRm9aWGhBd3ZmMmt4ZFJVS09CeGdSX0pzbE1EOEI5RS1kSHlMS3F4SDQxM2dIS2RhZHc5LVRQTVhkOUVmOHAtMkktT0NnazJqU2lZSy1tRkdjUHJoSzhUaTNCcQ?oc=5",
-          "source": "MBC 뉴스",
-          "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "query": "화장품 관련주"
-        },
-        {
-          "title": "화장품 관련주 '구다이글로벌', 코스피 상장 출사표 - 뉴스웰",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTHlQamYwYXd1YWs2eGxTUW9TWl8tTEhiYzVXUThKcUNlQmFDQU9jWlVoaTdDamF4ZTZaOWpGYVVyTVVRY0hiQkZweGhwZUFjeEV0aEFNdnFLTnNfZDV6X0F2a20wd0FEaVdSMA?oc=5",
-          "source": "뉴스웰",
-          "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
-          "query": "화장품 관련주"
-        },
-        {
-          "title": "화장품주, 중국 큰손 유입 기대감에 강세…뷰티스킨, 21%대 급등 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SbnRqOE1TWXh4NHl5YzVfcG5qSFR1S3Z5a0pFcVBudFFLczVWa2MwdnQ0dWhDRjdoQV95WFl2bGhYTVhFMzl5cmVHdkdaR0c0Y3c?oc=5",
-          "source": "매일경제 마켓",
-          "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "query": "화장품 관련주"
-        },
-        {
-          "title": "[특징주] 화장품주, 연말 성수기 매출성장 기대감에 강세 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zNmhXZXNZd3dEd1RMQXA1eFJxbWhURzNJUHdnS0pEWW8tNTNSNlVBQXRVWmhnMV9MeEk1dDZkd2ZUODhPQWU0UFRMN1RONU9ZRS03WUo0QUhUM1XSAWBBVV95cUxNVTBMb012VUJCS3FhNHh4bkpMbm01ekJPR2hPZU1ySHR6V0xrYWtETXBBNjY3NkFHOVlJOFVOOUR1Qmh2eEppbmFtM3hlaXVaZ1VUR19STzdCQU15YzcxUG0?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
-          "query": "화장품 관련주"
         }
       ]
     },
@@ -362,6 +322,46 @@
         }
       ]
     },
+    "cosmetics-stocks": {
+      "title": "화장품 관련주 체크",
+      "items": [
+        {
+          "title": "[속보] 삐아·마녀공장·한국화장품 주가 급등…화장품 관련주 장초반 강세 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UMWR0azJCdmw0bU9pdHJDVGJZV3ZqWUlLb2dsLTc5RFg2LVBaNUtHcnJfd3JPcFRWYTBMMjEzZTlhYkJKNHlxdGc0cEJuQXVHRlByV3drS3RRaWdOY2lsRGJKTUtXNzBp?oc=5",
+          "source": "CBC뉴스",
+          "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+          "query": "화장품 관련주"
+        },
+        {
+          "title": "한한령 드디어 풀리나‥'최혜국대우'에 콘텐츠 관련주 급등 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmRWdKeXN1cXRhQTdJdlZVRU5rekRWckNFQldibVdYeElaZGlFVnFfbTV3UWFFb2h4V0dBekRKelNiNmNzd0tWT2ZyWEF3aW14QW9XbnZ4S0NHbU5zY3BGTC1QanVJS25oU1lnVWxsSmhlMmVRM1ZYVNIBeEFVX3lxTFBYcjFOZDVCV3VRUlNnbFFRbGR4emVtRm9aWGhBd3ZmMmt4ZFJVS09CeGdSX0pzbE1EOEI5RS1kSHlMS3F4SDQxM2dIS2RhZHc5LVRQTVhkOUVmOHAtMkktT0NnazJqU2lZSy1tRkdjUHJoSzhUaTNCcQ?oc=5",
+          "source": "MBC 뉴스",
+          "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
+          "query": "화장품 관련주"
+        },
+        {
+          "title": "화장품 관련주 '구다이글로벌', 코스피 상장 출사표 - 뉴스웰",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTHlQamYwYXd1YWs2eGxTUW9TWl8tTEhiYzVXUThKcUNlQmFDQU9jWlVoaTdDamF4ZTZaOWpGYVVyTVVRY0hiQkZweGhwZUFjeEV0aEFNdnFLTnNfZDV6X0F2a20wd0FEaVdSMA?oc=5",
+          "source": "뉴스웰",
+          "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+          "query": "화장품 관련주"
+        },
+        {
+          "title": "화장품주, 중국 큰손 유입 기대감에 강세…뷰티스킨, 21%대 급등 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SbnRqOE1TWXh4NHl5YzVfcG5qSFR1S3Z5a0pFcVBudFFLczVWa2MwdnQ0dWhDRjdoQV95WFl2bGhYTVhFMzl5cmVHdkdaR0c0Y3c?oc=5",
+          "source": "매일경제 마켓",
+          "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+          "query": "화장품 관련주"
+        },
+        {
+          "title": "[특징주] 화장품주, 연말 성수기 매출성장 기대감에 강세 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zNmhXZXNZd3dEd1RMQXA1eFJxbWhURzNJUHdnS0pEWW8tNTNSNlVBQXRVWmhnMV9MeEk1dDZkd2ZUODhPQWU0UFRMN1RONU9ZRS03WUo0QUhUM1XSAWBBVV95cUxNVTBMb012VUJCS3FhNHh4bkpMbm01ekJPR2hPZU1ySHR6V0xrYWtETXBBNjY3NkFHOVlJOFVOOUR1Qmh2eEppbmFtM3hlaXVaZ1VUR19STzdCQU15YzcxUG0?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
+          "query": "화장품 관련주"
+        }
+      ]
+    },
     "bio-stocks": {
       "title": "바이오 관련주 체크",
       "items": [
@@ -380,6 +380,13 @@
           "query": "바이오 관련주"
         },
         {
+          "title": "[급등락주 짚어보기] 임상·비대면 진료 호재에 바이오株↑⋯큐리오시스 上 - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHSW5FbjBnSWN3U0hxc3BEM2V0eE8xUHQwMTRvV3pNTmwzSVA5SzYteWN4cV94UzJta1lKVndSclRzREIzSXF0aDljX3Y4Tl94V0xCcA?oc=5",
+          "source": "이투데이",
+          "publishedAt": "Mon, 21 Dec 2026 07:55:00 GMT",
+          "query": "바이오 관련주"
+        },
+        {
           "title": "[특징주] 리가켐바이오, 면역항암제 관련주 강세 속 17%대 급등 - 브릿지경제",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tV2hkTDhLUEJhempHeWktQjU0RG5zSjYzMkZSMTZNSkV6U1Atck81MGhWakFsZkJVemFpb3RGM3NrOWc3S2c1MVcwcUN3YVQ4MDNYZ0d0WQ?oc=5",
           "source": "브릿지경제",
@@ -391,13 +398,6 @@
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oMVQtTS1wNnJHTF9xZ2hRbGJsZmhjVG14eWYzNVBFU0pudDVGS3F2WmFmaGhFQzlQb3dlMVpQSzdjN3pRQXpfZ1J6RVc3aTB3SWtXaUJldS1rWlZHSnVHU2V0aWRwc3dDUUtiLVZn?oc=5",
           "source": "팜이데일리",
           "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "query": "바이오 관련주"
-        },
-        {
-          "title": "[특징주] ‘먹는 치매약’ 임상 3상 1차 목표 달성했지만…아리바이오 관련주 급락 - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmpNUnlVQ0hINlJ1SnRObmtzSG93SVpnb0R6dGZGWU52OTN2MGdwRmN5cFJIR05iUHNfLTFUQ2JxXzBqZ0ZiWWtnYlhKR0lSaWJuLWFneWticFpCVjZ6RTlkRjVZOGVObHdfLTdWQmNhMnVCVFJ4SW5fc3ZCRlhYYWpfeTN6Tnhq0gGcAUFVX3lxTE1zVjF0YlI5aGFCWUdpUGVscHRwT1hiUWZIQTdyaDlENVhMelEtVW9ZZ2JaZ1AyN2NnS091QTc1bVV3b01ZYkpLQ2hNUEJ3bkpwcWpHd3RSTFhHOXg1ZXo2bWtLTkRUemplbUp1cV9wNDI0X0NaZGNMcWtYOWNsVEdybnFPQk4wN0hGT3RLSThhTTRPajdaUk1fMW1uUg?oc=5",
-          "source": "Chosunbiz",
-          "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
           "query": "바이오 관련주"
         }
       ]
