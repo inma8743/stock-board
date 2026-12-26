@@ -1,5 +1,5 @@
 {
-  "discoveredAt": "2026-12-26T05:44:35.151Z",
+  "discoveredAt": "2026-12-26T15:39:36.505Z",
   "source": "Google News RSS + allowlisted theme rules",
   "minimumScore": 2,
   "maxPromotedThemes": 6,
@@ -293,8 +293,8 @@
           ]
         },
         {
-          "title": "[특징주] 화장품주, 연말 성수기 매출성장 기대감에 강세 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zNmhXZXNZd3dEd1RMQXA1eFJxbWhURzNJUHdnS0pEWW8tNTNSNlVBQXRVWmhnMV9MeEk1dDZkd2ZUODhPQWU0UFRMN1RONU9ZRS03WUo0QUhUM1XSAWBBVV95cUxNVTBMb012VUJCS3FhNHh4bkpMbm01ekJPR2hPZU1ySHR6V0xrYWtETXBBNjY3NkFHOVlJOFVOOUR1Qmh2eEppbmFtM3hlaXVaZ1VUR19STzdCQU15YzcxUG0?oc=5",
+          "title": "증시 파랗게 질렸지만 '한한령' 관련주 질주…한국화장품 10%↑ - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaVBRNWpELVRLSTM5aFhUTVUwbmphTW9YT3M1TGRUTTVFV3dTRDY0NGxFWlNvNXN2TVBQMHpCZ0dUaUdaU0R5blpmbkFRNXdQNWItdWxNOWd4SWNHMG81S9IBeEFVX3lxTE5vLUJRY044R09KTlMxZ0gzRFNHX0FPZzNnazV1R0VmZEM3RXlaUXBMNkZaZUhScDBOdFJIdkp6dVY1cEFmTDNiTUtmczFWRmdERnpqSFNnNUVYWWt3SUJoLU43dTl2R2RXS19qRFp4cmNQMFRfUEdaMA?oc=5",
           "query": "화장품 관련주",
           "matchedSignals": [
             "화장품"
@@ -360,6 +360,14 @@
       "autoDiscovered": true,
       "evidence": [
         {
+          "title": "원전·방산 뜨고 2차전지 지고…증시는 벌써 '트럼프 2기 모드' - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wQWl3YVBkekpWYTZCRjRqZVNUVU41eXVoWGd0b2JEZWVnYV9aS0FYR3lyYzNnNXhUVEU0ZnhWWGE2X0dhZ0ZKajJXbm5vdHpLUUFEZ282cXhJUQ?oc=5",
+          "query": "증시 수혜주 관련주",
+          "matchedSignals": [
+            "2차전지"
+          ]
+        },
+        {
           "title": "2차전지 관련주 희비 교차…이수스페셜티케미컬 6%대 도약, 에코프로·포스코퓨처엠 향방은? - CBC뉴스",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhbVRjYnJUNlNLOF9VQVBwbmFGMjdWZnJuR1dTUllXVnM1enNHLV9QSEFTNmthUURURzJDQ2dMSXpta0lGeGhJY1ozSnh4VjBtcjRxN3ZXWlJfWFFER2NBZ0g5WW9TR1R0?oc=5",
           "query": "2차전지 관련주",
@@ -389,16 +397,6 @@
           "query": "2차전지 관련주",
           "matchedSignals": [
             "2차전지",
-            "전기차"
-          ]
-        },
-        {
-          "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW] - 부산파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85TEdqNGV4WHRYWmtIc01KNVBDR2VERkpBV0Y4T1oyVWpGeWR3azJ5WV8zZTlUeGtWV091QklvOUVFT1ZCVXBqTk5uVENrSWMwcmN1M2U5LVZrNWE1?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지",
-            "배터리",
             "전기차"
           ]
         }
@@ -742,8 +740,8 @@
           ]
         },
         {
-          "title": "[특징주] 화장품주, 연말 성수기 매출성장 기대감에 강세 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zNmhXZXNZd3dEd1RMQXA1eFJxbWhURzNJUHdnS0pEWW8tNTNSNlVBQXRVWmhnMV9MeEk1dDZkd2ZUODhPQWU0UFRMN1RONU9ZRS03WUo0QUhUM1XSAWBBVV95cUxNVTBMb012VUJCS3FhNHh4bkpMbm01ekJPR2hPZU1ySHR6V0xrYWtETXBBNjY3NkFHOVlJOFVOOUR1Qmh2eEppbmFtM3hlaXVaZ1VUR19STzdCQU15YzcxUG0?oc=5",
+          "title": "증시 파랗게 질렸지만 '한한령' 관련주 질주…한국화장품 10%↑ - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaVBRNWpELVRLSTM5aFhUTVUwbmphTW9YT3M1TGRUTTVFV3dTRDY0NGxFWlNvNXN2TVBQMHpCZ0dUaUdaU0R5blpmbkFRNXdQNWItdWxNOWd4SWNHMG81S9IBeEFVX3lxTE5vLUJRY044R09KTlMxZ0gzRFNHX0FPZzNnazV1R0VmZEM3RXlaUXBMNkZaZUhScDBOdFJIdkp6dVY1cEFmTDNiTUtmczFWRmdERnpqSFNnNUVYWWt3SUJoLU43dTl2R2RXS19qRFp4cmNQMFRfUEdaMA?oc=5",
           "query": "화장품 관련주",
           "matchedSignals": [
             "화장품"
@@ -756,6 +754,14 @@
       "title": "2차전지 관련주 체크",
       "score": 25,
       "evidence": [
+        {
+          "title": "원전·방산 뜨고 2차전지 지고…증시는 벌써 '트럼프 2기 모드' - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wQWl3YVBkekpWYTZCRjRqZVNUVU41eXVoWGd0b2JEZWVnYV9aS0FYR3lyYzNnNXhUVEU0ZnhWWGE2X0dhZ0ZKajJXbm5vdHpLUUFEZ282cXhJUQ?oc=5",
+          "query": "증시 수혜주 관련주",
+          "matchedSignals": [
+            "2차전지"
+          ]
+        },
         {
           "title": "2차전지 관련주 희비 교차…이수스페셜티케미컬 6%대 도약, 에코프로·포스코퓨처엠 향방은? - CBC뉴스",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhbVRjYnJUNlNLOF9VQVBwbmFGMjdWZnJuR1dTUllXVnM1enNHLV9QSEFTNmthUURURzJDQ2dMSXpta0lGeGhJY1ozSnh4VjBtcjRxN3ZXWlJfWFFER2NBZ0g5WW9TR1R0?oc=5",
@@ -786,16 +792,6 @@
           "query": "2차전지 관련주",
           "matchedSignals": [
             "2차전지",
-            "전기차"
-          ]
-        },
-        {
-          "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW] - 부산파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85TEdqNGV4WHRYWmtIc01KNVBDR2VERkpBV0Y4T1oyVWpGeWR3azJ5WV8zZTlUeGtWV091QklvOUVFT1ZCVXBqTk5uVENrSWMwcmN1M2U5LVZrNWE1?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지",
-            "배터리",
             "전기차"
           ]
         }

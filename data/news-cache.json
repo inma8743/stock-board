@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T05:44:35.179Z",
+  "fetchedAt": "2026-12-26T15:39:36.535Z",
   "source": "Google News RSS",
   "themes": {
     "hbm-stocks": {
@@ -180,13 +180,6 @@
           "query": "로봇 관련주"
         },
         {
-          "title": "[애프터마켓 리뷰] CES 앞두고 주목 받는 '로봇주' - SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RYlltaEEtUVV3amUwb3RGbHNZYTR1WWpfUWowU3Z1alRfSHlUdVJidWdTR09tU2pweFJnMUk0bXJsUDB2QW14M1ZfTmQyT2d6SnNN0gFYQVVfeXFMUDkwRDRvOVd0NXdjV255a2prTTlEdzJZZ1NDeHBUSEFNREVybG81UEN0dS1zMjFlNVMyTWlxUzhZcVl5cXRPZnRSell0LUxpZV9lZGFrT2ZMVw?oc=5",
-          "source": "SBS Biz",
-          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "query": "로봇 관련주"
-        },
-        {
           "title": "삼성 '24시간 일하는 로봇' 개발…관련주 급등 - 한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pRVo4N242c1g4QlAxUkN2M3kxS3JNSENyMzFvWG8xcmctSEE5SHluc3BBempDYUVVRnFIY21PdTM0eWtrQVktTXhSdFVIeHhveU9RckhXTUFjQQ?oc=5",
           "source": "한국경제",
@@ -198,6 +191,13 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LU2lBUV9JdHRXSEt6V3JUdWVPS0lKTEpXcUhUTnN0LUhZLWswcVVzNnFsWnl5YzVxWUJLMElIOGNpb3JxSGNrcndUdV94VkRRRE9SMkpVbWlXX0XSAWBBVV95cUxObmJ0OXVNNGtFNnkyVzNVQVR0dm1RRHpPZGVSYW5DR2Z6TlR1VUxsaXZyR3AzcmR6NTVkejJQSW5Kdi1BN0FOYTZxcUlINFM2U3dyWi1YRWM1TldZT2txTGk?oc=5",
           "source": "연합뉴스",
           "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "query": "로봇 관련주"
+        },
+        {
+          "title": "[애프터마켓 리뷰] CES 앞두고 주목 받는 '로봇주' - SBS Biz",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RYlltaEEtUVV3amUwb3RGbHNZYTR1WWpfUWowU3Z1alRfSHlUdVJidWdTR09tU2pweFJnMUk0bXJsUDB2QW14M1ZfTmQyT2d6SnNN0gFYQVVfeXFMUDkwRDRvOVd0NXdjV255a2prTTlEdzJZZ1NDeHBUSEFNREVybG81UEN0dS1zMjFlNVMyTWlxUzhZcVl5cXRPZnRSell0LUxpZV9lZGFrT2ZMVw?oc=5",
+          "source": "SBS Biz",
+          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
           "query": "로봇 관련주"
         }
       ]
@@ -234,10 +234,10 @@
           "query": "AI 소프트웨어 관련주"
         },
         {
-          "title": "메타 AI 유럽 출시에…코난테크놀로지 등 생성형 AI주 ‘들썩’[특징주] - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYndYTzIwM2FEcDJrWUxhZWVRWlkyamxNbG9FRUNJQjBjdTNIWVFaaERkdTRyeWd1UzBuZG5qTlRyVVA2WmQ1VXMwVjdKanUycUFiVWcyLWJEVWZCcVEwU0pJcUNLdG1BalBOY3NtZUtVajRfU0lvQlFUU0NoT0RfeQ?oc=5",
-          "source": "이데일리",
-          "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "title": "AI 지출 최적화 우려 번진 소프트웨어 업종…스노우플레이크(SNOW) 5%대 하락 - 인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yeUhhUzJLeXBka1BESnlJWGRPQUtKX3QtLWJlR3NlbUxpTkk1SGxMZFFVbGQ4UzdoSy1ER2RTOVg3Y0dNLVpzSHpLa3JVVnI0VzJXRDZvRTV3WFF4d205WWJZblBPekpuVjRfN28tZ0MwaHZCSGc?oc=5",
+          "source": "인포스탁데일리",
+          "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
           "query": "AI 소프트웨어 관련주"
         }
       ]
@@ -314,10 +314,10 @@
           "query": "화장품 관련주"
         },
         {
-          "title": "[특징주] 화장품주, 연말 성수기 매출성장 기대감에 강세 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zNmhXZXNZd3dEd1RMQXA1eFJxbWhURzNJUHdnS0pEWW8tNTNSNlVBQXRVWmhnMV9MeEk1dDZkd2ZUODhPQWU0UFRMN1RONU9ZRS03WUo0QUhUM1XSAWBBVV95cUxNVTBMb012VUJCS3FhNHh4bkpMbm01ekJPR2hPZU1ySHR6V0xrYWtETXBBNjY3NkFHOVlJOFVOOUR1Qmh2eEppbmFtM3hlaXVaZ1VUR19STzdCQU15YzcxUG0?oc=5",
-          "source": "연합뉴스",
-          "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
+          "title": "증시 파랗게 질렸지만 '한한령' 관련주 질주…한국화장품 10%↑ - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaVBRNWpELVRLSTM5aFhUTVUwbmphTW9YT3M1TGRUTTVFV3dTRDY0NGxFWlNvNXN2TVBQMHpCZ0dUaUdaU0R5blpmbkFRNXdQNWItdWxNOWd4SWNHMG81S9IBeEFVX3lxTE5vLUJRY044R09KTlMxZ0gzRFNHX0FPZzNnazV1R0VmZEM3RXlaUXBMNkZaZUhScDBOdFJIdkp6dVY1cEFmTDNiTUtmczFWRmdERnpqSFNnNUVYWWt3SUJoLU43dTl2R2RXS19qRFp4cmNQMFRfUEdaMA?oc=5",
+          "source": "뉴시스",
+          "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
           "query": "화장품 관련주"
         }
       ]
