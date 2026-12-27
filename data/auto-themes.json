@@ -1,5 +1,5 @@
 {
-  "discoveredAt": "2026-12-27T05:35:35.923Z",
+  "discoveredAt": "2026-12-27T16:04:45.596Z",
   "source": "Google News RSS + allowlisted theme rules",
   "minimumScore": 2,
   "maxPromotedThemes": 6,
@@ -58,7 +58,7 @@
         "hbm-stocks.html",
         "robot-stocks.html"
       ],
-      "score": 31,
+      "score": 30,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -160,19 +160,19 @@
       "autoDiscovered": true,
       "evidence": [
         {
-          "title": "[기획] 8000만원으로 월평균 100만원 분배금?...월배당 ETF의 빛과 그림자 - 월요신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3c25feXdBUm10blhyRzhEQXl5UmNxcHZWanY0eVVldjc5NTBtY1JNQXdDdEhNQkVjLVlpRVdUYVUtRExMWktGNlNscUFVdjQ2eldYY3d5SGx6WUhxM0lYZjBWZ1psQWJqUFE?oc=5",
-          "query": "금융주",
-          "matchedSignals": [
-            "배당"
-          ]
-        },
-        {
           "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 - 한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CbV9KeUx1NWs4dWZZMGhUR3RQUnlYcmkyajk3RW5HcDl6U3pWZ1lITFlRdnpmR0docE1IQ1Rqek9TYXBwS0N0NndTUWllaGktYjk3QTgxeEYwdw?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
+          ]
+        },
+        {
+          "title": "[기획] 8000만원으로 월평균 100만원 분배금?...월배당 ETF의 빛과 그림자 - 월요신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3c25feXdBUm10blhyRzhEQXl5UmNxcHZWanY0eVVldjc5NTBtY1JNQXdDdEhNQkVjLVlpRVdUYVUtRExMWktGNlNscUFVdjQ2eldYY3d5SGx6WUhxM0lYZjBWZ1psQWJqUFE?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "배당"
           ]
         },
         {
@@ -355,7 +355,7 @@
         "kospi-kosdaq.html",
         "hbm-stocks.html"
       ],
-      "score": 25,
+      "score": 24,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -492,12 +492,11 @@
           ]
         },
         {
-          "title": "[급등락주 짚어보기] 임상·비대면 진료 호재에 바이오株↑⋯큐리오시스 上 - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHSW5FbjBnSWN3U0hxc3BEM2V0eE8xUHQwMTRvV3pNTmwzSVA5SzYteWN4cV94UzJta1lKVndSclRzREIzSXF0aDljX3Y4Tl94V0xCcA?oc=5",
+          "title": "[특징주] 리가켐바이오, 면역항암제 관련주 강세 속 17%대 급등 - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tV2hkTDhLUEJhempHeWktQjU0RG5zSjYzMkZSMTZNSkV6U1Atck81MGhWakFsZkJVemFpb3RGM3NrOWc3S2c1MVcwcUN3YVQ4MDNYZ0d0WQ?oc=5",
           "query": "바이오 관련주",
           "matchedSignals": [
-            "바이오",
-            "임상"
+            "바이오"
           ]
         }
       ]
@@ -556,7 +555,7 @@
         "hbm-stocks.html",
         "nuclear-stocks.html"
       ],
-      "score": 12,
+      "score": 14,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -576,6 +575,14 @@
           ]
         },
         {
+          "title": "전력기기부터 원격검침까지…스마트그리드 관련주 움직였다 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oZTN6cVJhSC1kc2VtMU9NR1BpNDVMX1JuUmRKRWowcXJoQTFSTFc3U0lrRU9iLVg4VW1uQ3d6RXJKVGttdWlkeFRSVzBVMlNMNndaelJOVE81YlhuRFF5S0pWMFprdGNBSXE1UERrSWs1ZUnSAXdBVV95cUxOZHlzck91YzBZcVU5bmtJMG9wTXU4SERtTC12NTRJdWxncXZmY3VLcElya3A4eFJRLWx1dzk5M2J5QnpFcDBnNkgyTHhQLTRHNjVNaUd3aDRvNVJJSUtVVUFnNUxNV01oRlExa0Z1NWNTTWtqWGt1Zw?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기"
+          ]
+        },
+        {
           "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
           "query": "전력기기 관련주",
@@ -585,20 +592,12 @@
           ]
         },
         {
-          "title": "[특징주] 전선·전력기기주, 美 인프라 투자 확대 기대에 강세…대한전선 8%↑ - 브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hQVJhdXFQUUcyUnFpSGRhWEVnS2R1N1ZJWUZTOHFFNTBXM05ZcnlHdFMwdm5rTmQzS25Zajg1cHkyVWw3MnFnVTJBYjRwRnVBeE9od01GMTB0Zw?oc=5",
+          "title": "[특징주] 美 에너지 인프라 인허가 개혁법안 통과…전선·전력기기株 강세 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ESE5sQTFXSFZ5UmlBSkFrQWozblBwOWk2bFNmdEI5LUlsVWNNZWE5ZnhuWE9tazItaXZiQ0VZbGxfN2c0ci1KZzV0RzNYd1NFdjRROWNHdEZhbXpa?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기",
             "전선"
-          ]
-        },
-        {
-          "title": "[中 증시 마감] 디플레 우려에 하락...변압기 관련주 강세 - 아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mNFZzd1ZVcUZSNlNwTGVsTG8wV1poRm1TeU43dzBudnVPT2dEVjNEZmxPMjZwdTZwXzJyNFJUUGZkcERXQVhncW9LSkx1WHI4ZGhtbS13T0hsdw?oc=5",
-          "query": "변압기 관련주",
-          "matchedSignals": [
-            "변압기"
           ]
         }
       ]
@@ -608,7 +607,7 @@
     {
       "slug": "ai-software-stocks",
       "title": "AI 소프트웨어 관련주 체크",
-      "score": 31,
+      "score": 30,
       "evidence": [
         {
           "title": "AI 관련주 저가매수 유입에 증시 상승⋯\"1320원 저점 테스트\" [환율전망] - 이투데이",
@@ -658,19 +657,19 @@
       "score": 29,
       "evidence": [
         {
-          "title": "[기획] 8000만원으로 월평균 100만원 분배금?...월배당 ETF의 빛과 그림자 - 월요신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3c25feXdBUm10blhyRzhEQXl5UmNxcHZWanY0eVVldjc5NTBtY1JNQXdDdEhNQkVjLVlpRVdUYVUtRExMWktGNlNscUFVdjQ2eldYY3d5SGx6WUhxM0lYZjBWZ1psQWJqUFE?oc=5",
-          "query": "금융주",
-          "matchedSignals": [
-            "배당"
-          ]
-        },
-        {
           "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 - 한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CbV9KeUx1NWs4dWZZMGhUR3RQUnlYcmkyajk3RW5HcDl6U3pWZ1lITFlRdnpmR0docE1IQ1Rqek9TYXBwS0N0NndTUWllaGktYjk3QTgxeEYwdw?oc=5",
           "query": "금융주",
           "matchedSignals": [
             "금융주"
+          ]
+        },
+        {
+          "title": "[기획] 8000만원으로 월평균 100만원 분배금?...월배당 ETF의 빛과 그림자 - 월요신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3c25feXdBUm10blhyRzhEQXl5UmNxcHZWanY0eVVldjc5NTBtY1JNQXdDdEhNQkVjLVlpRVdUYVUtRExMWktGNlNscUFVdjQ2eldYY3d5SGx6WUhxM0lYZjBWZ1psQWJqUFE?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "배당"
           ]
         },
         {
@@ -751,7 +750,7 @@
     {
       "slug": "battery-stocks",
       "title": "2차전지 관련주 체크",
-      "score": 25,
+      "score": 24,
       "evidence": [
         {
           "title": "원전·방산 뜨고 2차전지 지고…증시는 벌써 '트럼프 2기 모드' - 한국경제",
@@ -835,12 +834,11 @@
           ]
         },
         {
-          "title": "[급등락주 짚어보기] 임상·비대면 진료 호재에 바이오株↑⋯큐리오시스 上 - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHSW5FbjBnSWN3U0hxc3BEM2V0eE8xUHQwMTRvV3pNTmwzSVA5SzYteWN4cV94UzJta1lKVndSclRzREIzSXF0aDljX3Y4Tl94V0xCcA?oc=5",
+          "title": "[특징주] 리가켐바이오, 면역항암제 관련주 강세 속 17%대 급등 - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tV2hkTDhLUEJhempHeWktQjU0RG5zSjYzMkZSMTZNSkV6U1Atck81MGhWakFsZkJVemFpb3RGM3NrOWc3S2c1MVcwcUN3YVQ4MDNYZ0d0WQ?oc=5",
           "query": "바이오 관련주",
           "matchedSignals": [
-            "바이오",
-            "임상"
+            "바이오"
           ]
         }
       ]
@@ -848,7 +846,7 @@
     {
       "slug": "power-equipment-stocks",
       "title": "전력기기 관련주 체크",
-      "score": 12,
+      "score": 14,
       "evidence": [
         {
           "title": "[생생한 주식쇼 생쇼] 정부 메가 프로젝트 핵심 수혜주, AI 데이터센터 전력주 주목 - 매일경제 마켓",
@@ -867,6 +865,14 @@
           ]
         },
         {
+          "title": "전력기기부터 원격검침까지…스마트그리드 관련주 움직였다 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oZTN6cVJhSC1kc2VtMU9NR1BpNDVMX1JuUmRKRWowcXJoQTFSTFc3U0lrRU9iLVg4VW1uQ3d6RXJKVGttdWlkeFRSVzBVMlNMNndaelJOVE81YlhuRFF5S0pWMFprdGNBSXE1UERrSWs1ZUnSAXdBVV95cUxOZHlzck91YzBZcVU5bmtJMG9wTXU4SERtTC12NTRJdWxncXZmY3VLcElya3A4eFJRLWx1dzk5M2J5QnpFcDBnNkgyTHhQLTRHNjVNaUd3aDRvNVJJSUtVVUFnNUxNV01oRlExa0Z1NWNTTWtqWGt1Zw?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기"
+          ]
+        },
+        {
           "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
           "query": "전력기기 관련주",
@@ -876,20 +882,12 @@
           ]
         },
         {
-          "title": "[특징주] 전선·전력기기주, 美 인프라 투자 확대 기대에 강세…대한전선 8%↑ - 브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hQVJhdXFQUUcyUnFpSGRhWEVnS2R1N1ZJWUZTOHFFNTBXM05ZcnlHdFMwdm5rTmQzS25Zajg1cHkyVWw3MnFnVTJBYjRwRnVBeE9od01GMTB0Zw?oc=5",
+          "title": "[특징주] 美 에너지 인프라 인허가 개혁법안 통과…전선·전력기기株 강세 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ESE5sQTFXSFZ5UmlBSkFrQWozblBwOWk2bFNmdEI5LUlsVWNNZWE5ZnhuWE9tazItaXZiQ0VZbGxfN2c0ci1KZzV0RzNYd1NFdjRROWNHdEZhbXpa?oc=5",
           "query": "전력기기 관련주",
           "matchedSignals": [
             "전력기기",
             "전선"
-          ]
-        },
-        {
-          "title": "[中 증시 마감] 디플레 우려에 하락...변압기 관련주 강세 - 아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mNFZzd1ZVcUZSNlNwTGVsTG8wV1poRm1TeU43dzBudnVPT2dEVjNEZmxPMjZwdTZwXzJyNFJUUGZkcERXQVhncW9LSkx1WHI4ZGhtbS13T0hsdw?oc=5",
-          "query": "변압기 관련주",
-          "matchedSignals": [
-            "변압기"
           ]
         }
       ]
