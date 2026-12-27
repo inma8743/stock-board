@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-26T15:39:36.535Z",
+  "fetchedAt": "2026-12-27T05:35:35.946Z",
   "source": "Google News RSS",
   "themes": {
     "hbm-stocks": {
       "title": "HBM 관련주 체크",
       "items": [
         {
-          "title": "예스티 4%대 상승…HBM 관련주 혼조세, SK하이닉스 제자리걸음 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtc0lPSDBZR01JYzlPU3ZfdTB6UDY3WjFxZzBzTVg1c09VRkNVaHZhYWU4dDJXZlJ1eXZvamhmZW9sRFhld1AwaU1nT2RCeUNZSmRzdXZfeExLSFRGN3FwX2otNF9TSzRz?oc=5",
+          "title": "유니테스트·예스티 2%대 상승…HBM 관련주 엇갈려, 한미반도체는 1%대 하락 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4b1hSNmd2bzAzbnNjb2Q4bWRyV3FDX2dMbU9sSmtfYTdiREhuNk5lN1FSVGVXVzFHSDdaY3ptQ3hmbGs3emlJYjhkdHZQWnUzTkNSd3AyaklMalVFVHBZNlVJY25GNHBC?oc=5",
           "source": "CBC뉴스",
-          "publishedAt": "Sun, 20 Dec 2026 04:40:00 GMT",
+          "publishedAt": "Sun, 27 Dec 2026 04:40:00 GMT",
           "query": "HBM 관련주"
         },
         {
@@ -126,10 +126,10 @@
       "title": "원전 관련주 체크",
       "items": [
         {
-          "title": "원전 해체 시장 열린다… 두산에너빌리티·현대건설 관련주 주목을 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkcUxGa21IdXdNbThZeFM2LWZ4UUlaNmU2dnJiMHA0THJjTlNsMWJjSG9NaVZ2OVZhdGtacVBUZTNDSThFc3RJSVRGUDNzLWR4Q0swUkIxd29CN0dvLWZNc0ZkdWNIRi1rMXdDTUtYNDg3cWvSAXdBVV95cUxOYkJ3ZmR2NzdFa0ZVdTZGSy1xQTd4MEpRMlJHdGV6d3hEbXRTQ3ZOSXBuQzdWNXc3bFhaOU9oaElubVc4b3IxeHB0T1VvNmxYWnpab0lfTGtGeUdRQkNYSHI2UzRzbGwwUEpzSm1INDNTbFR2SnRKZw?oc=5",
-          "source": "핀포인트뉴스",
-          "publishedAt": "Mon, 21 Dec 2026 07:15:11 GMT",
+          "title": "[속보] 원자력발전 관련주 장초반 강세…두산에너빌리티 강세, 오르비텍·지투파워 10% 이상 급등 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RUnZDOEI0X0FqQlhEV01hMzlxOTlScTNJd1gzc25GZGFDeTFJTE4xalVVM3JYc0R6S0xtaGF6TjU3STFVb2JKbTZ0emlnQ2RCeFZVWGNMYW5aSE9Kc1Ftc1dmR3BVX05m?oc=5",
+          "source": "CBC뉴스",
+          "publishedAt": "Wed, 23 Dec 2026 00:27:18 GMT",
           "query": "원전 관련주"
         },
         {
@@ -140,17 +140,10 @@
           "query": "원전 관련주"
         },
         {
-          "title": "[속보] 원자력발전 관련주 장초반 강세…두산에너빌리티 강세, 오르비텍·지투파워 10% 이상 급등 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RUnZDOEI0X0FqQlhEV01hMzlxOTlScTNJd1gzc25GZGFDeTFJTE4xalVVM3JYc0R6S0xtaGF6TjU3STFVb2JKbTZ0emlnQ2RCeFZVWGNMYW5aSE9Kc1Ftc1dmR3BVX05m?oc=5",
-          "source": "CBC뉴스",
-          "publishedAt": "Wed, 23 Dec 2026 00:27:18 GMT",
-          "query": "원전 관련주"
-        },
-        {
-          "title": "2026년 12월 22일 미국 AI 관련주, 비스트라 아마존 20년 원전 계약에 6.46% 상승 - AI 매터스",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EQUNVbk5fX2ZnM1ZvUTJyZGpabWxYNXFyUUJVRmR1dk5HdGM3bC00Wk8yaXZwUW5vRWZUUVRReXpRMkJFdks4RGpNQ0laNXB3SHZLQQ?oc=5",
-          "source": "AI 매터스",
-          "publishedAt": "Tue, 22 Dec 2026 00:24:32 GMT",
+          "title": "원전 해체 시장 열린다… 두산에너빌리티·현대건설 관련주 주목을 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkcUxGa21IdXdNbThZeFM2LWZ4UUlaNmU2dnJiMHA0THJjTlNsMWJjSG9NaVZ2OVZhdGtacVBUZTNDSThFc3RJSVRGUDNzLWR4Q0swUkIxd29CN0dvLWZNc0ZkdWNIRi1rMXdDTUtYNDg3cWvSAXdBVV95cUxOYkJ3ZmR2NzdFa0ZVdTZGSy1xQTd4MEpRMlJHdGV6d3hEbXRTQ3ZOSXBuQzdWNXc3bFhaOU9oaElubVc4b3IxeHB0T1VvNmxYWnpab0lfTGtGeUdRQkNYSHI2UzRzbGwwUEpzSm1INDNTbFR2SnRKZw?oc=5",
+          "source": "핀포인트뉴스",
+          "publishedAt": "Mon, 21 Dec 2026 07:15:11 GMT",
           "query": "원전 관련주"
         },
         {
@@ -158,6 +151,13 @@
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TdTI1aVhkc3dQblZGTWNHUGVUSERNczdFdW43MEZzeW52TGlIbTdvcGFLNWs2S1IzVi0yT01rZi1nNE9kbi16S1A3cnlySHhLdHc?oc=5",
           "source": "매일경제",
           "publishedAt": "Thu, 18 Jun 2026 07:00:00 GMT",
+          "query": "원전 관련주"
+        },
+        {
+          "title": "2026년 12월 22일 미국 AI 관련주, 비스트라 아마존 20년 원전 계약에 6.46% 상승 - AI 매터스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EQUNVbk5fX2ZnM1ZvUTJyZGpabWxYNXFyUUJVRmR1dk5HdGM3bC00Wk8yaXZwUW5vRWZUUVRReXpRMkJFdks4RGpNQ0laNXB3SHZLQQ?oc=5",
+          "source": "AI 매터스",
+          "publishedAt": "Tue, 22 Dec 2026 00:24:32 GMT",
           "query": "원전 관련주"
         }
       ]
@@ -194,10 +194,10 @@
           "query": "로봇 관련주"
         },
         {
-          "title": "[애프터마켓 리뷰] CES 앞두고 주목 받는 '로봇주' - SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RYlltaEEtUVV3amUwb3RGbHNZYTR1WWpfUWowU3Z1alRfSHlUdVJidWdTR09tU2pweFJnMUk0bXJsUDB2QW14M1ZfTmQyT2d6SnNN0gFYQVVfeXFMUDkwRDRvOVd0NXdjV255a2prTTlEdzJZZ1NDeHBUSEFNREVybG81UEN0dS1zMjFlNVMyTWlxUzhZcVl5cXRPZnRSell0LUxpZV9lZGFrT2ZMVw?oc=5",
-          "source": "SBS Biz",
-          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "title": "실적 차별화 속 로봇 관련주 순환매…에이엘로봇·이랜시스 상승 탄력 강하네 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QQzhPUVJwRVRuTXQ2dUFGckdNd3dLd2JvNmFnY0pwbk5WSTc2LXpldkZZQVhtaVY0WFlJRm5MZmFLWnZTUHg2RzZnUUZHSWZmSzVwZy1PM19STl96MXhodlRGVkZ6dVZfZVlpakh1bUpVcTTSAXdBVV95cUxOVGUxNVBmd0tEakRVLWJ6ZDlCRGUxQlM4QVIzVHFISTBzT05qc21ia1doLW9GeUtNQjk3TnY5YWhmQUJKVDdDcmhKZFFoTHVKNGw5bHBfVUdqR0V3di14clZvVDluNTJjS093MHBVTGZuOU9xVTNOTQ?oc=5",
+          "source": "핀포인트뉴스",
+          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
           "query": "로봇 관련주"
         }
       ]
@@ -220,17 +220,17 @@
           "query": "AI 소프트웨어 관련주"
         },
         {
-          "title": "[급등락주 짚어보기] AI로봇·소프트웨어 인텔리빅스·이스트에이드 '上'…제테마 '下' - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxWVNIZWViZkhpTVY5cngxWmdqRW85bldRS2RRMm84MWpXdk1GYVFkb3JRX191SkxyX1Qwcl9qRm9YdXVUWmZYLXloX1NfdXVGOWFLSw?oc=5",
-          "source": "이투데이",
-          "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
-          "query": "AI 소프트웨어 관련주"
-        },
-        {
           "title": "정부 AI 예산 3배 확대…국내 AI 소프트웨어 관련주 총정리 - 경제시그널",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vQm9rRTN2cl80NFZYUXJrQTNIWU9zR05Hc25acjhhaEtiSkw5NXd6R3RPekdWQkZDNHA1Vkh4UG9kYTRqdHU1dlhhRTVzeTZuLTE2MkxBejNfR3phS3hqNEtYRDVxbFlrTEhJUlN5aDFrUQ?oc=5",
           "source": "경제시그널",
           "publishedAt": "Mon, 08 Jun 2026 07:00:00 GMT",
+          "query": "AI 소프트웨어 관련주"
+        },
+        {
+          "title": "[급등락주 짚어보기] AI로봇·소프트웨어 인텔리빅스·이스트에이드 '上'…제테마 '下' - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxWVNIZWViZkhpTVY5cngxWmdqRW85bldRS2RRMm84MWpXdk1GYVFkb3JRX191SkxyX1Qwcl9qRm9YdXVUWmZYLXloX1NfdXVGOWFLSw?oc=5",
+          "source": "이투데이",
+          "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
           "query": "AI 소프트웨어 관련주"
         },
         {
@@ -245,6 +245,13 @@
     "finance-stocks": {
       "title": "금융주 체크",
       "items": [
+        {
+          "title": "[기획] 8000만원으로 월평균 100만원 분배금?...월배당 ETF의 빛과 그림자 - 월요신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3c25feXdBUm10blhyRzhEQXl5UmNxcHZWanY0eVVldjc5NTBtY1JNQXdDdEhNQkVjLVlpRVdUYVUtRExMWktGNlNscUFVdjQ2eldYY3d5SGx6WUhxM0lYZjBWZ1psQWJqUFE?oc=5",
+          "source": "월요신문",
+          "publishedAt": "Sun, 27 Dec 2026 05:06:32 GMT",
+          "query": "금융주"
+        },
         {
           "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 - 한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CbV9KeUx1NWs4dWZZMGhUR3RQUnlYcmkyajk3RW5HcDl6U3pWZ1lITFlRdnpmR0docE1IQ1Rqek9TYXBwS0N0NndTUWllaGktYjk3QTgxeEYwdw?oc=5",
@@ -264,13 +271,6 @@
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SSVFsNUF5Uy01aHo4TUpTVW9UR3E4Y1VpWlBVTWk5RWpMaklVNVlSWG4yTGNkMVpTclcwT0pJWHhFLWtfOWR1MXRMbFliUnRqWjBsOHZsWGplVU9KTHF2RGVWcFFZcGZJXzRVdFR5OHVnTnQ4ajlJ?oc=5",
           "source": "TradingView",
           "publishedAt": "Thu, 24 Dec 2026 21:06:32 GMT",
-          "query": "금융주"
-        },
-        {
-          "title": "증시 조정에도 배당형 ETF에 뭉칫돈···금융주 배당 확대 기대 - 서울파이낸스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6WDJwMWh6OWh5Nm9MOUVHZnp1YTlyUzR5X0hnd18yTFBvQXI1NDBxRV9xRGhoNnFHOVFkWlBEczY0MlpBbmtNdDRxZmhvN3ViSDZFWk5lNFVkaTQ4N0hIYzk2V3h6d0Fxbnc?oc=5",
-          "source": "서울파이낸스",
-          "publishedAt": "Mon, 21 Dec 2026 07:29:11 GMT",
           "query": "금융주"
         },
         {
@@ -314,10 +314,10 @@
           "query": "화장품 관련주"
         },
         {
-          "title": "증시 파랗게 질렸지만 '한한령' 관련주 질주…한국화장품 10%↑ - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaVBRNWpELVRLSTM5aFhUTVUwbmphTW9YT3M1TGRUTTVFV3dTRDY0NGxFWlNvNXN2TVBQMHpCZ0dUaUdaU0R5blpmbkFRNXdQNWItdWxNOWd4SWNHMG81S9IBeEFVX3lxTE5vLUJRY044R09KTlMxZ0gzRFNHX0FPZzNnazV1R0VmZEM3RXlaUXBMNkZaZUhScDBOdFJIdkp6dVY1cEFmTDNiTUtmczFWRmdERnpqSFNnNUVYWWt3SUJoLU43dTl2R2RXS19qRFp4cmNQMFRfUEdaMA?oc=5",
-          "source": "뉴시스",
-          "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+          "title": "[특징주] 화장품주, 연말 성수기 매출성장 기대감에 강세 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zNmhXZXNZd3dEd1RMQXA1eFJxbWhURzNJUHdnS0pEWW8tNTNSNlVBQXRVWmhnMV9MeEk1dDZkd2ZUODhPQWU0UFRMN1RONU9ZRS03WUo0QUhUM1XSAWBBVV95cUxNVTBMb012VUJCS3FhNHh4bkpMbm01ekJPR2hPZU1ySHR6V0xrYWtETXBBNjY3NkFHOVlJOFVOOUR1Qmh2eEppbmFtM3hlaXVaZ1VUR19STzdCQU15YzcxUG0?oc=5",
+          "source": "연합뉴스",
+          "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
           "query": "화장품 관련주"
         }
       ]
@@ -380,13 +380,6 @@
           "query": "바이오 관련주"
         },
         {
-          "title": "[급등락주 짚어보기] 임상·비대면 진료 호재에 바이오株↑⋯큐리오시스 上 - 이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHSW5FbjBnSWN3U0hxc3BEM2V0eE8xUHQwMTRvV3pNTmwzSVA5SzYteWN4cV94UzJta1lKVndSclRzREIzSXF0aDljX3Y4Tl94V0xCcA?oc=5",
-          "source": "이투데이",
-          "publishedAt": "Mon, 21 Dec 2026 07:55:00 GMT",
-          "query": "바이오 관련주"
-        },
-        {
           "title": "아리바이오 ‘먹는 치매약’ 3상 성공…관련주는 반전 [바이오 맥짚기] - 팜이데일리",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oMVQtTS1wNnJHTF9xZ2hRbGJsZmhjVG14eWYzNVBFU0pudDVGS3F2WmFmaGhFQzlQb3dlMVpQSzdjN3pRQXpfZ1J6RVc3aTB3SWtXaUJldS1rWlZHSnVHU2V0aWRwc3dDUUtiLVZn?oc=5",
           "source": "팜이데일리",
@@ -394,10 +387,17 @@
           "query": "바이오 관련주"
         },
         {
-          "title": "[특징주] 리가켐바이오, 면역항암제 관련주 강세 속 17%대 급등 - 브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tV2hkTDhLUEJhempHeWktQjU0RG5zSjYzMkZSMTZNSkV6U1Atck81MGhWakFsZkJVemFpb3RGM3NrOWc3S2c1MVcwcUN3YVQ4MDNYZ0d0WQ?oc=5",
-          "source": "브릿지경제",
-          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "title": "[특징주] ‘먹는 치매약’ 임상 3상 1차 목표 달성했지만…아리바이오 관련주 급락 - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmpNUnlVQ0hINlJ1SnRObmtzSG93SVpnb0R6dGZGWU52OTN2MGdwRmN5cFJIR05iUHNfLTFUQ2JxXzBqZ0ZiWWtnYlhKR0lSaWJuLWFneWticFpCVjZ6RTlkRjVZOGVObHdfLTdWQmNhMnVCVFJ4SW5fc3ZCRlhYYWpfeTN6Tnhq0gGcAUFVX3lxTE1zVjF0YlI5aGFCWUdpUGVscHRwT1hiUWZIQTdyaDlENVhMelEtVW9ZZ2JaZ1AyN2NnS091QTc1bVV3b01ZYkpLQ2hNUEJ3bkpwcWpHd3RSTFhHOXg1ZXo2bWtLTkRUemplbUp1cV9wNDI0X0NaZGNMcWtYOWNsVEdybnFPQk4wN0hGT3RLSThhTTRPajdaUk1fMW1uUg?oc=5",
+          "source": "Chosunbiz",
+          "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "query": "바이오 관련주"
+        },
+        {
+          "title": "[급등락주 짚어보기] 임상·비대면 진료 호재에 바이오株↑⋯큐리오시스 上 - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHSW5FbjBnSWN3U0hxc3BEM2V0eE8xUHQwMTRvV3pNTmwzSVA5SzYteWN4cV94UzJta1lKVndSclRzREIzSXF0aDljX3Y4Tl94V0xCcA?oc=5",
+          "source": "이투데이",
+          "publishedAt": "Mon, 21 Dec 2026 07:55:00 GMT",
           "query": "바이오 관련주"
         }
       ]
@@ -406,24 +406,17 @@
       "title": "전력기기 관련주 체크",
       "items": [
         {
+          "title": "제룡전기·비츠로테크 1%대 내림…전력기기주 약세 우위, HD현대일렉트릭은 소폭 상승 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJWjM2dlNjT0MyNW5UYVVJcXNvb1d5WV9yT1ZObjdMNExXb0NpQ0lBOWdyMGRxSC0za2VyUzAtNURkZjB5T2JzOW1rejhZaGh2NTRiWF9YRDhsWUF2dEZGV0R4aEJDWmJF?oc=5",
+          "source": "CBC뉴스",
+          "publishedAt": "Sun, 27 Dec 2026 03:50:00 GMT",
+          "query": "전력기기 관련주"
+        },
+        {
           "title": "전력 관련 대장주·수혜주… 지금 주목해야 할 이유 - 중기이코노미",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mZnZJUlhuRVV6bkJybE1kcEVKczAzMS05SDhtUTZFdXdsemhsalNVaEtjaGVrYV85SS01d0RjazVJaG1jUkZmUWcyb1QyOVJqQkxEU3pVaVZ3NTJEaHZWaUl1RjFEWkFfSnc?oc=5",
           "source": "중기이코노미",
           "publishedAt": "Tue, 16 Jun 2026 07:00:00 GMT",
-          "query": "전력기기 관련주"
-        },
-        {
-          "title": "전력기기부터 원격검침까지…스마트그리드 관련주 움직였다 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oZTN6cVJhSC1kc2VtMU9NR1BpNDVMX1JuUmRKRWowcXJoQTFSTFc3U0lrRU9iLVg4VW1uQ3d6RXJKVGttdWlkeFRSVzBVMlNMNndaelJOVE81YlhuRFF5S0pWMFprdGNBSXE1UERrSWs1ZUnSAXdBVV95cUxOZHlzck91YzBZcVU5bmtJMG9wTXU4SERtTC12NTRJdWxncXZmY3VLcElya3A4eFJRLWx1dzk5M2J5QnpFcDBnNkgyTHhQLTRHNjVNaUd3aDRvNVJJSUtVVUFnNUxNV01oRlExa0Z1NWNTTWtqWGt1Zw?oc=5",
-          "source": "핀포인트뉴스",
-          "publishedAt": "Thu, 17 Dec 2026 07:08:35 GMT",
-          "query": "전력기기 관련주"
-        },
-        {
-          "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
-          "source": "CBC뉴스",
-          "publishedAt": "Sat, 19 Dec 2026 00:36:04 GMT",
           "query": "전력기기 관련주"
         },
         {
@@ -438,6 +431,13 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80MTNHTHM5bDNWYmV0ZjJGUmlqcFZtbUVqbDdBaGl5SXdaSWFNV0oxMUxZNlM0RjF0Q01vWnNGcGI3b2RyUnJIXzlndmR3VTdmY0xPUHZiOG9DQQ?oc=5",
           "source": "한국경제",
           "publishedAt": "Wed, 21 Oct 2026 07:00:00 GMT",
+          "query": "전력기기 관련주"
+        },
+        {
+          "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
+          "source": "브런치",
+          "publishedAt": "Tue, 28 Jul 2026 07:00:00 GMT",
           "query": "전력기기 관련주"
         }
       ]
