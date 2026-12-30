@@ -1,10 +1,17 @@
 {
-  "fetchedAt": "2026-12-30T06:09:12.535Z",
+  "fetchedAt": "2026-12-30T16:57:40.839Z",
   "source": "Google News RSS",
   "themes": {
     "hbm-stocks": {
       "title": "HBM 관련주 체크",
       "items": [
+        {
+          "title": "[이 시각 시황] 삼성·SK하닉, 역대급 실적…HBM 관련주 상승세 - SBS Biz",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vbzRkbE1TeFBOTzFFaDRHQ0dTVWRfYW5BUGFuVFFnblV1TU1iSWlSM0Z6Q3oxTlpEWFE5SmpOWHd1SF9Vd1FxUGNxV0Y1dmt3MnNoUVNDbnlzTzdJMGJzM01QaVBLd1XSAVhBVV95cUxPcEFmOGxyWGpJY1JEUFotb2xNb1BUV00ybm1qUEtoMjYwd2ZDTmdmSVpSOXFqR0pFUjBVWTl1TTByWDhsZUdWSEJfTWlYZkJtUlhKeFpJUGth?oc=5",
+          "source": "SBS Biz",
+          "publishedAt": "Tue, 29 Dec 2026 23:19:58 GMT",
+          "query": "HBM 관련주"
+        },
         {
           "title": "유니테스트·예스티 2%대 상승…HBM 관련주 엇갈려, 한미반도체는 1%대 하락 - CBC뉴스",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4b1hSNmd2bzAzbnNjb2Q4bWRyV3FDX2dMbU9sSmtfYTdiREhuNk5lN1FSVGVXVzFHSDdaY3ptQ3hmbGs3emlJYjhkdHZQWnUzTkNSd3AyaklMalVFVHBZNlVJY25GNHBC?oc=5",
@@ -27,13 +34,6 @@
           "query": "HBM 관련주"
         },
         {
-          "title": "HBM 관련주 강세… SK하이닉스·한미반도체 등 AI 메모리 공급망 확대 박차 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rVEliX29EMlYzdHV5VXZ5S2F5Z0lLdWxQMkFmSmdXM0JJeV9INTY4SVg1dGNrMURpcGh5RTI4UUkzd2ZtSm5QVXZfamxmNUZJMzZDLUtqR2c5aGZ4U2JnaGd1T2pMVU1iTndfUngtWGUzemM?oc=5",
-          "source": "핀포인트뉴스",
-          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "query": "HBM 관련주"
-        },
-        {
           "title": "[EBN 데이터센터] HBM 테마주 줄하락...증설 기대는 유효하지만 차익실현 압력 우세 - www.ebn.co.kr",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RMFBSYjMyREVSYnpGaUFNMm9WU0RIVVMzNWVEa0dDcGNWVUNPdTJpc1VSaHlHbmhJbTlOQUxaajdvbG8xRXJWNXRBTkU5Rkhfb2U4Szl5OW9Lb2FuTEVoazZVT29nZDJx?oc=5",
           "source": "www.ebn.co.kr",
@@ -47,16 +47,9 @@
       "items": [
         {
           "title": "방산주, 지정학적 리스크 고조에 강세…정책 기대감도↑ - 내외뉴스통신",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FSy1kLUd6UUVqQ1lLUmJiZnhxY3hUVUNwaXlDTWJadzRZVWlKWFZxeklGWWNyWUQ2NEw4Q2hJSlB5dmF3TW43cDZRZTBRX2xEWE43QV9wNU9VUmdYaUQ1QlY2ZTFIcjJQSGZRYnhn0gFwQVVfeXFMT3RKLV93MFdCVTBGLTNhZURraFI5d216N3cwOVRpc2lIZngzcEdDTE1TWm45YjVKQk5OVnFxRXlzOWwzcUw2X1JQMUVvWmFlT1BQNVJvSjFrSkFqWm9MUlhkR3Z3WjZOMzBpOWxMWktNUQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90Si1fdzBXQlUwRi0zYWVEa2hSOXdtejd3MDlUaXNpSGZ4M3BHQ0xNU1puOWI1SkJOTlZxcUV5czlsM3FMNl9SUDFFb1phZU9QUDVSb0oxa0pBalpvTFJYZEd2d1o2TjMwaTlsTFpLTVHSAXBBVV95cUxPdEotX3cwV0JVMEYtM2FlRGtoUjl3bXo3dzA5VGlzaUhmeDNwR0NMTVNabjliNUpCTk5WcXFFeXM5bDNxTDZfUlAxRW9aYWVPUFA1Um9KMWtKQWpab0xSWGRHdndaNk4zMGk5bExaS01R?oc=5",
           "source": "내외뉴스통신",
-          "publishedAt": "Wed, 30 Dec 2026 01:09:54 GMT",
-          "query": "방산 관련주"
-        },
-        {
-          "title": "글로벌 무기 체계 수출 모멘텀 부각… 방위산업·해양 함정 관련주 '왕성한 식욕' - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxRjM5U196S29xTmVVcjNWRElKcXl0T1BOa3RfYUsxaEhVNEk0SHpZeTZXQmk5VzlLYWtZdnFFT2cwMTRaUHVFUGNGOVk5TG5QWGlfc0s2VW16NjdIUEVPUkZNQjhRYzFFTmdjYXc1T2diZlXSAXdBVV95cUxOMlU3UjBGNnBTUzZxUUVzS1N2THZ6ekpOVEozaHhQSEFfUmJNcURwaEZYUk1PQVBwa2IwZjJZNllaMlZTYmxRcHFtMGNobk9rcFpyX0RKUTBwdl80bnVQZ2pYQ3VhaEpKa0lMYTFlcVV1aU1ZU1ZSdw?oc=5",
-          "source": "핀포인트뉴스",
-          "publishedAt": "Mon, 02 Nov 2026 08:00:00 GMT",
+          "publishedAt": "Wed, 30 Dec 2026 01:33:00 GMT",
           "query": "방산 관련주"
         },
         {
@@ -75,9 +68,16 @@
         },
         {
           "title": "“김정은 사망했다” 소문 하나에 ‘상한가’…증거도 없는데 개미들 몰려든 ‘이 종목’ - 서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yVFotN0Z4eTdvOERKN0lZZXZxWHdweXAxdWg0RTkwa09odGg5YU5wWDd6d1pVRFZybmRmMlhiZTN5NHBGa1ViR2NPd096M0xfbVHSAVNBVV95cUxNdTFSVmVrYVJJR1hPaTBFQldad1prYzhNa041ZGROUmVOaUlnV052QTIxejkzem41YjYzYzBkbVFaZXlVMEVQUzZpVWdLQ0NvdFJ6bw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yVFotN0Z4eTdvOERKN0lZZXZxWHdweXAxdWg0RTkwa09odGg5YU5wWDd6d1pVRFZybmRmMlhiZTN5NHBGa1ViR2NPd096M0xfbVE?oc=5",
           "source": "서울경제",
           "publishedAt": "Fri, 23 Oct 2026 07:00:00 GMT",
+          "query": "방산 관련주"
+        },
+        {
+          "title": "민주당은 의료보험 vs 공화당은 방산...미 중간선거, 투자 시나리오 3가지 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05Z2tXYWotM04xYW9jRmViTVRtdUtpblJFMUphRzc2XzY4c3hkeU9vTmF6akI0MGZ4aEtmcDkzdzNSNE54SUlMWHV6bzVyVWFBVVYwWWlmMU1iUF9qZ3NqY3c4djY2SWsz0gFuQVVfeXFMT0VyMDZEOEFsU3VzaG1ENmlJcTNzLXBQend5ZVR5VlhVMHdVbWplXy1tRmtENThaa3BHRGFGVlhwRUVPY2dPWnB2QzJqVnNBRC1FektGZlFnRkh5UVFIVXdGWE9xakVDVi1hVkxUcWc?oc=5",
+          "source": "머니투데이",
+          "publishedAt": "Tue, 08 Sep 2026 07:00:00 GMT",
           "query": "방산 관련주"
         }
       ]
@@ -93,17 +93,17 @@
           "query": "조선 관련주"
         },
         {
-          "title": "마스가에 핵잠·원전까지…한미정상회담 수혜주 '들썩' - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kMDRkRFVud1dwa1F2aHZ5dy02bkpfRDU3bGFMcy1zYjNIUDN1XzBCY0p4aUpYSGNHbV9OTUFMU0wzemoxeXhPRlhwYS14RzNDNWRZd1BEYm9Bdjg4QWJBbtIBeEFVX3lxTE5sSkloSGlrV1RGUFhHeUxfNG5Vb2l6TzBPVE50dFpoaXUtRUVUOGFKYm1zVzBKYTRqZmhEV2VtaWQwYjRqVkVXRDY1WXNHblFYSDBQSG14cFlTa2poSm1DVXIyQS10WWhtU3J2ZDcwNHhUVWIyM21YUQ?oc=5",
-          "source": "뉴시스",
-          "publishedAt": "Mon, 21 Dec 2026 00:27:00 GMT",
-          "query": "조선 관련주"
-        },
-        {
           "title": "[N2 증시 풍향계] 자동차 관련주 연일 ‘불기둥’…엔키화이트햇 200%대 급등, 한국피아이엠·한화갤러리아·성광벤드 강세 - 뉴스투데이",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WWVJKZ2NRQXAzZmd4cWFhVXZkRU9OSk0waGJnc1FTMnA1UUhKbVpEejJuLXdTUlpYYzAzRkJJT0hRX0twMDhOT255Z1hwNFBzU0w4TW1qS3lFeDA?oc=5",
           "source": "뉴스투데이",
           "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "query": "조선 관련주"
+        },
+        {
+          "title": "마스가에 핵잠·원전까지…한미정상회담 수혜주 '들썩' - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kMDRkRFVud1dwa1F2aHZ5dy02bkpfRDU3bGFMcy1zYjNIUDN1XzBCY0p4aUpYSGNHbV9OTUFMU0wzemoxeXhPRlhwYS14RzNDNWRZd1BEYm9Bdjg4QWJBbtIBeEFVX3lxTE5sSkloSGlrV1RGUFhHeUxfNG5Vb2l6TzBPVE50dFpoaXUtRUVUOGFKYm1zVzBKYTRqZmhEV2VtaWQwYjRqVkVXRDY1WXNHblFYSDBQSG14cFlTa2poSm1DVXIyQS10WWhtU3J2ZDcwNHhUVWIyM21YUQ?oc=5",
+          "source": "뉴시스",
+          "publishedAt": "Mon, 21 Dec 2026 00:27:00 GMT",
           "query": "조선 관련주"
         },
         {
@@ -166,6 +166,13 @@
       "title": "로봇 관련주 체크",
       "items": [
         {
+          "title": "CES 앞두고 달아오른 로봇주…'랠리' 1월에도 이어질까 - 서플 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pbktvdTZmRlJjb2RxZm5RM0tVOEdwMk5HdldOSTdkTHhMOUw2eU5ScWV0bWd5Y1pycEpwR3NFNFA2TzRUUklPMTd0ak9WMV9Dd2UxcGtSazVweVlB?oc=5",
+          "source": "서플 뉴스",
+          "publishedAt": "Wed, 30 Dec 2026 06:00:08 GMT",
+          "query": "로봇 관련주"
+        },
+        {
           "title": "CES 앞두고 달아오른 로봇주…'랠리' 1월에도 이어질까 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zSUpTWVJWTml0cTB5MVpXajd4TzZhbXNUTjNuS09sWXVNejJ2RlVILVBfaEpRQ3hYQW1Kc1pmT0NwTGVVaXR6bS02dEViWWwzY2NiTU1jOV8tMlpPdVdvVTg4eHpPYzlV0gFuQVVfeXFMTjhnbkwzbWktZ2dvLUF3b2FfTWVtb1pzVmo4YllyZ0NaQXF6YVVyc3Q3aFhKYVFTU1NnT1N6dzlrRFVkRkw2emQtY0psOWhLbURQUmphX0RGdnRKbFJTU2ItLVUzbmpOUjFfT3lKOHc?oc=5",
           "source": "머니투데이",
@@ -191,13 +198,6 @@
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SRml5a3BCcDJnUG1FYW5uTV9aQXplcXJzSWx4TThQSERYenY1MXZUR0lsYU9EckVDSHZUQWhwWmJoVmN2d0tfTEJUUGRqdUhqblE?oc=5",
           "source": "매일경제",
           "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "query": "로봇 관련주"
-        },
-        {
-          "title": "삼성 '24시간 일하는 로봇' 개발…관련주 급등 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pRVo4N242c1g4QlAxUkN2M3kxS3JNSENyMzFvWG8xcmctSEE5SHluc3BBempDYUVVRnFIY21PdTM0eWtrQVktTXhSdFVIeHhveU9RckhXTUFjQQ?oc=5",
-          "source": "한국경제",
-          "publishedAt": "Tue, 20 Oct 2026 07:00:00 GMT",
           "query": "로봇 관련주"
         }
       ]
@@ -246,17 +246,17 @@
       "title": "금융주 체크",
       "items": [
         {
+          "title": "[베트남 증시] 장중 변동성 딛고 대형주·금융주 중심 반등 성공…외인은 사흘째 순매수 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lOFZMbjJUN1dCOXhqaW50R2dleVJyYmJFd2RRb0NneGNRa3ZieF8ydkEtOGNTb2wxMVYxZ2ZVd0FzeExWYWhWc1ViR05FNTloTlRPN3p0WjJNaHFD?oc=5",
+          "source": "뉴스핌",
+          "publishedAt": "Wed, 30 Dec 2026 11:01:00 GMT",
+          "query": "금융주"
+        },
+        {
           "title": "대신증권 \"1월 금융주, 은행 가장 선호…하나금융지주 최선호\" - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xa3VQZW52cjNLdlRIWHpmMEZBMDExM0JJTkVtSkV3ekpUYUM1VjdoU1FSRzV0RE1lT25HcjVrMTlULWx3dlFhZ01mVDQtdEJ4UXhKTGFGQnZKQVXSAWBBVV95cUxOVUNzM0tYWlNGcmxfZjE3a2JsTmNnNm9qTkVDSzBlYjVYYWIzcWg3Xy1nVXROdGRHMV9WNUFNSVZ4VU1BQk5VNXllWXVqUFhwLVpMU2tLdDI1T3ZiMVVkMm4?oc=5",
           "source": "연합뉴스",
           "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
-          "query": "금융주"
-        },
-        {
-          "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CbV9KeUx1NWs4dWZZMGhUR3RQUnlYcmkyajk3RW5HcDl6U3pWZ1lITFlRdnpmR0docE1IQ1Rqek9TYXBwS0N0NndTUWllaGktYjk3QTgxeEYwdw?oc=5",
-          "source": "한국경제",
-          "publishedAt": "Fri, 25 Dec 2026 07:58:10 GMT",
           "query": "금융주"
         },
         {
@@ -267,10 +267,10 @@
           "query": "금융주"
         },
         {
-          "title": "[인도증시] 美 대중 반도체 규제발 亞 증시 약세 속 나 홀로 반등...금융주 강세 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSaVJ0Umt4bTlkQ2hGNWFDTUpOWU1xSVZRNjF6dVVXSkpqN1Z3MExxWWR1UDBqY2dkc0lWd2xWX2NFWjFkdzhrMEN2LTM1TXdJUUtIWkZ3eVNuSzZZ?oc=5",
-          "source": "뉴스핌",
-          "publishedAt": "Mon, 28 Dec 2026 10:53:00 GMT",
+          "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CbV9KeUx1NWs4dWZZMGhUR3RQUnlYcmkyajk3RW5HcDl6U3pWZ1lITFlRdnpmR0docE1IQ1Rqek9TYXBwS0N0NndTUWllaGktYjk3QTgxeEYwdw?oc=5",
+          "source": "한국경제",
+          "publishedAt": "Fri, 25 Dec 2026 07:58:10 GMT",
           "query": "금융주"
         },
         {
@@ -300,17 +300,17 @@
           "query": "화장품 관련주"
         },
         {
-          "title": "화장품주, 중국 큰손 유입 기대감에 강세…뷰티스킨, 21%대 급등 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SbnRqOE1TWXh4NHl5YzVfcG5qSFR1S3Z5a0pFcVBudFFLczVWa2MwdnQ0dWhDRjdoQV95WFl2bGhYTVhFMzl5cmVHdkdaR0c0Y3c?oc=5",
-          "source": "매일경제 마켓",
-          "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "query": "화장품 관련주"
-        },
-        {
           "title": "화장품 관련주 '구다이글로벌', 코스피 상장 출사표 - 뉴스웰",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTHlQamYwYXd1YWs2eGxTUW9TWl8tTEhiYzVXUThKcUNlQmFDQU9jWlVoaTdDamF4ZTZaOWpGYVVyTVVRY0hiQkZweGhwZUFjeEV0aEFNdnFLTnNfZDV6X0F2a20wd0FEaVdSMA?oc=5",
           "source": "뉴스웰",
           "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+          "query": "화장품 관련주"
+        },
+        {
+          "title": "화장품주, 중국 큰손 유입 기대감에 강세…뷰티스킨, 21%대 급등 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SbnRqOE1TWXh4NHl5YzVfcG5qSFR1S3Z5a0pFcVBudFFLczVWa2MwdnQ0dWhDRjdoQV95WFl2bGhYTVhFMzl5cmVHdkdaR0c0Y3c?oc=5",
+          "source": "매일경제 마켓",
+          "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
           "query": "화장품 관련주"
         },
         {
@@ -394,10 +394,10 @@
           "query": "2차전지 관련주"
         },
         {
-          "title": "쿠바 공습에 2차전지 급등…유가 하락에 항공株↑·정유주株 혼조 - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XZWNlRl9ZVFFwV242cEtfaGJudXlEaEQ1dWJ5TTlPY2d6NXNxQTZIbS1RN19DQ21fcEdabHpCcF80Nk1RSXlzQ3dqZThwY3ltWVppMTl5bTljb0dBUk8yctIBeEFVX3lxTE9TemplSkNVNDBuVkgwOE12Yml3V2t5M0RwYjNfVHYycHdrN3cxRFdnN1hEYWZiWEtacHhNeTZOUXJKdnZDTGFpclNWbjlpVVhaNmFqTGxtckUzcVc5QThXaFFNVElYVWZJN1ZlNTdwWW5va2VFTUstUA?oc=5",
-          "source": "뉴시스",
-          "publishedAt": "Tue, 29 Dec 2026 00:49:50 GMT",
+          "title": "마지막 거래일⋯코스피·코스닥 희비 - 일요시사",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xdm9GTW1ja0cxa0lWcy1CN2VKMWlIVjBFNjdiYlNEeXFLUUxuRE9EelFGdC15Rm95cDBHYUxGODF3b0phVGUydXhGZUxWaTRVVVc4U1E3VHZENGtwZ2tNM2w0dHA?oc=5",
+          "source": "일요시사",
+          "publishedAt": "Wed, 30 Dec 2026 07:50:57 GMT",
           "query": "2차전지 관련주"
         }
       ]
