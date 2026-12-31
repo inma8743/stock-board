@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T06:08:03.855Z",
+  "fetchedAt": "2026-12-31T17:07:46.715Z",
   "source": "Google News RSS",
   "themes": {
     "hbm-stocks": {
@@ -68,7 +68,7 @@
         },
         {
           "title": "“김정은 사망했다” 소문 하나에 ‘상한가’…증거도 없는데 개미들 몰려든 ‘이 종목’ - 서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yVFotN0Z4eTdvOERKN0lZZXZxWHdweXAxdWg0RTkwa09odGg5YU5wWDd6d1pVRFZybmRmMlhiZTN5NHBGa1ViR2NPd096M0xfbVE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yVFotN0Z4eTdvOERKN0lZZXZxWHdweXAxdWg0RTkwa09odGg5YU5wWDd6d1pVRFZybmRmMlhiZTN5NHBGa1ViR2NPd096M0xfbVHSAVNBVV95cUxNdTFSVmVrYVJJR1hPaTBFQldad1prYzhNa041ZGROUmVOaUlnV052QTIxejkzem41YjYzYzBkbVFaZXlVMEVQUzZpVWdLQ0NvdFJ6bw?oc=5",
           "source": "서울경제",
           "publishedAt": "Fri, 23 Oct 2026 07:00:00 GMT",
           "query": "방산 관련주"
@@ -180,13 +180,6 @@
           "query": "로봇 관련주"
         },
         {
-          "title": "[특징주] KH바텍, CES 2027 휴머노이드 기대감 속 로봇주 강세에 16%대 급등 - 와이드경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vQWg3MkVZTkZOMTdaODlqTkU3V3p0RWNhZl9fTVhxOElUTkhvMUNpRm1qcUVvWHZEZlA5cXV1REVtUHpfWXMzdzNVU3kwR2YxY0FuR2lJLUFpTHlreHptdWk2RXMxWk53WWVCcw?oc=5",
-          "source": "와이드경제",
-          "publishedAt": "Mon, 28 Dec 2026 05:13:40 GMT",
-          "query": "로봇 관련주"
-        },
-        {
           "title": "삼성전자 로봇에 힘주자 관련주 줄줄이 급등…제닉스로보틱스 상한가 - 매일경제",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SRml5a3BCcDJnUG1FYW5uTV9aQXplcXJzSWx4TThQSERYenY1MXZUR0lsYU9EckVDSHZUQWhwWmJoVmN2d0tfTEJUUGRqdUhqblE?oc=5",
           "source": "매일경제",
@@ -198,6 +191,13 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pRVo4N242c1g4QlAxUkN2M3kxS3JNSENyMzFvWG8xcmctSEE5SHluc3BBempDYUVVRnFIY21PdTM0eWtrQVktTXhSdFVIeHhveU9RckhXTUFjQQ?oc=5",
           "source": "한국경제",
           "publishedAt": "Tue, 20 Oct 2026 07:00:00 GMT",
+          "query": "로봇 관련주"
+        },
+        {
+          "title": "하나증권 \"CES 앞두고 로봇주 강세⋯휴머노이드 ETF 주목\" - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CdFJLTEZJU2poZmhWeUxTbnBvZnEzYU1JMGFnbHR2cDEyRm5NYUZjS1FsX1NESEY5RDZBRFFwcXpHYnhLajk0dDRhQTctRGFlVFRsXw?oc=5",
+          "source": "이투데이",
+          "publishedAt": "Tue, 29 Dec 2026 23:45:00 GMT",
           "query": "로봇 관련주"
         }
       ]
@@ -274,10 +274,10 @@
           "query": "금융주"
         },
         {
-          "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CbV9KeUx1NWs4dWZZMGhUR3RQUnlYcmkyajk3RW5HcDl6U3pWZ1lITFlRdnpmR0docE1IQ1Rqek9TYXBwS0N0NndTUWllaGktYjk3QTgxeEYwdw?oc=5",
-          "source": "한국경제",
-          "publishedAt": "Fri, 25 Dec 2026 07:58:10 GMT",
+          "title": "“코스피 흔들려도 ‘이 종목’은 날개 다네”…고배당 금융주 다시 주목 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsS052OUlUT0hJeDZHd3NMeHc5dDdyXzBkLXc3TWtPWFpsUHlYWDUzaTFvVy1zWUFucmdnQjFTYWlIN0FJSVZkWkg2TUpyY0RXWGc?oc=5",
+          "source": "매일경제 마켓",
+          "publishedAt": "Tue, 29 Sep 2026 07:00:00 GMT",
           "query": "금융주"
         }
       ]
@@ -322,46 +322,6 @@
         }
       ]
     },
-    "bio-stocks": {
-      "title": "바이오 관련주 체크",
-      "items": [
-        {
-          "title": "국내 증시, 희토류-바이오 관련주 주도주로 부상하나 'SK하이닉스 2%대 상승' - 베이비타임즈",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrX1I5aXBUN2NwQjZ1M01OM3ZBa0tZeVpZNzNXOERwbGk3UnRmU0NEbC01cHpUT3JsUk0tR0FwcHlqSzh2T2RCd1pBX2xEdDNHUTRzdFY4YzFtLXNLeFBNaGFpdkdBeGo2eUZWRUhB?oc=5",
-          "source": "베이비타임즈",
-          "publishedAt": "Tue, 29 Dec 2026 00:00:00 GMT",
-          "query": "바이오 관련주"
-        },
-        {
-          "title": "제약·바이오주, JP모건 헬스케어 콘퍼런스 앞두고 강세…뷰노, 상한가 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3OVFpRzVJeERWSV9RN19CMTFMZnhRMHZrWi1QMWpzUVVWWWtTZDZ1VzV0VVRDQjN1ZHB2YXVXNjREd3pzdjJrTERVcC1tWUJ0WkE?oc=5",
-          "source": "매일경제 마켓",
-          "publishedAt": "Wed, 30 Dec 2026 00:55:18 GMT",
-          "query": "바이오 관련주"
-        },
-        {
-          "title": "의료AI 관련주 장초반 전반적 강세…엔젠바이오·루닛·쓰리빌리언 두 자릿수 상승률 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tNWNCaGVpMGozLWtGNXJLV2ROSVlmUlBjMkRrOTQwMlgzNWhpdVdjaURMLUVlLXJ1N1RfQ0ZtZ1lxLURXZnAwZ3JxMjdtbk05OXBvX01TWEF3bHJOclpObXY4N3RTZ3VX?oc=5",
-          "source": "CBC뉴스",
-          "publishedAt": "Mon, 28 Dec 2026 00:33:41 GMT",
-          "query": "바이오 관련주"
-        },
-        {
-          "title": "아리바이오 먹는 치매약 ‘3상 성공’에도 관련주 하한가 - 더메디컬",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iVFlaSXh5dEpFVEszUVA5NGVXNkZzYWhHU1ZwSkk0S09XLVlKLWpSeWhHcFJHelhqXzQtX2t6aGF4aHMzcWw3YVBRUjF0dVVqUmloTFpvVG05bUoxRE9QTVRvZGo5VDBQbkHSAW5BVV95cUxNcEI2NGdkdFRBSnI4YUVINExhQURqaS1hVkNIamZqLV9wcEkxT05ManpZUnRCME9hZ1ZBZmFuUG5oMldINzNjOGNrMEkxN1JhQzRFck9GTld2UDNvUU1USGpCczZ2Qkdpa3QyRWRDdw?oc=5",
-          "source": "더메디컬",
-          "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
-          "query": "바이오 관련주"
-        },
-        {
-          "title": "[숏폼] 아리바이오, 3상 성과 이어 코스피 직상장 추진…관련주 강세 - 히트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kMXJIMUtuV3dZUXphRG5wZzd1b2RzNldNNW5OajBLRWlMX3dzdUpqUVpVajg0MEt4dG5VVV9FS0hQeFZtOTRCVVRvLTNIcFY0OFZnVzNIM1RBNzZFSmVyRzh1WWlrMzF6c2cw?oc=5",
-          "source": "히트뉴스",
-          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "query": "바이오 관련주"
-        }
-      ]
-    },
     "battery-stocks": {
       "title": "2차전지 관련주 체크",
       "items": [
@@ -399,6 +359,46 @@
           "source": "한국경제",
           "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
           "query": "2차전지 관련주"
+        }
+      ]
+    },
+    "bio-stocks": {
+      "title": "바이오 관련주 체크",
+      "items": [
+        {
+          "title": "국내 증시, 희토류-바이오 관련주 주도주로 부상하나 'SK하이닉스 2%대 상승' - 베이비타임즈",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrX1I5aXBUN2NwQjZ1M01OM3ZBa0tZeVpZNzNXOERwbGk3UnRmU0NEbC01cHpUT3JsUk0tR0FwcHlqSzh2T2RCd1pBX2xEdDNHUTRzdFY4YzFtLXNLeFBNaGFpdkdBeGo2eUZWRUhB?oc=5",
+          "source": "베이비타임즈",
+          "publishedAt": "Tue, 29 Dec 2026 00:00:00 GMT",
+          "query": "바이오 관련주"
+        },
+        {
+          "title": "제약·바이오주, JP모건 헬스케어 콘퍼런스 앞두고 강세…뷰노, 상한가 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3OVFpRzVJeERWSV9RN19CMTFMZnhRMHZrWi1QMWpzUVVWWWtTZDZ1VzV0VVRDQjN1ZHB2YXVXNjREd3pzdjJrTERVcC1tWUJ0WkE?oc=5",
+          "source": "매일경제 마켓",
+          "publishedAt": "Wed, 30 Dec 2026 00:55:18 GMT",
+          "query": "바이오 관련주"
+        },
+        {
+          "title": "의료AI 관련주 장초반 전반적 강세…엔젠바이오·루닛·쓰리빌리언 두 자릿수 상승률 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tNWNCaGVpMGozLWtGNXJLV2ROSVlmUlBjMkRrOTQwMlgzNWhpdVdjaURMLUVlLXJ1N1RfQ0ZtZ1lxLURXZnAwZ3JxMjdtbk05OXBvX01TWEF3bHJOclpObXY4N3RTZ3VX?oc=5",
+          "source": "CBC뉴스",
+          "publishedAt": "Mon, 28 Dec 2026 00:33:41 GMT",
+          "query": "바이오 관련주"
+        },
+        {
+          "title": "아리바이오 먹는 치매약 ‘3상 성공’에도 관련주 하한가 - 더메디컬",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iVFlaSXh5dEpFVEszUVA5NGVXNkZzYWhHU1ZwSkk0S09XLVlKLWpSeWhHcFJHelhqXzQtX2t6aGF4aHMzcWw3YVBRUjF0dVVqUmloTFpvVG05bUoxRE9QTVRvZGo5VDBQbkHSAW5BVV95cUxNcEI2NGdkdFRBSnI4YUVINExhQURqaS1hVkNIamZqLV9wcEkxT05ManpZUnRCME9hZ1ZBZmFuUG5oMldINzNjOGNrMEkxN1JhQzRFck9GTld2UDNvUU1USGpCczZ2Qkdpa3QyRWRDdw?oc=5",
+          "source": "더메디컬",
+          "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "query": "바이오 관련주"
+        },
+        {
+          "title": "[숏폼] 아리바이오, 3상 성과 이어 코스피 직상장 추진…관련주 강세 - 히트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kMXJIMUtuV3dZUXphRG5wZzd1b2RzNldNNW5OajBLRWlMX3dzdUpqUVpVajg0MEt4dG5VVV9FS0hQeFZtOTRCVVRvLTNIcFY0OFZnVzNIM1RBNzZFSmVyRzh1WWlrMzF6c2cw?oc=5",
+          "source": "히트뉴스",
+          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "query": "바이오 관련주"
         }
       ]
     },
