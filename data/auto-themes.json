@@ -1,5 +1,5 @@
 {
-  "discoveredAt": "2027-01-01T17:19:02.615Z",
+  "discoveredAt": "2027-01-02T05:58:53.536Z",
   "source": "Google News RSS + allowlisted theme rules",
   "minimumScore": 2,
   "maxPromotedThemes": 6,
@@ -58,7 +58,7 @@
         "hbm-stocks.html",
         "robot-stocks.html"
       ],
-      "score": 32,
+      "score": 31,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -78,8 +78,8 @@
           ]
         },
         {
-          "title": "[이 시각 시황] AI 전력 수요 기대에 전력설비주 강세 - SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tN1BaRnV0Uy01SGdRLVZVQWNrZ2Uta3dJTDZ2MWFfenlWMGRwTkxnbERLYjRFZGpUTDZnM0tsMWxaT004ZS1lTlhMcTc1YVRBamx6eWQwNERTamdRZ3RweHRZMERSSVFwOEF2UtIBWEFVX3lxTE9VRW5udFIzQ19VVFJMRXN4TlFIU29ERTMtY3VuS1lrYm5FMmpEZ0M1RjBXcVVLX3NOR0oxUTZSSUViaFhsaVdQSWIzeXNRN1RHbHI5Mlp1cDk?oc=5",
+          "title": "[오늘의 증시]엔비디아 4%대 급락에 美 AI주 '와르르'…코스피 하락 출발 전망 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVOUpqTkVjNkJZYk5SR0Q0dmd2NjUwcVFheGFoaWo0eVNqOEJCaUk2ZDhnU2g5U3FCRjYzOWp4dDM3enk4YXhUQzhhN2pTOVBTekl5R0J5TTJDN1ByNi04QtIBeEFVX3lxTE9EMThSekdvN1pCM3BWN2lhWUhvcEp1VnlFZmxCeS1jb25UbXpmM09jRnhSemFhd1RCZzlNeElHRkZsaDdQN1o4eEJJaHBtS1FZRHM4dUJ0QzEyMWN1Zm0yYzZUNG9BeTdTUDdVUGVvTThsU3lpSnpVaA?oc=5",
           "query": "오늘 국내증시 관련주",
           "matchedSignals": [
             "AI"
@@ -203,6 +203,106 @@
       ]
     },
     {
+      "slug": "finance-stocks",
+      "title": "금융주 체크",
+      "pageTitle": "금융주 뉴스 체크 | 은행·보험·증권 테마 체크",
+      "description": "KB금융, 신한지주, 하나금융지주 등 금융주의 배당, 금리, 주주환원 테마 체크포인트를 모아보는 정보 페이지입니다.",
+      "keywords": "금융주, 은행주, 보험주, 증권주, KB금융, 신한지주, 하나금융지주, 배당주",
+      "intro": "금융주는 금리, 배당, 자사주, 주주환원 정책에 민감합니다. 단기 테마보다 이익 체력과 자본 정책을 같이 확인하세요.",
+      "searchQueries": [
+        "금융주",
+        "은행주 배당",
+        "주주환원 관련주"
+      ],
+      "stocks": [
+        {
+          "name": "KB금융",
+          "code": "105560",
+          "tags": [
+            "은행",
+            "배당",
+            "지주"
+          ],
+          "summary": "대표 금융지주 종목입니다. 순이자마진, 대손비용, 주주환원 정책을 확인하세요."
+        },
+        {
+          "name": "신한지주",
+          "code": "055550",
+          "tags": [
+            "은행",
+            "지주",
+            "배당"
+          ],
+          "summary": "금융지주와 배당 테마에서 자주 검색됩니다. 이익 안정성과 자본 정책을 같이 보세요."
+        },
+        {
+          "name": "하나금융지주",
+          "code": "086790",
+          "tags": [
+            "은행",
+            "환율",
+            "배당"
+          ],
+          "summary": "은행주와 배당 이슈에 민감합니다. 환율, 대손, 자사주 정책을 확인하세요."
+        }
+      ],
+      "checklist": [
+        "금리 방향과 순이자마진 전망은 어떤가?",
+        "대손비용과 부동산 PF 리스크는 관리되는가?",
+        "배당·자사주 정책이 지속 가능한가?",
+        "경기 둔화 시 이익 방어력이 있는가?"
+      ],
+      "related": [
+        "kospi-kosdaq.html"
+      ],
+      "score": 26,
+      "autoDiscovered": true,
+      "evidence": [
+        {
+          "title": "[베트남 증시] 장중 변동성 딛고 대형주·금융주 중심 반등 성공…외인은 사흘째 순매수 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lOFZMbjJUN1dCOXhqaW50R2dleVJyYmJFd2RRb0NneGNRa3ZieF8ydkEtOGNTb2wxMVYxZ2ZVd0FzeExWYWhWc1ViR05FNTloTlRPN3p0WjJNaHFD?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주"
+          ]
+        },
+        {
+          "title": "대신증권 \"1월 금융주, 은행 가장 선호…하나금융지주 최선호\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xa3VQZW52cjNLdlRIWHpmMEZBMDExM0JJTkVtSkV3ekpUYUM1VjdoU1FSRzV0RE1lT25HcjVrMTlULWx3dlFhZ01mVDQtdEJ4UXhKTGFGQnZKQVXSAWBBVV95cUxOVUNzM0tYWlNGcmxfZjE3a2JsTmNnNm9qTkVDSzBlYjVYYWIzcWg3Xy1nVXROdGRHMV9WNUFNSVZ4VU1BQk5VNXllWXVqUFhwLVpMU2tLdDI1T3ZiMVVkMm4?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주"
+          ]
+        },
+        {
+          "title": "금융주 덮친 해킹 악재…신한·우리금융 2주 새 11% 넘게 하락 - 인더스트리뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzZW5Vcmk3NlpGYzdUUE5MV1ZfRW50dU1VeGFPZDRyQ2w4OXNCVzZmNUNfTmcyNXZjRHNXSW0zcWgzWFdKWjFacDRNSkY5SENIRjdiR2lBX0RMcFBxMlRXTlYwZE1YMUN5b240TnFtZDJwdw?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주"
+          ]
+        },
+        {
+          "title": "반도체가 흔들릴 때, 금융주와 고배당주가 보이는 이유 - 네이버페이 머니스토리",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBweGhSMTJCMEE5OER1WUVNWkZNNzJJMG5tWkRKQWxWZXkxT2dhQTJoLUtWMUtYcXVoWVFvalpjMnpYRWoyOVNLeFN5TUNTX0FpeXhXWFpXS1U?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주",
+            "배당"
+          ]
+        },
+        {
+          "title": "“코스피 흔들려도 ‘이 종목’은 날개 다네”…고배당 금융주 다시 주목 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsS052OUlUT0hJeDZHd3NMeHc5dDdyXzBkLXc3TWtPWFpsUHlYWDUzaTFvVy1zWUFucmdnQjFTYWlIN0FJSVZkWkg2TUpyY0RXWGc?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주",
+            "배당"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "battery-stocks",
       "title": "2차전지 관련주 체크",
       "pageTitle": "2차전지 관련주 뉴스 체크 | 배터리 테마 체크",
@@ -256,9 +356,17 @@
         "kospi-kosdaq.html",
         "hbm-stocks.html"
       ],
-      "score": 18,
+      "score": 20,
       "autoDiscovered": true,
       "evidence": [
+        {
+          "title": "원전·방산 뜨고 2차전지 지고…증시는 벌써 '트럼프 2기 모드' - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wQWl3YVBkekpWYTZCRjRqZVNUVU41eXVoWGd0b2JEZWVnYV9aS0FYR3lyYzNnNXhUVEU0ZnhWWGE2X0dhZ0ZKajJXbm5vdHpLUUFEZ282cXhJUQ?oc=5",
+          "query": "증시 수혜주 관련주",
+          "matchedSignals": [
+            "2차전지"
+          ]
+        },
         {
           "title": "“삼성SDI·LG엔솔 40% 더 오를 여력”…폭락한 2차전지주, 미국서 확인된 뜻밖의 신호 - 데일리25",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGMkx6YlZGMHdCbjV1anRzZnpPYjEyUm0xVVh5LTVwR3VFOU1SSmJyWU9UcXpuaWJMRDNaeVRySnhRWkZQcDRkVWNMTFZHb2NaUm1qTlRfWVdBZjJFaVZsRzMyWFVPYk5LYklyVg?oc=5",
@@ -290,216 +398,6 @@
           "matchedSignals": [
             "2차전지",
             "배터리"
-          ]
-        },
-        {
-          "title": "2차전지 관련주 희비 교차…이수스페셜티케미컬 6%대 도약, 에코프로·포스코퓨처엠 향방은? - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhbVRjYnJUNlNLOF9VQVBwbmFGMjdWZnJuR1dTUllXVnM1enNHLV9QSEFTNmthUURURzJDQ2dMSXpta0lGeGhJY1ozSnh4VjBtcjRxN3ZXWlJfWFFER2NBZ0g5WW9TR1R0?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "power-equipment-stocks",
-      "title": "전력기기 관련주 체크",
-      "pageTitle": "전력기기 관련주 뉴스 체크 | 변압기·전력망 테마 체크",
-      "description": "HD현대일렉트릭, 효성중공업, LS ELECTRIC 등 전력기기 관련주의 변압기, 전력망, AI 데이터센터 수요 체크포인트를 모아보는 정보 페이지입니다.",
-      "keywords": "전력기기 관련주, 변압기 관련주, 전력망 관련주, HD현대일렉트릭, 효성중공업, LS ELECTRIC",
-      "intro": "전력기기 테마는 AI 데이터센터, 전력망 투자, 변압기 공급 부족 뉴스와 함께 검색량이 커집니다. 수주 잔고와 마진 흐름을 같이 확인하세요.",
-      "searchQueries": [
-        "전력기기 관련주",
-        "변압기 관련주",
-        "AI 데이터센터 전력 관련주"
-      ],
-      "stocks": [
-        {
-          "name": "HD현대일렉트릭",
-          "code": "267260",
-          "tags": [
-            "전력기기",
-            "변압기",
-            "수출"
-          ],
-          "summary": "변압기와 전력기기 수출 이슈로 주목됩니다. 수주 잔고, 북미 수요, 마진 개선을 확인하세요."
-        },
-        {
-          "name": "효성중공업",
-          "code": "298040",
-          "tags": [
-            "변압기",
-            "전력망",
-            "중공업"
-          ],
-          "summary": "초고압 변압기와 전력망 투자 뉴스에 민감합니다. 해외 수주와 수익성 흐름이 핵심입니다."
-        },
-        {
-          "name": "LS ELECTRIC",
-          "code": "010120",
-          "tags": [
-            "전력기기",
-            "자동화",
-            "전력망"
-          ],
-          "summary": "전력기기와 자동화 사업을 함께 보는 종목입니다. 전력망 투자와 설비 자동화 수요를 확인하세요."
-        }
-      ],
-      "checklist": [
-        "수주 잔고가 충분하고 고마진 물량 비중이 높은가?",
-        "AI 데이터센터 수요가 실제 주문으로 확인되는가?",
-        "원자재와 물류 비용이 마진을 압박하지 않는가?",
-        "단기 급등 후 밸류에이션 부담은 없는가?"
-      ],
-      "related": [
-        "hbm-stocks.html",
-        "nuclear-stocks.html"
-      ],
-      "score": 17,
-      "autoDiscovered": true,
-      "evidence": [
-        {
-          "title": "[이 시각 시황] AI 전력 수요 기대에 전력설비주 강세 - SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tN1BaRnV0Uy01SGdRLVZVQWNrZ2Uta3dJTDZ2MWFfenlWMGRwTkxnbERLYjRFZGpUTDZnM0tsMWxaT004ZS1lTlhMcTc1YVRBamx6eWQwNERTamdRZ3RweHRZMERSSVFwOEF2UtIBWEFVX3lxTE9VRW5udFIzQ19VVFJMRXN4TlFIU29ERTMtY3VuS1lrYm5FMmpEZ0M1RjBXcVVLX3NOR0oxUTZSSUViaFhsaVdQSWIzeXNRN1RHbHI5Mlp1cDk?oc=5",
-          "query": "오늘 국내증시 관련주",
-          "matchedSignals": [
-            "전력 수요"
-          ]
-        },
-        {
-          "title": "[생생한 주식쇼 생쇼] 정부 메가 프로젝트 핵심 수혜주, AI 데이터센터 전력주 주목 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5dDJWYm5QeFBGWWgtUEZsV0MtYkQ1d2cxbXNLV2Zsa1RmbWhjYzZ4TlVBajNibjIyVlRRbk5LdXJYS2ZSQ2pKX0E1Sk5NMHhxY0E?oc=5",
-          "query": "증시 수혜주 관련주",
-          "matchedSignals": [
-            "데이터센터"
-          ]
-        },
-        {
-          "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
-          "query": "전력기기 관련주",
-          "matchedSignals": [
-            "전력기기",
-            "전선"
-          ]
-        },
-        {
-          "title": "전력기기부터 원격검침까지…스마트그리드 관련주 움직였다 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oZTN6cVJhSC1kc2VtMU9NR1BpNDVMX1JuUmRKRWowcXJoQTFSTFc3U0lrRU9iLVg4VW1uQ3d6RXJKVGttdWlkeFRSVzBVMlNMNndaelJOVE81YlhuRFF5S0pWMFprdGNBSXE1UERrSWs1ZUk?oc=5",
-          "query": "전력기기 관련주",
-          "matchedSignals": [
-            "전력기기"
-          ]
-        },
-        {
-          "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
-          "query": "전력기기 관련주",
-          "matchedSignals": [
-            "전력기기",
-            "데이터센터"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "finance-stocks",
-      "title": "금융주 체크",
-      "pageTitle": "금융주 뉴스 체크 | 은행·보험·증권 테마 체크",
-      "description": "KB금융, 신한지주, 하나금융지주 등 금융주의 배당, 금리, 주주환원 테마 체크포인트를 모아보는 정보 페이지입니다.",
-      "keywords": "금융주, 은행주, 보험주, 증권주, KB금융, 신한지주, 하나금융지주, 배당주",
-      "intro": "금융주는 금리, 배당, 자사주, 주주환원 정책에 민감합니다. 단기 테마보다 이익 체력과 자본 정책을 같이 확인하세요.",
-      "searchQueries": [
-        "금융주",
-        "은행주 배당",
-        "주주환원 관련주"
-      ],
-      "stocks": [
-        {
-          "name": "KB금융",
-          "code": "105560",
-          "tags": [
-            "은행",
-            "배당",
-            "지주"
-          ],
-          "summary": "대표 금융지주 종목입니다. 순이자마진, 대손비용, 주주환원 정책을 확인하세요."
-        },
-        {
-          "name": "신한지주",
-          "code": "055550",
-          "tags": [
-            "은행",
-            "지주",
-            "배당"
-          ],
-          "summary": "금융지주와 배당 테마에서 자주 검색됩니다. 이익 안정성과 자본 정책을 같이 보세요."
-        },
-        {
-          "name": "하나금융지주",
-          "code": "086790",
-          "tags": [
-            "은행",
-            "환율",
-            "배당"
-          ],
-          "summary": "은행주와 배당 이슈에 민감합니다. 환율, 대손, 자사주 정책을 확인하세요."
-        }
-      ],
-      "checklist": [
-        "금리 방향과 순이자마진 전망은 어떤가?",
-        "대손비용과 부동산 PF 리스크는 관리되는가?",
-        "배당·자사주 정책이 지속 가능한가?",
-        "경기 둔화 시 이익 방어력이 있는가?"
-      ],
-      "related": [
-        "kospi-kosdaq.html"
-      ],
-      "score": 15,
-      "autoDiscovered": true,
-      "evidence": [
-        {
-          "title": "연말 은행주 안 사도 배당?…4대 금융지주 '배당 달력'은 내년 2월 - 위키리크스한국",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QM3NNcmJ5Z0swZjAtS3g1TUJtZjNBc1NZNWVjSVNRdmlZLUNEeGFTNVVxOWg2Mmk0cmZqbEZSUUNKTmNxU2YxQ2VBNDZqWUx2ZVlmYXdSaGxZYkw4clFSODQ0WHBXeFBla2FvaUMwdG0?oc=5",
-          "query": "은행주 배당",
-          "matchedSignals": [
-            "은행주",
-            "배당"
-          ]
-        },
-        {
-          "title": "중국 A주 은행주, 배당 확대 속 신고가 경신 - 데일리바이트",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmRodWEyTEFLRnpxeFp6RjJpSkY5R0VYTDRudF9DczdoMWZMWUVNVUx5Tmp2bEJHMkd3SXZFT1BiSDhtemM4cnB4YndTbUdWTXhtOUwxcWpUbUk0VEpHSFgyNlF0LWpQdWN2MDVTemhLYjg1bGpURldFcFMtY3Z3Q1NqbkZUNDdSYU1YRnlMczBVN0tUTXNCaw?oc=5",
-          "query": "은행주 배당",
-          "matchedSignals": [
-            "은행주",
-            "배당"
-          ]
-        },
-        {
-          "title": "[GAM]中 A주 '알짜 저평가 고배당주'① 배당은 꼬박꼬박, 주가는 반토막 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTMjRvVkJyX21kMW0tb2FCTzVob2tVVWt4XzZXQmpJSXlPdThjbGE2WHRBMlRiQ195cmM1U2dUYmNaMXd1WXRnX2M3TDluc19UX2lBblZQbjNRMzJq?oc=5",
-          "query": "은행주 배당",
-          "matchedSignals": [
-            "배당"
-          ]
-        },
-        {
-          "title": "반도체가 흔들릴 때, 금융주와 고배당주가 보이는 이유 - 네이버페이 머니스토리",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBweGhSMTJCMEE5OER1WUVNWkZNNzJJMG5tWkRKQWxWZXkxT2dhQTJoLUtWMUtYcXVoWVFvalpjMnpYRWoyOVNLeFN5TUNTX0FpeXhXWFpXS1U?oc=5",
-          "query": "은행주 배당",
-          "matchedSignals": [
-            "금융주",
-            "배당"
-          ]
-        },
-        {
-          "title": "'주가만 오른 게 아니었네'…은행주 투자자들 웃는 이유 [분석+] - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kLWdteHo0RnRrQThMT0ZLWWdJNUp6cGdUaFh6bm55djAyZUtsVVMzblhjMlByUjVSQ3ZySkQ2M3dQOHBpVHBUeWVYQWhQVzZhRDNHOU9XcVk5QQ?oc=5",
-          "query": "은행주 배당",
-          "matchedSignals": [
-            "은행주"
           ]
         }
       ]
@@ -558,7 +456,7 @@
         "kospi-kosdaq.html",
         "robot-stocks.html"
       ],
-      "score": 10,
+      "score": 18,
       "autoDiscovered": true,
       "evidence": [
         {
@@ -603,13 +501,115 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "power-equipment-stocks",
+      "title": "전력기기 관련주 체크",
+      "pageTitle": "전력기기 관련주 뉴스 체크 | 변압기·전력망 테마 체크",
+      "description": "HD현대일렉트릭, 효성중공업, LS ELECTRIC 등 전력기기 관련주의 변압기, 전력망, AI 데이터센터 수요 체크포인트를 모아보는 정보 페이지입니다.",
+      "keywords": "전력기기 관련주, 변압기 관련주, 전력망 관련주, HD현대일렉트릭, 효성중공업, LS ELECTRIC",
+      "intro": "전력기기 테마는 AI 데이터센터, 전력망 투자, 변압기 공급 부족 뉴스와 함께 검색량이 커집니다. 수주 잔고와 마진 흐름을 같이 확인하세요.",
+      "searchQueries": [
+        "전력기기 관련주",
+        "변압기 관련주",
+        "AI 데이터센터 전력 관련주"
+      ],
+      "stocks": [
+        {
+          "name": "HD현대일렉트릭",
+          "code": "267260",
+          "tags": [
+            "전력기기",
+            "변압기",
+            "수출"
+          ],
+          "summary": "변압기와 전력기기 수출 이슈로 주목됩니다. 수주 잔고, 북미 수요, 마진 개선을 확인하세요."
+        },
+        {
+          "name": "효성중공업",
+          "code": "298040",
+          "tags": [
+            "변압기",
+            "전력망",
+            "중공업"
+          ],
+          "summary": "초고압 변압기와 전력망 투자 뉴스에 민감합니다. 해외 수주와 수익성 흐름이 핵심입니다."
+        },
+        {
+          "name": "LS ELECTRIC",
+          "code": "010120",
+          "tags": [
+            "전력기기",
+            "자동화",
+            "전력망"
+          ],
+          "summary": "전력기기와 자동화 사업을 함께 보는 종목입니다. 전력망 투자와 설비 자동화 수요를 확인하세요."
+        }
+      ],
+      "checklist": [
+        "수주 잔고가 충분하고 고마진 물량 비중이 높은가?",
+        "AI 데이터센터 수요가 실제 주문으로 확인되는가?",
+        "원자재와 물류 비용이 마진을 압박하지 않는가?",
+        "단기 급등 후 밸류에이션 부담은 없는가?"
+      ],
+      "related": [
+        "hbm-stocks.html",
+        "nuclear-stocks.html"
+      ],
+      "score": 16,
+      "autoDiscovered": true,
+      "evidence": [
+        {
+          "title": "[생생한 주식쇼 생쇼] 정부 메가 프로젝트 핵심 수혜주, AI 데이터센터 전력주 주목 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5dDJWYm5QeFBGWWgtUEZsV0MtYkQ1d2cxbXNLV2Zsa1RmbWhjYzZ4TlVBajNibjIyVlRRbk5LdXJYS2ZSQ2pKX0E1Sk5NMHhxY0E?oc=5",
+          "query": "증시 수혜주 관련주",
+          "matchedSignals": [
+            "데이터센터"
+          ]
+        },
+        {
+          "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기",
+            "전선"
+          ]
+        },
+        {
+          "title": "전력기기부터 원격검침까지…스마트그리드 관련주 움직였다 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oZTN6cVJhSC1kc2VtMU9NR1BpNDVMX1JuUmRKRWowcXJoQTFSTFc3U0lrRU9iLVg4VW1uQ3d6RXJKVGttdWlkeFRSVzBVMlNMNndaelJOVE81YlhuRFF5S0pWMFprdGNBSXE1UERrSWs1ZUk?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기"
+          ]
+        },
+        {
+          "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기",
+            "데이터센터"
+          ]
+        },
+        {
+          "title": "[특징주] 전선·전력기기주, 美 인프라 투자 확대 기대에 강세…대한전선 8%↑ - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hQVJhdXFQUUcyUnFpSGRhWEVnS2R1N1ZJWUZTOHFFNTBXM05ZcnlHdFMwdm5rTmQzS25Zajg1cHkyVWw3MnFnVTJBYjRwRnVBeE9od01GMTB0Zw?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기",
+            "전선"
+          ]
+        }
+      ]
     }
   ],
   "candidates": [
     {
       "slug": "ai-software-stocks",
       "title": "AI 소프트웨어 관련주 체크",
-      "score": 32,
+      "score": 31,
       "evidence": [
         {
           "title": "AI 관련주 저가매수 유입에 증시 상승⋯\"1320원 저점 테스트\" [환율전망] - 이투데이",
@@ -628,8 +628,8 @@
           ]
         },
         {
-          "title": "[이 시각 시황] AI 전력 수요 기대에 전력설비주 강세 - SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tN1BaRnV0Uy01SGdRLVZVQWNrZ2Uta3dJTDZ2MWFfenlWMGRwTkxnbERLYjRFZGpUTDZnM0tsMWxaT004ZS1lTlhMcTc1YVRBamx6eWQwNERTamdRZ3RweHRZMERSSVFwOEF2UtIBWEFVX3lxTE9VRW5udFIzQ19VVFJMRXN4TlFIU29ERTMtY3VuS1lrYm5FMmpEZ0M1RjBXcVVLX3NOR0oxUTZSSUViaFhsaVdQSWIzeXNRN1RHbHI5Mlp1cDk?oc=5",
+          "title": "[오늘의 증시]엔비디아 4%대 급락에 美 AI주 '와르르'…코스피 하락 출발 전망 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVOUpqTkVjNkJZYk5SR0Q0dmd2NjUwcVFheGFoaWo0eVNqOEJCaUk2ZDhnU2g5U3FCRjYzOWp4dDM3enk4YXhUQzhhN2pTOVBTekl5R0J5TTJDN1ByNi04QtIBeEFVX3lxTE9EMThSekdvN1pCM3BWN2lhWUhvcEp1VnlFZmxCeS1jb25UbXpmM09jRnhSemFhd1RCZzlNeElHRkZsaDdQN1o4eEJJaHBtS1FZRHM4dUJ0QzEyMWN1Zm0yYzZUNG9BeTdTUDdVUGVvTThsU3lpSnpVaA?oc=5",
           "query": "오늘 국내증시 관련주",
           "matchedSignals": [
             "AI"
@@ -702,10 +702,67 @@
       ]
     },
     {
+      "slug": "finance-stocks",
+      "title": "금융주 체크",
+      "score": 26,
+      "evidence": [
+        {
+          "title": "[베트남 증시] 장중 변동성 딛고 대형주·금융주 중심 반등 성공…외인은 사흘째 순매수 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lOFZMbjJUN1dCOXhqaW50R2dleVJyYmJFd2RRb0NneGNRa3ZieF8ydkEtOGNTb2wxMVYxZ2ZVd0FzeExWYWhWc1ViR05FNTloTlRPN3p0WjJNaHFD?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주"
+          ]
+        },
+        {
+          "title": "대신증권 \"1월 금융주, 은행 가장 선호…하나금융지주 최선호\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xa3VQZW52cjNLdlRIWHpmMEZBMDExM0JJTkVtSkV3ekpUYUM1VjdoU1FSRzV0RE1lT25HcjVrMTlULWx3dlFhZ01mVDQtdEJ4UXhKTGFGQnZKQVXSAWBBVV95cUxOVUNzM0tYWlNGcmxfZjE3a2JsTmNnNm9qTkVDSzBlYjVYYWIzcWg3Xy1nVXROdGRHMV9WNUFNSVZ4VU1BQk5VNXllWXVqUFhwLVpMU2tLdDI1T3ZiMVVkMm4?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주"
+          ]
+        },
+        {
+          "title": "금융주 덮친 해킹 악재…신한·우리금융 2주 새 11% 넘게 하락 - 인더스트리뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzZW5Vcmk3NlpGYzdUUE5MV1ZfRW50dU1VeGFPZDRyQ2w4OXNCVzZmNUNfTmcyNXZjRHNXSW0zcWgzWFdKWjFacDRNSkY5SENIRjdiR2lBX0RMcFBxMlRXTlYwZE1YMUN5b240TnFtZDJwdw?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주"
+          ]
+        },
+        {
+          "title": "반도체가 흔들릴 때, 금융주와 고배당주가 보이는 이유 - 네이버페이 머니스토리",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBweGhSMTJCMEE5OER1WUVNWkZNNzJJMG5tWkRKQWxWZXkxT2dhQTJoLUtWMUtYcXVoWVFvalpjMnpYRWoyOVNLeFN5TUNTX0FpeXhXWFpXS1U?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주",
+            "배당"
+          ]
+        },
+        {
+          "title": "“코스피 흔들려도 ‘이 종목’은 날개 다네”…고배당 금융주 다시 주목 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsS052OUlUT0hJeDZHd3NMeHc5dDdyXzBkLXc3TWtPWFpsUHlYWDUzaTFvVy1zWUFucmdnQjFTYWlIN0FJSVZkWkg2TUpyY0RXWGc?oc=5",
+          "query": "금융주",
+          "matchedSignals": [
+            "금융주",
+            "배당"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "battery-stocks",
       "title": "2차전지 관련주 체크",
-      "score": 18,
+      "score": 20,
       "evidence": [
+        {
+          "title": "원전·방산 뜨고 2차전지 지고…증시는 벌써 '트럼프 2기 모드' - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wQWl3YVBkekpWYTZCRjRqZVNUVU41eXVoWGd0b2JEZWVnYV9aS0FYR3lyYzNnNXhUVEU0ZnhWWGE2X0dhZ0ZKajJXbm5vdHpLUUFEZ282cXhJUQ?oc=5",
+          "query": "증시 수혜주 관련주",
+          "matchedSignals": [
+            "2차전지"
+          ]
+        },
         {
           "title": "“삼성SDI·LG엔솔 40% 더 오를 여력”…폭락한 2차전지주, 미국서 확인된 뜻밖의 신호 - 데일리25",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGMkx6YlZGMHdCbjV1anRzZnpPYjEyUm0xVVh5LTVwR3VFOU1SSmJyWU9UcXpuaWJMRDNaeVRySnhRWkZQcDRkVWNMTFZHb2NaUm1qTlRfWVdBZjJFaVZsRzMyWFVPYk5LYklyVg?oc=5",
@@ -738,120 +795,13 @@
             "2차전지",
             "배터리"
           ]
-        },
-        {
-          "title": "2차전지 관련주 희비 교차…이수스페셜티케미컬 6%대 도약, 에코프로·포스코퓨처엠 향방은? - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhbVRjYnJUNlNLOF9VQVBwbmFGMjdWZnJuR1dTUllXVnM1enNHLV9QSEFTNmthUURURzJDQ2dMSXpta0lGeGhJY1ozSnh4VjBtcjRxN3ZXWlJfWFFER2NBZ0g5WW9TR1R0?oc=5",
-          "query": "2차전지 관련주",
-          "matchedSignals": [
-            "2차전지"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "power-equipment-stocks",
-      "title": "전력기기 관련주 체크",
-      "score": 17,
-      "evidence": [
-        {
-          "title": "[이 시각 시황] AI 전력 수요 기대에 전력설비주 강세 - SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tN1BaRnV0Uy01SGdRLVZVQWNrZ2Uta3dJTDZ2MWFfenlWMGRwTkxnbERLYjRFZGpUTDZnM0tsMWxaT004ZS1lTlhMcTc1YVRBamx6eWQwNERTamdRZ3RweHRZMERSSVFwOEF2UtIBWEFVX3lxTE9VRW5udFIzQ19VVFJMRXN4TlFIU29ERTMtY3VuS1lrYm5FMmpEZ0M1RjBXcVVLX3NOR0oxUTZSSUViaFhsaVdQSWIzeXNRN1RHbHI5Mlp1cDk?oc=5",
-          "query": "오늘 국내증시 관련주",
-          "matchedSignals": [
-            "전력 수요"
-          ]
-        },
-        {
-          "title": "[생생한 주식쇼 생쇼] 정부 메가 프로젝트 핵심 수혜주, AI 데이터센터 전력주 주목 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5dDJWYm5QeFBGWWgtUEZsV0MtYkQ1d2cxbXNLV2Zsa1RmbWhjYzZ4TlVBajNibjIyVlRRbk5LdXJYS2ZSQ2pKX0E1Sk5NMHhxY0E?oc=5",
-          "query": "증시 수혜주 관련주",
-          "matchedSignals": [
-            "데이터센터"
-          ]
-        },
-        {
-          "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
-          "query": "전력기기 관련주",
-          "matchedSignals": [
-            "전력기기",
-            "전선"
-          ]
-        },
-        {
-          "title": "전력기기부터 원격검침까지…스마트그리드 관련주 움직였다 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oZTN6cVJhSC1kc2VtMU9NR1BpNDVMX1JuUmRKRWowcXJoQTFSTFc3U0lrRU9iLVg4VW1uQ3d6RXJKVGttdWlkeFRSVzBVMlNMNndaelJOVE81YlhuRFF5S0pWMFprdGNBSXE1UERrSWs1ZUk?oc=5",
-          "query": "전력기기 관련주",
-          "matchedSignals": [
-            "전력기기"
-          ]
-        },
-        {
-          "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
-          "query": "전력기기 관련주",
-          "matchedSignals": [
-            "전력기기",
-            "데이터센터"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "finance-stocks",
-      "title": "금융주 체크",
-      "score": 15,
-      "evidence": [
-        {
-          "title": "연말 은행주 안 사도 배당?…4대 금융지주 '배당 달력'은 내년 2월 - 위키리크스한국",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QM3NNcmJ5Z0swZjAtS3g1TUJtZjNBc1NZNWVjSVNRdmlZLUNEeGFTNVVxOWg2Mmk0cmZqbEZSUUNKTmNxU2YxQ2VBNDZqWUx2ZVlmYXdSaGxZYkw4clFSODQ0WHBXeFBla2FvaUMwdG0?oc=5",
-          "query": "은행주 배당",
-          "matchedSignals": [
-            "은행주",
-            "배당"
-          ]
-        },
-        {
-          "title": "중국 A주 은행주, 배당 확대 속 신고가 경신 - 데일리바이트",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmRodWEyTEFLRnpxeFp6RjJpSkY5R0VYTDRudF9DczdoMWZMWUVNVUx5Tmp2bEJHMkd3SXZFT1BiSDhtemM4cnB4YndTbUdWTXhtOUwxcWpUbUk0VEpHSFgyNlF0LWpQdWN2MDVTemhLYjg1bGpURldFcFMtY3Z3Q1NqbkZUNDdSYU1YRnlMczBVN0tUTXNCaw?oc=5",
-          "query": "은행주 배당",
-          "matchedSignals": [
-            "은행주",
-            "배당"
-          ]
-        },
-        {
-          "title": "[GAM]中 A주 '알짜 저평가 고배당주'① 배당은 꼬박꼬박, 주가는 반토막 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTMjRvVkJyX21kMW0tb2FCTzVob2tVVWt4XzZXQmpJSXlPdThjbGE2WHRBMlRiQ195cmM1U2dUYmNaMXd1WXRnX2M3TDluc19UX2lBblZQbjNRMzJq?oc=5",
-          "query": "은행주 배당",
-          "matchedSignals": [
-            "배당"
-          ]
-        },
-        {
-          "title": "반도체가 흔들릴 때, 금융주와 고배당주가 보이는 이유 - 네이버페이 머니스토리",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBweGhSMTJCMEE5OER1WUVNWkZNNzJJMG5tWkRKQWxWZXkxT2dhQTJoLUtWMUtYcXVoWVFvalpjMnpYRWoyOVNLeFN5TUNTX0FpeXhXWFpXS1U?oc=5",
-          "query": "은행주 배당",
-          "matchedSignals": [
-            "금융주",
-            "배당"
-          ]
-        },
-        {
-          "title": "'주가만 오른 게 아니었네'…은행주 투자자들 웃는 이유 [분석+] - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kLWdteHo0RnRrQThMT0ZLWWdJNUp6cGdUaFh6bm55djAyZUtsVVMzblhjMlByUjVSQ3ZySkQ2M3dQOHBpVHBUeWVYQWhQVzZhRDNHOU9XcVk5QQ?oc=5",
-          "query": "은행주 배당",
-          "matchedSignals": [
-            "은행주"
-          ]
         }
       ]
     },
     {
       "slug": "bio-stocks",
       "title": "바이오 관련주 체크",
-      "score": 10,
+      "score": 18,
       "evidence": [
         {
           "title": "국내 증시, 희토류-바이오 관련주 주도주로 부상하나 'SK하이닉스 2%대 상승' - 베이비타임즈",
@@ -892,6 +842,56 @@
           "query": "바이오 관련주",
           "matchedSignals": [
             "바이오"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "power-equipment-stocks",
+      "title": "전력기기 관련주 체크",
+      "score": 16,
+      "evidence": [
+        {
+          "title": "[생생한 주식쇼 생쇼] 정부 메가 프로젝트 핵심 수혜주, AI 데이터센터 전력주 주목 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5dDJWYm5QeFBGWWgtUEZsV0MtYkQ1d2cxbXNLV2Zsa1RmbWhjYzZ4TlVBajNibjIyVlRRbk5LdXJYS2ZSQ2pKX0E1Sk5NMHhxY0E?oc=5",
+          "query": "증시 수혜주 관련주",
+          "matchedSignals": [
+            "데이터센터"
+          ]
+        },
+        {
+          "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkTFV6SzFzUmF1VUk1eW1hVjdwckVIcFlfS3FYcGFQOGZWS2V4bkphdVc1aU5QZ3A5d0dialZGTmtBV1ZWaXE3M0ZTdnpCM3lTRUNuOFdMLVl0UG5ZbGtGaUt1d0VFaVZ0?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기",
+            "전선"
+          ]
+        },
+        {
+          "title": "전력기기부터 원격검침까지…스마트그리드 관련주 움직였다 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oZTN6cVJhSC1kc2VtMU9NR1BpNDVMX1JuUmRKRWowcXJoQTFSTFc3U0lrRU9iLVg4VW1uQ3d6RXJKVGttdWlkeFRSVzBVMlNMNndaelJOVE81YlhuRFF5S0pWMFprdGNBSXE1UERrSWs1ZUk?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기"
+          ]
+        },
+        {
+          "title": "AI 데이터센터 전력기기 관련주 3사 분석, HD현대일 - 브런치",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00bWhkWE9wdXh6emNCdTVmRG1EZlh0bF9NM2FMZkRoWnBPMWFQWEtpeUY1bmJ5bDFXMDVaUVVyb05yNER0cmw4?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기",
+            "데이터센터"
+          ]
+        },
+        {
+          "title": "[특징주] 전선·전력기기주, 美 인프라 투자 확대 기대에 강세…대한전선 8%↑ - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hQVJhdXFQUUcyUnFpSGRhWEVnS2R1N1ZJWUZTOHFFNTBXM05ZcnlHdFMwdm5rTmQzS25Zajg1cHkyVWw3MnFnVTJBYjRwRnVBeE9od01GMTB0Zw?oc=5",
+          "query": "전력기기 관련주",
+          "matchedSignals": [
+            "전력기기",
+            "전선"
           ]
         }
       ]
